@@ -1,0 +1,31 @@
+{
+	"texts": {},
+	"editor": {
+		"Find / Replace": "Localizar / Substituir",
+		"Find": "Localizar",
+		"Previous Match": "Resultado anterior",
+		"Next Match": "Próximo resultado",
+		"Find in Selection": "Localizar na seleção",
+		"Close": "Fechar",
+		"Replace": "Substituir",
+		"Replace All": "Substituir tudo",
+		"Toggle Replace": "Mostrar ou ocultar Substituir",
+		"Only the first {0} results are highlighted, but all find operations work on the entire text.": "Só os primeiros {0} resultados aparecem destacados, mas a busca vale para o texto inteiro.",
+		"{0} of {1}": "{0} de {1}",
+		"No results": "Nenhum resultado",
+		"Match Case": "Diferenciar maiúsculas de minúsculas",
+		"Match Whole Word": "Palavra inteira",
+		"Use Regular Expression": "Usar expressão regular",
+		"Preserve Case": "Preservar maiúsculas e minúsculas",
+		" or {0} for history": " ou {0} para o histórico",
+		" ({0} for history)": " ({0} para o histórico)",
+		"Loading...": "Carregando…",
+		"No suggestions.": "Nenhuma sugestão.",
+		"{0} found": "{0}",
+		"{0} found for '{1}'": "{0} para “{1}”",
+		"{0} found for '{1}', at {2}": "{0} para “{1}”, em {2}",
+		"input": "entrada",
+		"Suggest": "Sugestões"
+	},
+	"about": {}
+}

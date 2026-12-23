@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'">
+<title>Orange Writer</title>
+<link rel="stylesheet" href="./about.css">
+</head>
+<body hidden>
+<main>
+<img src="./icone.png" alt="" width="132" height="132">
+<h1>Orange Writer</h1>
+<p></p>
+<button id="open"></button>
+</main>
+<section aria-labelledby="title" hidden>
+<h2 id="title"></h2>
+<div id="bar">
+<button id="back"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+<input type="search" spellcheck="false">
+</div>
+<div id="list" tabindex="-1"></div>
+<p role="status"></p>
+</section>
+<script src="./sobre/creditos.js"></script>
+<script src="./about.js"></script>
+</body>
+</html>

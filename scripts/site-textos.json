@@ -1,0 +1,234 @@
+{
+	"Orange Writer — Editor de roteiros": {
+		"en-US": "Orange Writer — Screenplay Editor",
+		"es": "Orange Writer — Editor de guiones",
+		"fr": "Orange Writer — Éditeur de scénarios",
+		"de": "Orange Writer — Drehbuch-Editor",
+		"ja": "Orange Writer — 脚本エディタ",
+		"zh-CN": "Orange Writer — 剧本编辑器",
+		"ko": "Orange Writer — 시나리오 편집기",
+		"ru": "Orange Writer — редактор сценариев"
+	},
+	"Escreva em Fountain, navegue por cenas e personagens e exporte em PDF. Em desenvolvimento para Windows, macOS e Linux.": {
+		"en-US": "Write in Fountain, navigate by scene and character, and export to PDF. In development for Windows, macOS, and Linux.",
+		"es": "Escribe en Fountain, navega por escenas y personajes y exporta a PDF. En desarrollo para Windows, macOS y Linux.",
+		"fr": "Écrivez en Fountain, naviguez par scène et par personnage, puis exportez en PDF. En développement pour Windows, macOS et Linux.",
+		"de": "Schreibe in Fountain, navigiere nach Szenen und Figuren und exportiere als PDF. In Entwicklung für Windows, macOS und Linux.",
+		"ja": "Fountainで執筆し、シーンや登場人物をたどり、PDFに書き出せます。Windows、macOS、Linux向けに開発中です。",
+		"zh-CN": "用 Fountain 写作，按场景和角色浏览，并导出为 PDF。面向 Windows、macOS 和 Linux，正在开发中。",
+		"ko": "Fountain으로 쓰고, 씬과 등장인물별로 탐색하고, PDF로 내보내세요. Windows, macOS, Linux용으로 개발 중입니다.",
+		"ru": "Пишите в Fountain, переходите по сценам и персонажам и экспортируйте в PDF. В разработке для Windows, macOS и Linux."
+	},
+	"O editor": {
+		"en-US": "The editor", "es": "El editor", "fr": "L’éditeur", "de": "Der Editor",
+		"ja": "エディタ", "zh-CN": "编辑器", "ko": "편집기", "ru": "Редактор"
+	},
+	"Recursos": {
+		"en-US": "Features", "es": "Funciones", "fr": "Fonctions", "de": "Funktionen",
+		"ja": "機能", "zh-CN": "功能", "ko": "기능", "ru": "Возможности"
+	},
+	"Sobre": {
+		"en-US": "About", "es": "Acerca de", "fr": "À propos", "de": "Über",
+		"ja": "概要", "zh-CN": "关于", "ko": "소개", "ru": "О проекте"
+	},
+	"Em desenvolvimento": {
+		"en-US": "In development", "es": "En desarrollo", "fr": "En développement", "de": "In Entwicklung",
+		"ja": "開発中", "zh-CN": "开发中", "ko": "개발 중", "ru": "В разработке"
+	},
+	"Escreva seu roteiro em Fountain.<br>Para Windows, macOS e Linux.": {
+		"en-US": "Write your screenplay in Fountain.<br>For Windows, macOS, and Linux.",
+		"es": "Escribe tu guion en Fountain.<br>Para Windows, macOS y Linux.",
+		"fr": "Écrivez votre scénario en Fountain.<br>Pour Windows, macOS et Linux.",
+		"de": "Schreibe dein Drehbuch in Fountain.<br>Für Windows, macOS und Linux.",
+		"ja": "脚本をFountainで書く。<br>Windows、macOS、Linux向け。",
+		"zh-CN": "用 Fountain 写剧本。<br>适用于 Windows、macOS 和 Linux。",
+		"ko": "Fountain으로 시나리오를 쓰세요.<br>Windows, macOS, Linux용.",
+		"ru": "Пишите сценарий в Fountain.<br>Для Windows, macOS и Linux."
+	},
+	"Conheça o editor": {
+		"en-US": "See the editor", "es": "Conoce el editor", "fr": "Découvrir l’éditeur", "de": "Editor ansehen",
+		"ja": "エディタを見る", "zh-CN": "了解编辑器", "ko": "편집기 살펴보기", "ru": "Посмотреть редактор"
+	},
+	"Demonstração do aplicativo": {
+		"en-US": "App demo", "es": "Demostración de la aplicación", "fr": "Démonstration de l’application", "de": "App-Demo",
+		"ja": "アプリのデモ", "zh-CN": "应用演示", "ko": "앱 데모", "ru": "Демонстрация приложения"
+	},
+	"Modo da demonstração": {
+		"en-US": "Demo mode", "es": "Modo de la demostración", "fr": "Mode de la démonstration", "de": "Demo-Modus",
+		"ja": "デモのモード", "zh-CN": "演示模式", "ko": "데모 모드", "ru": "Режим демонстрации"
+	},
+	"Tema da demonstração": {
+		"en-US": "Demo theme", "es": "Tema de la demostración", "fr": "Thème de la démonstration", "de": "Demo-Thema",
+		"ja": "デモのテーマ", "zh-CN": "演示主题", "ko": "데모 테마", "ru": "Тема демонстрации"
+	},
+	"Só no aplicativo. Aqui é uma demonstração.": {
+		"en-US": "Only in the app. This is a demo.",
+		"es": "Solo en la aplicación. Esto es una demostración.",
+		"fr": "Uniquement dans l’application. Ceci est une démonstration.",
+		"de": "Nur in der App. Das hier ist eine Demo.",
+		"ja": "アプリ専用の機能です。これはデモです。",
+		"zh-CN": "仅限应用内使用。这里是演示。",
+		"ko": "앱에서만 사용할 수 있습니다. 여기는 데모입니다.",
+		"ru": "Только в приложении. Это демонстрация."
+	},
+	"Roteiro de exemplo": {
+		"en-US": "Sample screenplay", "es": "Guion de ejemplo", "fr": "Scénario d’exemple", "de": "Beispieldrehbuch",
+		"ja": "サンプル脚本", "zh-CN": "示例剧本", "ko": "예시 시나리오", "ru": "Пример сценария"
+	},
+	"Prévia da página": {
+		"en-US": "Page preview", "es": "Vista previa de la página", "fr": "Aperçu de la page", "de": "Seitenvorschau",
+		"ja": "ページのプレビュー", "zh-CN": "页面预览", "ko": "페이지 미리보기", "ru": "Просмотр страницы"
+	},
+	"Editor": {
+		"en-US": "Editor", "es": "Editor", "fr": "Éditeur", "de": "Editor",
+		"ja": "エディタ", "zh-CN": "编辑器", "ko": "편집기", "ru": "Редактор"
+	},
+	"Escrita em Fountain": {
+		"en-US": "Writing in Fountain", "es": "Escritura en Fountain", "fr": "Écrire en Fountain", "de": "Schreiben in Fountain",
+		"ja": "Fountainで書く", "zh-CN": "用 Fountain 写作", "ko": "Fountain으로 쓰기", "ru": "Работа в Fountain"
+	},
+	"Uma cena <em>de cada vez.</em>": {
+		"en-US": "One scene <em>at a time.</em>",
+		"es": "Una escena <em>a la vez.</em>",
+		"fr": "Une scène <em>à la fois.</em>",
+		"de": "Eine Szene <em>nach der anderen.</em>",
+		"ja": "シーンを、<em>ひとつずつ。</em>",
+		"zh-CN": "一次写好<em>一个场景。</em>",
+		"ko": "한 번에 <em>한 씬씩.</em>",
+		"ru": "Сцена <em>за сценой.</em>"
+	},
+	"Comece com um arquivo em branco. Escreva o cabeçalho da cena, descreva a ação e deixe os personagens falarem.": {
+		"en-US": "Start with a blank file. Write the scene heading, describe the action, and let the characters speak.",
+		"es": "Empieza con un archivo en blanco. Escribe el encabezado de la escena, describe la acción y deja hablar a los personajes.",
+		"fr": "Commencez par un fichier vierge. Écrivez l’en-tête de la scène, décrivez l’action et laissez parler les personnages.",
+		"de": "Beginne mit einer leeren Datei. Schreibe die Szenenüberschrift, beschreibe die Handlung und lass die Figuren sprechen.",
+		"ja": "白紙のファイルから始めましょう。シーン見出しを書き、ト書きで動きを描き、登場人物に語らせます。",
+		"zh-CN": "从空白文件开始。写下场景标题，描述动作，让角色开口说话。",
+		"ko": "빈 파일로 시작하세요. 씬 제목을 쓰고, 지문으로 상황을 묘사하고, 등장인물이 말하게 하세요.",
+		"ru": "Начните с пустого файла. Напишите заголовок сцены, опишите действие и дайте персонажам заговорить."
+	},
+	"O diálogo ganha forma enquanto você escreve.": {
+		"en-US": "Dialogue takes shape as you write.",
+		"es": "El diálogo toma forma mientras escribes.",
+		"fr": "Le dialogue prend forme pendant que vous écrivez.",
+		"de": "Der Dialog nimmt beim Schreiben Form an.",
+		"ja": "書くそばから、台詞が形になる。",
+		"zh-CN": "边写，对白边成形。",
+		"ko": "쓰는 동안 대사가 모양을 갖춥니다.",
+		"ru": "Диалог обретает форму, пока вы пишете."
+	},
+	"O nome do personagem só recua quando a fala confirma o diálogo. Ações, rubricas e transições ficam com suas próprias margens, sem inserir espaços no arquivo.": {
+		"en-US": "A character’s name only moves in once a line of speech confirms the dialogue. Action, parentheticals, and transitions keep their own margins, with no spaces added to the file.",
+		"es": "El nombre del personaje solo se desplaza cuando una línea confirma el diálogo. Las acciones, las acotaciones y las transiciones tienen sus propios márgenes, sin añadir espacios al archivo.",
+		"fr": "Le nom du personnage ne se décale que lorsqu’une réplique confirme le dialogue. Actions, didascalies et transitions gardent leurs propres marges, sans espaces ajoutés au fichier.",
+		"de": "Der Name der Figur rückt erst ein, wenn eine Dialogzeile folgt. Handlung, Regieanweisungen und Übergänge behalten ihre eigenen Ränder, ohne zusätzliche Leerzeichen in der Datei.",
+		"ja": "登場人物の名前は、続く台詞が入力されてはじめて字下げされます。ト書き、括弧書き、トランジションにもそれぞれの余白があり、ファイルに空白は追加されません。",
+		"zh-CN": "只有写下台词、确认是对白之后，角色名才会缩进。动作、括号提示和转场各有自己的页边距，不会在文件中插入空格。",
+		"ko": "등장인물 이름은 대사가 이어져야 들여쓰기됩니다. 지문, 괄호 지시문, 전환에도 각각의 여백이 있으며 파일에 공백을 넣지 않습니다.",
+		"ru": "Имя персонажа сдвигается, только когда реплика подтверждает диалог. У действий, ремарок и переходов свои поля, и лишние пробелы в файл не добавляются."
+	},
+	"Desativar margens": {
+		"en-US": "Turn margins off", "es": "Desactivar márgenes", "fr": "Désactiver les marges", "de": "Ränder ausschalten",
+		"ja": "余白をオフにする", "zh-CN": "关闭页边距", "ko": "여백 끄기", "ru": "Выключить поля"
+	},
+	"Ativar margens": {
+		"en-US": "Turn margins on", "es": "Activar márgenes", "fr": "Activer les marges", "de": "Ränder einschalten",
+		"ja": "余白をオンにする", "zh-CN": "打开页边距", "ko": "여백 켜기", "ru": "Включить поля"
+	},
+	"Prévia e PDF": {
+		"en-US": "Preview and PDF", "es": "Vista previa y PDF", "fr": "Aperçu et PDF", "de": "Vorschau und PDF",
+		"ja": "プレビューとPDF", "zh-CN": "预览与 PDF", "ko": "미리보기와 PDF", "ru": "Просмотр и PDF"
+	},
+	"Da primeira linha à última página.": {
+		"en-US": "From the first line to the last page.",
+		"es": "De la primera línea a la última página.",
+		"fr": "De la première ligne à la dernière page.",
+		"de": "Von der ersten Zeile bis zur letzten Seite.",
+		"ja": "最初の一行から、最後のページまで。",
+		"zh-CN": "从第一行到最后一页。",
+		"ko": "첫 줄부터 마지막 페이지까지.",
+		"ru": "От первой строки до последней страницы."
+	},
+	"Veja a página ao lado do texto enquanto revisa. A numeração das cenas e as marcações de <em>itálico</em>, <strong>negrito</strong> e <u>sublinhado</u> acompanham o roteiro até o PDF.": {
+		"en-US": "See the page next to your text as you revise. Scene numbers and <em>italic</em>, <strong>bold</strong>, and <u>underlined</u> text follow the screenplay all the way to the PDF.",
+		"es": "Mira la página junto al texto mientras revisas. Los números de escena y las marcas de <em>cursiva</em>, <strong>negrita</strong> y <u>subrayado</u> acompañan al guion hasta el PDF.",
+		"fr": "Voyez la page à côté du texte pendant la relecture. Les numéros de scène et les mises en forme <em>italique</em>, <strong>gras</strong> et <u>souligné</u> suivent le scénario jusqu’au PDF.",
+		"de": "Sieh dir beim Überarbeiten die Seite neben dem Text an. Szenennummern sowie <em>kursive</em>, <strong>fette</strong> und <u>unterstrichene</u> Stellen bleiben bis ins PDF erhalten.",
+		"ja": "推敲しながら、テキストの横でページを確認できます。シーン番号や<em>斜体</em>、<strong>太字</strong>、<u>下線</u>の指定は、PDFにもそのまま反映されます。",
+		"zh-CN": "修改时，可在文本旁查看页面。场景编号以及<em>斜体</em>、<strong>粗体</strong>和<u>下划线</u>标记都会一直保留到 PDF 中。",
+		"ko": "수정하면서 텍스트 옆에서 페이지를 확인하세요. 씬 번호와 <em>기울임꼴</em>, <strong>굵게</strong>, <u>밑줄</u> 표시가 PDF까지 그대로 이어집니다.",
+		"ru": "Смотрите на страницу рядом с текстом, пока правите. Номера сцен, <em>курсив</em>, <strong>полужирный</strong> и <u>подчёркнутый</u> текст сохраняются вплоть до PDF."
+	},
+	"Encontre a cena.": {
+		"en-US": "Find the scene.", "es": "Encuentra la escena.", "fr": "Trouvez la scène.", "de": "Finde die Szene.",
+		"ja": "シーンを見つける。", "zh-CN": "找到场景。", "ko": "씬을 찾으세요.", "ru": "Найдите сцену."
+	},
+	"Pule para uma cena pelo cabeçalho ou procure as aparições de um personagem e os locais do roteiro.": {
+		"en-US": "Jump to a scene by its heading, or look up a character’s appearances and the screenplay’s locations.",
+		"es": "Salta a una escena por su encabezado o busca las apariciones de un personaje y los lugares del guion.",
+		"fr": "Accédez à une scène par son en-tête ou recherchez les apparitions d’un personnage et les lieux du scénario.",
+		"de": "Springe über die Überschrift zu einer Szene oder suche nach den Auftritten einer Figur und den Orten des Drehbuchs.",
+		"ja": "見出しからシーンへ移動したり、登場人物の登場箇所や脚本の場所を探したりできます。",
+		"zh-CN": "通过标题跳转到场景，或查找角色的出场位置和剧本中的地点。",
+		"ko": "제목으로 씬에 바로 이동하거나 등장인물이 나오는 곳과 시나리오의 장소를 찾아보세요.",
+		"ru": "Переходите к сцене по заголовку или ищите появления персонажа и места действия."
+	},
+	"Escolha seu espaço.": {
+		"en-US": "Choose your space.", "es": "Elige tu espacio.", "fr": "Choisissez votre espace.", "de": "Richte dich ein.",
+		"ja": "自分の空間を選ぶ。", "zh-CN": "选择你的空间。", "ko": "나만의 공간을 고르세요.", "ru": "Выберите своё пространство."
+	},
+	"Oculte os painéis no modo foco e escolha as cores do editor com temas do Open VSX.": {
+		"en-US": "Hide the panels in Focus Mode and pick the editor’s colors with themes from Open VSX.",
+		"es": "Oculta los paneles en el modo concentración y elige los colores del editor con temas de Open VSX.",
+		"fr": "Masquez les panneaux en mode concentration et choisissez les couleurs de l’éditeur avec les thèmes d’Open VSX.",
+		"de": "Blende im Fokusmodus die Seitenleisten aus und wähle die Farben des Editors mit Themen aus Open VSX.",
+		"ja": "集中モードでパネルを隠し、Open VSXのテーマでエディタの配色を選べます。",
+		"zh-CN": "在专注模式下隐藏面板，并用 Open VSX 的主题选择编辑器的颜色。",
+		"ko": "집중 모드에서 패널을 숨기고 Open VSX 테마로 편집기 색상을 고르세요.",
+		"ru": "Скройте панели в режиме фокусировки и выберите цвета редактора с помощью тем из Open VSX."
+	},
+	"Guarde as versões.": {
+		"en-US": "Keep every version.", "es": "Guarda las versiones.", "fr": "Gardez chaque version.", "de": "Bewahre jede Version.",
+		"ja": "バージョンを残す。", "zh-CN": "保存每个版本。", "ko": "버전을 보관하세요.", "ru": "Сохраняйте версии."
+	},
+	"Registre cada nova versão com Git e envie as alterações para seu repositório no GitHub.": {
+		"en-US": "Commit each new version with Git and push the changes to your GitHub repository.",
+		"es": "Registra cada nueva versión con Git y envía los cambios a tu repositorio de GitHub.",
+		"fr": "Validez chaque nouvelle version avec Git et envoyez les modifications vers votre dépôt GitHub.",
+		"de": "Committe jede neue Version mit Git und sende die Änderungen an dein GitHub-Repository.",
+		"ja": "新しいバージョンをGitでコミットし、変更をGitHubのリポジトリに送信できます。",
+		"zh-CN": "用 Git 提交每个新版本，并将更改推送到你的 GitHub 仓库。",
+		"ko": "새 버전마다 Git으로 커밋하고 변경 사항을 GitHub 저장소로 푸시하세요.",
+		"ru": "Фиксируйте каждую новую версию в Git и отправляйте изменения в свой репозиторий на GitHub."
+	},
+	"Sobre, créditos e licenças": {
+		"en-US": "About, credits, and licenses", "es": "Acerca de, créditos y licencias", "fr": "À propos, crédits et licences", "de": "Über, Danksagungen und Lizenzen",
+		"ja": "概要、クレジット、ライセンス", "zh-CN": "关于、致谢与许可", "ko": "소개, 크레딧 및 라이선스", "ru": "О проекте, авторы и лицензии"
+	},
+	"Voltar ao site": {
+		"en-US": "Back to the site", "es": "Volver al sitio", "fr": "Retour au site", "de": "Zurück zur Website",
+		"ja": "サイトに戻る", "zh-CN": "返回网站", "ko": "사이트로 돌아가기", "ru": "Вернуться на сайт"
+	},
+	"Sobre o projeto": {
+		"en-US": "About the project", "es": "Acerca del proyecto", "fr": "À propos du projet", "de": "Über das Projekt",
+		"ja": "プロジェクトについて", "zh-CN": "关于本项目", "ko": "프로젝트 소개", "ru": "О проекте"
+	},
+	"Ex. Courier Prime, PDFKit, MIT": {
+		"en-US": "E.g., Courier Prime, PDFKit, MIT", "es": "Ej.: Courier Prime, PDFKit, MIT", "fr": "Ex. : Courier Prime, PDFKit, MIT", "de": "Z. B. Courier Prime, PDFKit, MIT",
+		"ja": "例：Courier Prime、PDFKit、MIT", "zh-CN": "例如 Courier Prime、PDFKit、MIT", "ko": "예: Courier Prime, PDFKit, MIT", "ru": "Например: Courier Prime, PDFKit, MIT"
+	},
+	"Registros: {0}": {
+		"en-US": "Entries: {0}", "es": "Registros: {0}", "fr": "Entrées : {0}", "de": "Einträge: {0}",
+		"ja": "{0}件", "zh-CN": "{0} 条记录", "ko": "{0}개 항목", "ru": "Записей: {0}"
+	},
+	"Ative o JavaScript para consultar o catálogo local.": {
+		"en-US": "Turn on JavaScript to browse the local catalog.",
+		"es": "Activa JavaScript para consultar el catálogo local.",
+		"fr": "Activez JavaScript pour consulter le catalogue local.",
+		"de": "Aktiviere JavaScript, um den lokalen Katalog zu durchsuchen.",
+		"ja": "ローカルのカタログを見るには、JavaScriptを有効にしてください。",
+		"zh-CN": "请启用 JavaScript 以查看本地目录。",
+		"ko": "로컬 목록을 보려면 JavaScript를 켜세요.",
+		"ru": "Включите JavaScript, чтобы просмотреть локальный каталог."
+	}
+}

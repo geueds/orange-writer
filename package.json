@@ -1,0 +1,30 @@
+{
+  "name": "orange-writer",
+  "productName": "Orange Writer",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist/main.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && electron .",
+    "test": "node --test test/*.test.cjs",
+    "package:mac": "npm run build && node scripts/mac.mjs",
+    "package:windows": "npm run build && node scripts/windows.mjs",
+    "package:linux": "npm run build && node scripts/linux.mjs",
+    "site": "node scripts/site.mjs",
+    "site:demo": "electron scripts/site-demo.cjs && npm run site:pages",
+    "site:pages": "node scripts/site-pages.cjs"
+  },
+  "devDependencies": {
+    "@electron/get": "5.1.0",
+    "@vscode/codicons": "0.0.46-24",
+    "electron": "43.10.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4",
+    "jsonc-parser": "3.3.1",
+    "lucide": "1.93.0",
+    "resedit": "3.1.1",
+    "vscode-oniguruma": "2.0.1",
+    "vscode-textmate": "9.4.1"
+  }
+}

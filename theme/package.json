@@ -1,0 +1,14 @@
+{
+	"name": "orange-juice",
+	"displayName": "Orange Juice",
+	"description": "O tema do Orange Writer: papel cor de suco, casca nos cabeçalhos e folha nos personagens. Feito para escrever roteiros em Fountain.",
+	"version": "1.0.0",
+	"publisher": "orangewriter",
+	"engines": { "vscode": "^1.70.0" },
+	"categories": ["Themes"],
+	"keywords": ["fountain", "roteiro", "screenplay", "orange", "light"],
+	"icon": "icon.png",
+	"contributes": {
+		"themes": [{ "label": "Orange Juice", "uiTheme": "vs", "path": "./themes/orange-juice.json" }]
+	}
+}

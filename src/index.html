@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; worker-src 'self' blob:">
+<title>Orange Writer</title>
+<link rel="stylesheet" href="./editor.css">
+<link rel="stylesheet" href="./pages.css">
+<link rel="stylesheet" href="./studio.css">
+</head>
+<body>
+<div id="menubar" role="menubar" hidden></div>
+<header>
+<div class="left"><button data-action="sidebar" data-icon="PanelLeft" title="Navegador do roteiro (⌘B)"></button></div>
+<div id="tabs"><div role="tablist" aria-label="Roteiros abertos"></div></div>
+<div class="tools">
+<button data-action="save" data-icon="Save" title="Salvar (⌘S)"></button>
+<button data-action="themes" data-icon="Palette" title="Temas de cores"></button>
+<button data-action="options" data-icon="Settings" title="Configurações (⌘,)"></button>
+<button data-action="focus" data-icon="Maximize" title="Modo foco"></button>
+<i></i>
+<button data-action="preview" data-icon="BookOpen" id="preview">Prévia</button>
+<button data-action="html" data-icon="Download">HTML</button>
+<button data-action="pdf" data-icon="Download" class="primary">PDF</button>
+</div>
+</header>
+<main>
+<section id="drawer" hidden><div class="dialogtop"><h2></h2><button data-icon="X" title="Fechar (Esc)"></button></div><div class="body"></div><div class="message" role="status"></div></section>
+<aside>
+<div class="sidehead"><h1>Roteiro</h1><button data-icon="FilePlus" data-action="new" title="Novo roteiro"></button><button data-icon="FolderOpen" data-action="open" title="Abrir roteiro"></button></div>
+<nav><button data-section="scenes" class="active">Cenas</button><button data-section="characters">Personagens</button><button data-section="locations">Locais</button></nav>
+<section id="outline"></section>
+<button data-action="help" data-icon="CircleHelp" class="guide">Guia do Fountain</button>
+</aside>
+<div class="sash" id="sash-left" role="separator" aria-orientation="vertical" aria-label="Largura do painel lateral" tabindex="0"></div>
+<section id="writing"><div id="editor"></div><div id="hint">INT. LOCAL - DIA</div></section>
+<div class="sash" id="sash-right" role="separator" aria-orientation="vertical" aria-label="Largura da prévia" tabindex="0"></div>
+<section id="pages" hidden></section>
+</main>
+<footer>
+<button data-action="git" data-icon="GitBranch">Git e GitHub</button>
+<span id="stats"></span>
+<span id="dirty" hidden>Não salvo</span>
+<button id="margins" aria-pressed="true" title="Ativar ou desativar as margens do roteiro no editor">Live Margins</button>
+<span id="cursor"></span><strong>Fountain</strong>
+</footer>
+<dialog><div class="dialogtop"><h2></h2><button data-icon="X" title="Fechar"></button></div><div class="body"></div><div class="message" role="status"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="./editor.js"></script>
+</body></html>

@@ -1,0 +1,6 @@
+# The same bytes on every system. The build compares whole lines, and the examples open as they are.
+* text=auto eol=lf
+*.ttf binary
+*.png binary
+*.icns binary
+*.ico binary

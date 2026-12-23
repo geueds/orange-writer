@@ -1,0 +1,28 @@
+/* O menu de línguas e os ajustes de texto de cada escrita. Vale para as duas páginas. */
+.idiomas{position:relative;border:0;font-size:15px;font-weight:500}
+.idiomas summary{display:flex;align-items:center;gap:7px;cursor:pointer;list-style:none;padding:8px 0;font-weight:500;letter-spacing:0;border-radius:6px}
+.idiomas summary::-webkit-details-marker{display:none}
+.idiomas summary:hover{color:#a44127}
+.idiomas ul{position:absolute;right:-12px;top:calc(100% + 4px);z-index:5;margin:0;padding:6px;list-style:none;min-width:190px;background:#fffdf8;border:1px solid #d8d3c8;border-radius:14px;box-shadow:0 18px 50px #31211d2e;text-align:left}
+.idiomas a{display:block;padding:9px 12px;border-radius:9px;text-decoration:none;color:#202729;white-space:nowrap}
+.idiomas a:hover{background:#f3e9d8;color:#a44127}
+.idiomas [aria-current]{font-weight:650;background:#f7efe1}
+h1,h2,h3{text-wrap:balance}
+h2,h3{overflow-wrap:anywhere}
+/* As fontes do site só têm letras latinas. As outras escritas usam as do sistema, sem apertar as letras. */
+:lang(ru) :is(h2,h3){font-family:Georgia,"Times New Roman",serif;letter-spacing:-.035em}
+:is(:lang(ja),:lang(zh),:lang(ko)) :is(h2,h3){letter-spacing:0;line-height:1.25}
+:is(:lang(ja),:lang(zh),:lang(ko)) :is(h2,p) em{font-style:normal}
+:is(:lang(ja),:lang(zh),:lang(ko)) .lead{letter-spacing:0;line-height:1.6}
+:lang(ja) :is(h2,h3){font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;word-break:keep-all}
+:lang(ja) h3{font-size:clamp(30px,3.2vw,46px)}
+:lang(ja) .extras h3{font-size:29px}
+@media(min-width:781px){:lang(ja) .extras h3{font-size:clamp(21px,2.6vw,29px)}}
+:lang(zh) :is(h2,h3){font-family:"Songti SC","Noto Serif SC",SimSun,serif}
+:lang(ko){word-break:keep-all}
+:lang(ko) :is(h2,h3){font-family:AppleMyungjo,"Nanum Myeongjo","Noto Serif KR",Batang,serif}
+/* Os nomes mais longos, como os do russo, cabem em uma linha também no celular. */
+nav a,.marca,.modos button{white-space:nowrap}
+@media(max-width:780px){.idiomas{font-size:14px}.idiomas summary span{display:none}.idiomas summary{padding:8px 4px}}
+@media(max-width:400px){header nav{font-size:13px}header nav:has(.idiomas){gap:11px}.modos button{font-size:13px;padding:10px 9px}}
+@media(max-width:350px){header .marca{font-size:0;gap:0}.modos button{font-size:12px;padding:10px 6px}}
