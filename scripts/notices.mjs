@@ -67,8 +67,7 @@ export function writeNotices(builds, revision, version) {
  add(origins,'Language Server Sample','Microsoft','MIT',gh('microsoft/vscode-extension-samples/tree/main/lsp-sample'),[local('vscode-extension-samples')]);
  const tool='Site e ferramentas de compilação';
  for (const [font,desc,slug] of [['DM-Sans','DM Sans','dmsans'],['Newsreader','Newsreader','newsreader']]) {
-  files.add(font+'.txt');
-  add(tool,desc,read(out+'/'+font+'.txt').split('\n')[0],'SIL OFL 1.1',gh('google/fonts/tree/main/ofl/'+slug),[font+'.txt']);
+  add(tool,desc,read('notices/'+font+'.txt').split('\n')[0],'SIL OFL 1.1',gh('google/fonts/tree/main/ofl/'+slug),[local(font)]);
  }
  add(tool,'esbuild '+pkg('node_modules/esbuild').version,'Evan Wallace','MIT',gh('evanw/esbuild'),[copy('node_modules/esbuild/LICENSE.md','esbuild.txt')]);
  add(tool,'resedit '+pkg('node_modules/resedit').version,'jet','MIT',gh('jet2jet/resedit-js'),[copy('node_modules/resedit/LICENSE','resedit.txt')]);

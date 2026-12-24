@@ -3,6 +3,7 @@
 /dist/
 /node_modules/
 /release/
+/site/
 /vendor/
 .DS_Store
 *.log

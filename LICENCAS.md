@@ -1,6 +1,6 @@
 # Orange Writer — estado da revisão de créditos
 
-O site local fica em http://127.0.0.1:4173/ com `npm run site`. A página `site/sobre.html` e a janela Sobre do app (`src/about.html`) leem o mesmo catálogo, `site/creditos.js`. Os pacotes de desenvolvimento ficam em `release/`: `Orange Writer.app` no macOS, `windows-x64` e o ZIP no Windows, `linux-x64`, o `.tar.gz` e o `.deb` no Linux. Não foi feita publicação.
+O site fica só no computador, fora do repositório: a pasta `site/` está no `.gitignore`. Com `npm run site`, ele abre em http://127.0.0.1:4173/. A página `site/sobre.html` e a janela Sobre do app (`src/about.html`) leem o mesmo catálogo, `site/creditos.js`. Os pacotes de desenvolvimento ficam em `release/`: `Orange Writer.app` no macOS, `windows-x64` e o ZIP no Windows, `linux-x64`, o `.tar.gz` e o `.deb` no Linux. Não foi feita publicação.
 
 ## Onde retomar antes da distribuição
 
