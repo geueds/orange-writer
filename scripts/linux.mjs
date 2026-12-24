@@ -63,8 +63,8 @@ const archive = `release/${id}-${version}-linux-${arch}`;
 writeFileSync(archive + '.tar.gz', tar(app(id + '/', 0o755)));
 
 // The app in the system's menu, in the same languages as its interface.
-const comment = 'Escreva seu roteiro em Fountain.<br>Para Windows, macOS e Linux.';
-const phrase = text => text.split('<br>')[0].replace(/[.。]$/, '');
+const comment = 'Escreva seu roteiro em Fountain.';
+const phrase = text => text.replace(/[.。]$/, '');
 const translations = Object.entries({ 'pt-BR': comment, ...texts[comment] }).map(([language, text]) => [language.replace('-', '_'), phrase(text)]);
 const desktop = `[Desktop Entry]
 Type=Application

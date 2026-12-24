@@ -1,5 +1,5 @@
-// Writes the site in every language of the app. site/index.html and site/sobre.html are the Portuguese
-// originals. Each language gets a folder with both pages, its texts, and the interface captured in that language.
+// Writes the site in every language of the app. site/index.html, site/download.html, and site/sobre.html are the Portuguese
+// originals. Each language gets a folder with the three pages, its texts, and the interface captured in that language.
 const { mkdirSync, readFileSync, writeFileSync } = require('node:fs');
 const { resolve } = require('node:path');
 const { languages, locales } = require('../src/i18n.cjs');
@@ -22,14 +22,14 @@ function translate(id, text) {
 	return found;
 }
 const keys = [...Object.keys(own), ...shared, about].sort((a, b) => b.length - a.length);
-// A text fills a whole tag or attribute, sometimes next to an icon or an arrow.
-const units = new RegExp(`(?<=[>"]\\s*(?:← )?)(?:${keys.map(quote).join('|')})(?=\\s*(?:↗)?[<"])`, 'g');
+// A text fills a whole tag or attribute, sometimes next to an icon.
+const units = new RegExp(`(?<=[>"]\\s*)(?:${keys.map(quote).join('|')})(?=\\s*[<"])`, 'g');
 
 // Anything readable left in the originals that no key covers would appear in Portuguese everywhere.
-const names = /^(?:Orange|Writer|Orange Writer|Live Margins|Orange Juice|Dark 2026|0[1-9]|[←↓↗]|)$/;
+const names = /^(?:Orange|Writer|Orange Writer|Live Margins|Orange Juice|Dark 2026|GitHub|macOS|Windows|Linux|)$/;
 function check(html, file) {
-	const rest = html.replace(/<!--(\w+)-->[^]*?<!--\/\1-->/g, '').replace(/<(\w+)[^>]* translate="no"[^]*?<\/p><\/\1>/g, '').replace(units, '');
-	const texts = [...rest.matchAll(/>([^<>]+)</g), ...rest.matchAll(/ (?:title|alt|placeholder|aria-label|content|data-aviso)="([^"]*)"/g)].map(([, text]) => text.trim());
+	const rest = html.replace(/<!--(\w+)-->[^]*?<!--\/\1-->/g, '').replace(units, '');
+	const texts = [...rest.matchAll(/>([^<>]+)</g), ...rest.matchAll(/ (?:title|alt|placeholder|aria-label|content|data-(?!entrada|modo|tema|para|cursor)[\w-]+)="([^"]*)"/g)].map(([, text]) => text.trim());
 	const missing = texts.filter(text => !names.test(text) && !/^(width=device-width|default-src)/.test(text));
 	if (missing.length) throw new Error(`Texto sem tradução em ${file}: ${missing.join(' | ')}`);
 }
@@ -41,7 +41,7 @@ function menu(id, file, root) {
 }
 
 function build(demos) {
-	const pages = Object.fromEntries(['index.html', 'sobre.html'].map(file => [file, readFileSync(site + file, 'utf8')]));
+	const pages = Object.fromEntries(['index.html', 'download.html', 'sobre.html'].map(file => [file, readFileSync(site + file, 'utf8')]));
 	for (const [file, html] of Object.entries(pages)) check(html, file);
 	for (const key of Object.keys(own)) {
 		if (!Object.values(pages).some(html => html.includes(key)) && !demos[source].janela.includes(key) && key !== 'Registros: {0}') throw new Error('Texto que o site não usa mais: ' + key);
@@ -55,7 +55,7 @@ function build(demos) {
 		if (file === 'index.html') {
 			const labels = demos[id].janela.replace(/(?<=aria-label=")(?:Roteiro de exemplo|Prévia da página)(?=")/g, text => attribute(translate(id, text)));
 			html = fill(fill(html, 'janela', labels), 'pagina', demos[id].pagina);
-		} else {
+		} else if (file === 'sobre.html') {
 			const texts = { ...(id !== source && locales[id].about), 'Registros: {0}': translate(id, 'Registros: {0}') };
 			html = fill(html, 'textos', `<script type="application/json" id="textos">${JSON.stringify(texts).replace(/</g, '\\u003c')}</script>`);
 		}

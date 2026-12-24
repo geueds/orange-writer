@@ -19,10 +19,6 @@
 		"ko": "Fountain으로 쓰고, 씬과 등장인물별로 탐색하고, PDF로 내보내세요. Windows, macOS, Linux용으로 개발 중입니다.",
 		"ru": "Пишите в Fountain, переходите по сценам и персонажам и экспортируйте в PDF. В разработке для Windows, macOS и Linux."
 	},
-	"O editor": {
-		"en-US": "The editor", "es": "El editor", "fr": "L’éditeur", "de": "Der Editor",
-		"ja": "エディタ", "zh-CN": "编辑器", "ko": "편집기", "ru": "Редактор"
-	},
 	"Recursos": {
 		"en-US": "Features", "es": "Funciones", "fr": "Fonctions", "de": "Funktionen",
 		"ja": "機能", "zh-CN": "功能", "ko": "기능", "ru": "Возможности"
@@ -35,19 +31,25 @@
 		"en-US": "In development", "es": "En desarrollo", "fr": "En développement", "de": "In Entwicklung",
 		"ja": "開発中", "zh-CN": "开发中", "ko": "개발 중", "ru": "В разработке"
 	},
-	"Escreva seu roteiro em Fountain.<br>Para Windows, macOS e Linux.": {
-		"en-US": "Write your screenplay in Fountain.<br>For Windows, macOS, and Linux.",
-		"es": "Escribe tu guion en Fountain.<br>Para Windows, macOS y Linux.",
-		"fr": "Écrivez votre scénario en Fountain.<br>Pour Windows, macOS et Linux.",
-		"de": "Schreibe dein Drehbuch in Fountain.<br>Für Windows, macOS und Linux.",
-		"ja": "脚本をFountainで書く。<br>Windows、macOS、Linux向け。",
-		"zh-CN": "用 Fountain 写剧本。<br>适用于 Windows、macOS 和 Linux。",
-		"ko": "Fountain으로 시나리오를 쓰세요.<br>Windows, macOS, Linux용.",
-		"ru": "Пишите сценарий в Fountain.<br>Для Windows, macOS и Linux."
+	"Escreva seu roteiro em Fountain.": {
+		"en-US": "Write your screenplay in Fountain.",
+		"es": "Escribe tu guion en Fountain.",
+		"fr": "Écrivez votre scénario en Fountain.",
+		"de": "Schreibe dein Drehbuch in Fountain.",
+		"ja": "脚本をFountainで書く。",
+		"zh-CN": "用 Fountain 写剧本。",
+		"ko": "Fountain으로 시나리오를 쓰세요.",
+		"ru": "Пишите сценарий в Fountain."
 	},
-	"Conheça o editor": {
-		"en-US": "See the editor", "es": "Conoce el editor", "fr": "Découvrir l’éditeur", "de": "Editor ansehen",
-		"ja": "エディタを見る", "zh-CN": "了解编辑器", "ko": "편집기 살펴보기", "ru": "Посмотреть редактор"
+	"Para Windows, macOS e Linux.": {
+		"en-US": "For Windows, macOS, and Linux.",
+		"es": "Para Windows, macOS y Linux.",
+		"fr": "Pour Windows, macOS et Linux.",
+		"de": "Für Windows, macOS und Linux.",
+		"ja": "Windows、macOS、Linux向け。",
+		"zh-CN": "适用于 Windows、macOS 和 Linux。",
+		"ko": "Windows, macOS, Linux용.",
+		"ru": "Для Windows, macOS и Linux."
 	},
 	"Demonstração do aplicativo": {
 		"en-US": "App demo", "es": "Demostración de la aplicación", "fr": "Démonstration de l’application", "de": "App-Demo",
@@ -83,19 +85,15 @@
 		"en-US": "Editor", "es": "Editor", "fr": "Éditeur", "de": "Editor",
 		"ja": "エディタ", "zh-CN": "编辑器", "ko": "편집기", "ru": "Редактор"
 	},
-	"Escrita em Fountain": {
-		"en-US": "Writing in Fountain", "es": "Escritura en Fountain", "fr": "Écrire en Fountain", "de": "Schreiben in Fountain",
-		"ja": "Fountainで書く", "zh-CN": "用 Fountain 写作", "ko": "Fountain으로 쓰기", "ru": "Работа в Fountain"
-	},
-	"Uma cena <em>de cada vez.</em>": {
-		"en-US": "One scene <em>at a time.</em>",
-		"es": "Una escena <em>a la vez.</em>",
-		"fr": "Une scène <em>à la fois.</em>",
-		"de": "Eine Szene <em>nach der anderen.</em>",
-		"ja": "シーンを、<em>ひとつずつ。</em>",
-		"zh-CN": "一次写好<em>一个场景。</em>",
-		"ko": "한 번에 <em>한 씬씩.</em>",
-		"ru": "Сцена <em>за сценой.</em>"
+	"Uma cena de cada vez.": {
+		"en-US": "One scene at a time.",
+		"es": "Una escena a la vez.",
+		"fr": "Une scène à la fois.",
+		"de": "Eine Szene nach der anderen.",
+		"ja": "シーンを、ひとつずつ。",
+		"zh-CN": "一次写好一个场景。",
+		"ko": "한 번에 한 씬씩.",
+		"ru": "Сцена за сценой."
 	},
 	"Comece com um arquivo em branco. Escreva o cabeçalho da cena, descreva a ação e deixe os personagens falarem.": {
 		"en-US": "Start with a blank file. Write the scene heading, describe the action, and let the characters speak.",
@@ -134,6 +132,18 @@
 	"Ativar margens": {
 		"en-US": "Turn margins on", "es": "Activar márgenes", "fr": "Activer les marges", "de": "Ränder einschalten",
 		"ja": "余白をオンにする", "zh-CN": "打开页边距", "ko": "여백 켜기", "ru": "Включить поля"
+	},
+	"Pausar": {
+		"en-US": "Pause", "es": "Pausar", "fr": "Pause", "de": "Pause",
+		"ja": "一時停止", "zh-CN": "暂停", "ko": "일시 정지", "ru": "Пауза"
+	},
+	"Continuar": {
+		"en-US": "Resume", "es": "Continuar", "fr": "Reprendre", "de": "Fortsetzen",
+		"ja": "再開", "zh-CN": "继续", "ko": "계속", "ru": "Продолжить"
+	},
+	"Escrever de novo": {
+		"en-US": "Write it again", "es": "Escribir de nuevo", "fr": "Réécrire", "de": "Noch einmal schreiben",
+		"ja": "もう一度書く", "zh-CN": "重新书写", "ko": "다시 쓰기", "ru": "Написать заново"
 	},
 	"Prévia e PDF": {
 		"en-US": "Preview and PDF", "es": "Vista previa y PDF", "fr": "Aperçu et PDF", "de": "Vorschau und PDF",
@@ -205,10 +215,6 @@
 		"en-US": "About, credits, and licenses", "es": "Acerca de, créditos y licencias", "fr": "À propos, crédits et licences", "de": "Über, Danksagungen und Lizenzen",
 		"ja": "概要、クレジット、ライセンス", "zh-CN": "关于、致谢与许可", "ko": "소개, 크레딧 및 라이선스", "ru": "О проекте, авторы и лицензии"
 	},
-	"Voltar ao site": {
-		"en-US": "Back to the site", "es": "Volver al sitio", "fr": "Retour au site", "de": "Zurück zur Website",
-		"ja": "サイトに戻る", "zh-CN": "返回网站", "ko": "사이트로 돌아가기", "ru": "Вернуться на сайт"
-	},
 	"Sobre o projeto": {
 		"en-US": "About the project", "es": "Acerca del proyecto", "fr": "À propos du projet", "de": "Über das Projekt",
 		"ja": "プロジェクトについて", "zh-CN": "关于本项目", "ko": "프로젝트 소개", "ru": "О проекте"
@@ -230,5 +236,273 @@
 		"zh-CN": "请启用 JavaScript 以查看本地目录。",
 		"ko": "로컬 목록을 보려면 JavaScript를 켜세요.",
 		"ru": "Включите JavaScript, чтобы просмотреть локальный каталог."
+	},
+	"Um editor de roteiros de código aberto, baseado no Better Fountain e no Monaco.": {
+		"en-US": "An open-source screenplay editor, based on Better Fountain and Monaco.",
+		"es": "Un editor de guiones de código abierto, basado en Better Fountain y Monaco.",
+		"fr": "Un éditeur de scénarios open source, basé sur Better Fountain et Monaco.",
+		"de": "Ein quelloffener Drehbuch-Editor auf Basis von Better Fountain und Monaco.",
+		"ja": "Better FountainとMonacoをもとにした、オープンソースの脚本エディタです。",
+		"zh-CN": "开源的剧本编辑器，基于 Better Fountain 和 Monaco。",
+		"ko": "Better Fountain과 Monaco를 바탕으로 만든 오픈 소스 시나리오 편집기입니다.",
+		"ru": "Редактор сценариев с открытым кодом на основе Better Fountain и Monaco."
+	},
+	"Ver no GitHub": {
+		"en-US": "View on GitHub", "es": "Ver en GitHub", "fr": "Voir sur GitHub", "de": "Auf GitHub ansehen",
+		"ja": "GitHubで見る", "zh-CN": "在 GitHub 上查看", "ko": "GitHub에서 보기", "ru": "Открыть на GitHub"
+	},
+	"Download": {
+		"en-US": "Download", "es": "Descargar", "fr": "Télécharger", "de": "Download",
+		"ja": "ダウンロード", "zh-CN": "下载", "ko": "다운로드", "ru": "Скачать"
+	},
+	"Baixar": {
+		"en-US": "Download", "es": "Descargar", "fr": "Télécharger", "de": "Herunterladen",
+		"ja": "ダウンロード", "zh-CN": "下载", "ko": "다운로드", "ru": "Скачать"
+	},
+	"Baixar para {0}": {
+		"en-US": "Download for {0}", "es": "Descargar para {0}", "fr": "Télécharger pour {0}", "de": "Für {0} herunterladen",
+		"ja": "{0}版をダウンロード", "zh-CN": "下载 {0} 版", "ko": "{0}용 다운로드", "ru": "Скачать для {0}"
+	},
+	"Baixar o Orange Writer": {
+		"en-US": "Download Orange Writer", "es": "Descargar Orange Writer", "fr": "Télécharger Orange Writer", "de": "Orange Writer herunterladen",
+		"ja": "Orange Writerをダウンロード", "zh-CN": "下载 Orange Writer", "ko": "Orange Writer 다운로드", "ru": "Скачать Orange Writer"
+	},
+	"Baixe a versão mais recente do Orange Writer para macOS, Windows e Linux.": {
+		"en-US": "Download the latest version of Orange Writer for macOS, Windows, and Linux.",
+		"es": "Descarga la versión más reciente de Orange Writer para macOS, Windows y Linux.",
+		"fr": "Téléchargez la dernière version d’Orange Writer pour macOS, Windows et Linux.",
+		"de": "Lade die neueste Version von Orange Writer für macOS, Windows und Linux herunter.",
+		"ja": "macOS、Windows、Linux向けのOrange Writerの最新バージョンをダウンロードできます。",
+		"zh-CN": "下载适用于 macOS、Windows 和 Linux 的 Orange Writer 最新版本。",
+		"ko": "macOS, Windows, Linux용 Orange Writer 최신 버전을 다운로드하세요.",
+		"ru": "Скачайте последнюю версию Orange Writer для macOS, Windows и Linux."
+	},
+	"Escolha seu sistema.": {
+		"en-US": "Choose your system.", "es": "Elige tu sistema.", "fr": "Choisissez votre système.", "de": "Wähle dein System.",
+		"ja": "システムを選ぶ。", "zh-CN": "选择你的系统。", "ko": "시스템을 선택하세요.", "ru": "Выберите систему."
+	},
+	"Orange Writer para {0}.": {
+		"en-US": "Orange Writer for {0}.", "es": "Orange Writer para {0}.", "fr": "Orange Writer pour {0}.", "de": "Orange Writer für {0}.",
+		"ja": "{0}版 Orange Writer。", "zh-CN": "Orange Writer {0} 版。", "ko": "{0}용 Orange Writer.", "ru": "Orange Writer для {0}."
+	},
+	"Versão {0}": {
+		"en-US": "Version {0}", "es": "Versión {0}", "fr": "Version {0}", "de": "Version {0}",
+		"ja": "バージョン {0}", "zh-CN": "版本 {0}", "ko": "버전 {0}", "ru": "Версия {0}"
+	},
+	"Buscando a versão mais recente…": {
+		"en-US": "Looking for the latest version…",
+		"es": "Buscando la versión más reciente…",
+		"fr": "Recherche de la dernière version…",
+		"de": "Neueste Version wird gesucht …",
+		"ja": "最新バージョンを確認しています…",
+		"zh-CN": "正在查找最新版本…",
+		"ko": "최신 버전을 찾는 중…",
+		"ru": "Поиск последней версии…"
+	},
+	"Não foi possível consultar o GitHub agora. O botão abre a página de downloads de lá.": {
+		"en-US": "GitHub can’t be reached right now. The button opens the downloads page there.",
+		"es": "No se pudo consultar GitHub en este momento. El botón abre su página de descargas.",
+		"fr": "Impossible de consulter GitHub pour le moment. Le bouton ouvre la page de téléchargement sur GitHub.",
+		"de": "GitHub ist gerade nicht erreichbar. Die Schaltfläche öffnet die Download-Seite dort.",
+		"ja": "現在GitHubに接続できません。ボタンからGitHubのダウンロードページを開けます。",
+		"zh-CN": "暂时无法连接 GitHub。点按按钮可打开 GitHub 上的下载页面。",
+		"ko": "지금은 GitHub에 연결할 수 없습니다. 버튼을 누르면 GitHub의 다운로드 페이지가 열립니다.",
+		"ru": "Сейчас не удаётся связаться с GitHub. Кнопка откроет страницу загрузок на GitHub."
+	},
+	"A versão {0} ainda não tem arquivo para {1}.": {
+		"en-US": "Version {0} doesn’t have a file for {1} yet.",
+		"es": "La versión {0} todavía no tiene un archivo para {1}.",
+		"fr": "La version {0} n’a pas encore de fichier pour {1}.",
+		"de": "Für Version {0} gibt es noch keine Datei für {1}.",
+		"ja": "バージョン{0}には、まだ{1}用のファイルがありません。",
+		"zh-CN": "版本 {0} 还没有适用于 {1} 的文件。",
+		"ko": "버전 {0}에는 아직 {1}용 파일이 없습니다.",
+		"ru": "Для версии {0} пока нет файла для {1}."
+	},
+	"Outros sistemas": {
+		"en-US": "Other systems", "es": "Otros sistemas", "fr": "Autres systèmes", "de": "Andere Systeme",
+		"ja": "ほかのシステム", "zh-CN": "其他系统", "ko": "다른 시스템", "ru": "Другие системы"
+	},
+	"Intel ou AMD": {
+		"en-US": "Intel or AMD", "es": "Intel o AMD", "fr": "Intel ou AMD", "de": "Intel oder AMD",
+		"ja": "IntelまたはAMD", "zh-CN": "Intel 或 AMD", "ko": "Intel 또는 AMD", "ru": "Intel или AMD"
+	},
+	"Ubuntu e Debian": {
+		"en-US": "Ubuntu and Debian", "es": "Ubuntu y Debian", "fr": "Ubuntu et Debian", "de": "Ubuntu und Debian",
+		"ja": "UbuntuとDebian", "zh-CN": "Ubuntu 和 Debian", "ko": "Ubuntu 및 Debian", "ru": "Ubuntu и Debian"
+	},
+	"Outras distribuições": {
+		"en-US": "Other distributions", "es": "Otras distribuciones", "fr": "Autres distributions", "de": "Andere Distributionen",
+		"ja": "その他のディストリビューション", "zh-CN": "其他发行版", "ko": "기타 배포판", "ru": "Другие дистрибутивы"
+	},
+	"Abrir os downloads no GitHub": {
+		"en-US": "Open the downloads on GitHub",
+		"es": "Abrir las descargas en GitHub",
+		"fr": "Ouvrir les téléchargements sur GitHub",
+		"de": "Downloads auf GitHub öffnen",
+		"ja": "GitHubのダウンロードページを開く",
+		"zh-CN": "在 GitHub 上打开下载页面",
+		"ko": "GitHub에서 다운로드 열기",
+		"ru": "Открыть загрузки на GitHub"
+	},
+	"Antes de abrir.": {
+		"en-US": "Before you open it.", "es": "Antes de abrirlo.", "fr": "Avant de l’ouvrir.", "de": "Vor dem ersten Start.",
+		"ja": "開く前に。", "zh-CN": "打开之前。", "ko": "열기 전에.", "ru": "Перед запуском."
+	},
+	"Confira seu Mac.": {
+		"en-US": "Check your Mac.", "es": "Revisa tu Mac.", "fr": "Vérifiez votre Mac.", "de": "Prüfe deinen Mac.",
+		"ja": "Macを確認する。", "zh-CN": "检查你的 Mac。", "ko": "Mac을 확인하세요.", "ru": "Проверьте свой Mac."
+	},
+	"O app precisa do macOS 12 ou mais novo e de um processador da Apple, do M1 em diante.": {
+		"en-US": "The app needs macOS 12 or later and an Apple chip, M1 or newer.",
+		"es": "La app necesita macOS 12 o posterior y un chip de Apple, M1 o más reciente.",
+		"fr": "L’app nécessite macOS 12 ou une version ultérieure et une puce Apple, M1 ou plus récente.",
+		"de": "Die App braucht macOS 12 oder neuer und einen Apple-Chip, ab M1.",
+		"ja": "macOS 12以降と、M1以降のAppleチップが必要です。",
+		"zh-CN": "本应用需要 macOS 12 或更高版本，以及 M1 或更新的 Apple 芯片。",
+		"ko": "macOS 12 이상과 M1 이상의 Apple 칩이 필요합니다.",
+		"ru": "Нужны macOS 12 или новее и процессор Apple, M1 или новее."
+	},
+	"Mova para Aplicativos.": {
+		"en-US": "Move it to Applications.",
+		"es": "Muévelo a Aplicaciones.",
+		"fr": "Placez-le dans Applications.",
+		"de": "Lege die App in „Programme“.",
+		"ja": "「アプリケーション」に移す。",
+		"zh-CN": "移到“应用程序”。",
+		"ko": "응용 프로그램으로 옮기세요.",
+		"ru": "Перенесите в «Программы»."
+	},
+	"Extraia o .zip e arraste o Orange Writer para a pasta Aplicativos.": {
+		"en-US": "Unzip the file and drag Orange Writer to the Applications folder.",
+		"es": "Descomprime el .zip y arrastra Orange Writer a la carpeta Aplicaciones.",
+		"fr": "Décompressez le .zip et faites glisser Orange Writer dans le dossier Applications.",
+		"de": "Entpacke die .zip-Datei und ziehe Orange Writer in den Ordner „Programme“.",
+		"ja": ".zipを展開し、Orange Writerを「アプリケーション」フォルダにドラッグします。",
+		"zh-CN": "解压 .zip，然后将 Orange Writer 拖到“应用程序”文件夹。",
+		"ko": ".zip 파일의 압축을 풀고 Orange Writer를 응용 프로그램 폴더로 드래그하세요.",
+		"ru": "Распакуйте .zip и перетащите Orange Writer в папку «Программы»."
+	},
+	"Libere a primeira abertura.": {
+		"en-US": "Allow the first launch.",
+		"es": "Permite la primera apertura.",
+		"fr": "Autorisez la première ouverture.",
+		"de": "Erlaube den ersten Start.",
+		"ja": "最初の起動を許可する。",
+		"zh-CN": "允许首次打开。",
+		"ko": "첫 실행을 허용하세요.",
+		"ru": "Разрешите первый запуск."
+	},
+	"O app ainda não é notarizado pela Apple. Tente abrir uma vez e depois libere em Ajustes do Sistema, na seção Privacidade e Segurança.": {
+		"en-US": "The app isn’t notarized by Apple yet. Try to open it once, then allow it in System Settings, under Privacy & Security.",
+		"es": "La app todavía no está certificada por Apple. Intenta abrirla una vez y después permítela en Ajustes del Sistema, en Privacidad y seguridad.",
+		"fr": "L’app n’est pas encore notariée par Apple. Essayez de l’ouvrir une fois, puis autorisez-la dans Réglages Système, section Confidentialité et sécurité.",
+		"de": "Die App ist noch nicht von Apple notarisiert. Versuche einmal, sie zu öffnen, und erlaube sie dann in den Systemeinstellungen unter „Datenschutz & Sicherheit“.",
+		"ja": "このアプリはまだAppleの公証を受けていません。一度開こうとしてから、「システム設定」の「プライバシーとセキュリティ」で許可してください。",
+		"zh-CN": "本应用尚未经过 Apple 公证。请先尝试打开一次，然后在“系统设置”的“隐私与安全性”中允许打开。",
+		"ko": "이 앱은 아직 Apple의 공증을 받지 않았습니다. 한 번 열어 본 다음 시스템 설정의 개인정보 보호 및 보안에서 허용하세요.",
+		"ru": "Приложение пока не заверено в Apple. Попробуйте открыть его один раз, а затем разрешите запуск в Системных настройках, в разделе «Конфиденциальность и безопасность»."
+	},
+	"Extraia o .zip inteiro.": {
+		"en-US": "Unzip everything.",
+		"es": "Descomprime todo el .zip.",
+		"fr": "Décompressez tout le .zip.",
+		"de": "Entpacke die ganze .zip-Datei.",
+		"ja": ".zipをすべて展開する。",
+		"zh-CN": "完整解压 .zip。",
+		"ko": ".zip 파일 전체의 압축을 푸세요.",
+		"ru": "Распакуйте весь .zip."
+	},
+	"Depois abra Orange Writer.exe dentro da pasta. Não há instalador.": {
+		"en-US": "Then open Orange Writer.exe inside the folder. There is no installer.",
+		"es": "Después abre Orange Writer.exe dentro de la carpeta. No hay instalador.",
+		"fr": "Ouvrez ensuite Orange Writer.exe dans le dossier. Il n’y a pas de programme d’installation.",
+		"de": "Öffne dann Orange Writer.exe im Ordner. Es gibt kein Installationsprogramm.",
+		"ja": "フォルダ内のOrange Writer.exeを開きます。インストーラーはありません。",
+		"zh-CN": "然后打开文件夹中的 Orange Writer.exe。无需安装程序。",
+		"ko": "그런 다음 폴더 안의 Orange Writer.exe를 여세요. 설치 프로그램은 없습니다.",
+		"ru": "Затем откройте Orange Writer.exe в папке. Установщика нет."
+	},
+	"Passe pelo aviso do Windows.": {
+		"en-US": "Get past the Windows warning.",
+		"es": "Supera el aviso de Windows.",
+		"fr": "Passez l’avertissement de Windows.",
+		"de": "Bestätige die Windows-Warnung.",
+		"ja": "Windowsの警告を通過する。",
+		"zh-CN": "通过 Windows 警告。",
+		"ko": "Windows 경고를 넘기세요.",
+		"ru": "Пропустите предупреждение Windows."
+	},
+	"O app ainda não tem assinatura digital. No aviso do SmartScreen, escolha Mais informações e depois Executar assim mesmo.": {
+		"en-US": "The app isn’t digitally signed yet. In the SmartScreen warning, choose More info, then Run anyway.",
+		"es": "La app todavía no tiene firma digital. En el aviso de SmartScreen, elige Más información y después Ejecutar de todas formas.",
+		"fr": "L’app n’a pas encore de signature numérique. Dans l’avertissement SmartScreen, choisissez Informations complémentaires, puis Exécuter quand même.",
+		"de": "Die App ist noch nicht digital signiert. Wähle in der SmartScreen-Warnung „Weitere Informationen“ und dann „Trotzdem ausführen“.",
+		"ja": "このアプリにはまだデジタル署名がありません。SmartScreenの警告で「詳細情報」を選び、「実行」を選んでください。",
+		"zh-CN": "本应用尚无数字签名。在 SmartScreen 警告中选择“更多信息”，然后选择“仍要运行”。",
+		"ko": "이 앱에는 아직 디지털 서명이 없습니다. SmartScreen 경고에서 추가 정보를 선택한 다음 실행을 선택하세요.",
+		"ru": "У приложения пока нет цифровой подписи. В предупреждении SmartScreen выберите «Подробнее», затем «Выполнить в любом случае»."
+	},
+	"No Ubuntu e no Debian, use o .deb.": {
+		"en-US": "On Ubuntu and Debian, use the .deb.",
+		"es": "En Ubuntu y Debian, usa el .deb.",
+		"fr": "Sur Ubuntu et Debian, utilisez le .deb.",
+		"de": "Nimm unter Ubuntu und Debian die .deb-Datei.",
+		"ja": "UbuntuとDebianでは.debを使う。",
+		"zh-CN": "在 Ubuntu 和 Debian 上使用 .deb。",
+		"ko": "Ubuntu와 Debian에서는 .deb를 사용하세요.",
+		"ru": "Для Ubuntu и Debian берите .deb."
+	},
+	"Ele põe o app no menu, abre os arquivos .fountain e dá a permissão de que o app precisa para funcionar no Ubuntu.": {
+		"en-US": "It adds the app to the menu, opens .fountain files, and sets the permission the app needs to run on Ubuntu.",
+		"es": "Añade la app al menú, abre los archivos .fountain y concede el permiso que la app necesita para funcionar en Ubuntu.",
+		"fr": "Il ajoute l’app au menu, ouvre les fichiers .fountain et accorde l’autorisation dont l’app a besoin pour fonctionner sur Ubuntu.",
+		"de": "Sie fügt die App zum Menü hinzu, öffnet .fountain-Dateien und setzt die Berechtigung, die die App unter Ubuntu braucht.",
+		"ja": "アプリをメニューに追加し、.fountainファイルを関連付け、Ubuntuでの動作に必要な権限を設定します。",
+		"zh-CN": "它会将应用添加到菜单、关联 .fountain 文件，并设置应用在 Ubuntu 上运行所需的权限。",
+		"ko": "앱을 메뉴에 추가하고 .fountain 파일을 연결하며, Ubuntu에서 실행하는 데 필요한 권한을 설정합니다.",
+		"ru": "Он добавляет приложение в меню, открывает файлы .fountain и задаёт разрешение, без которого приложение не работает в Ubuntu."
+	},
+	"Nas outras distribuições, use o .tar.gz.": {
+		"en-US": "On other distributions, use the .tar.gz.",
+		"es": "En otras distribuciones, usa el .tar.gz.",
+		"fr": "Sur les autres distributions, utilisez le .tar.gz.",
+		"de": "Nimm für andere Distributionen die .tar.gz-Datei.",
+		"ja": "ほかのディストリビューションでは.tar.gzを使う。",
+		"zh-CN": "在其他发行版上使用 .tar.gz。",
+		"ko": "다른 배포판에서는 .tar.gz를 사용하세요.",
+		"ru": "Для других дистрибутивов берите .tar.gz."
+	},
+	"Extraia tudo e abra o arquivo orange-writer dentro da pasta.": {
+		"en-US": "Extract everything and open the orange-writer file inside the folder.",
+		"es": "Extrae todo y abre el archivo orange-writer dentro de la carpeta.",
+		"fr": "Extrayez tout et ouvrez le fichier orange-writer dans le dossier.",
+		"de": "Entpacke alles und öffne die Datei orange-writer im Ordner.",
+		"ja": "すべて展開し、フォルダ内のorange-writerを開きます。",
+		"zh-CN": "全部解压后，打开文件夹中的 orange-writer 文件。",
+		"ko": "모두 압축을 풀고 폴더 안의 orange-writer 파일을 여세요.",
+		"ru": "Распакуйте всё и откройте файл orange-writer в папке."
+	},
+	"O código está no GitHub.": {
+		"en-US": "The code is on GitHub.", "es": "El código está en GitHub.", "fr": "Le code est sur GitHub.", "de": "Der Code ist auf GitHub.",
+		"ja": "GitHubで公開中。", "zh-CN": "代码在 GitHub 上。", "ko": "코드는 GitHub에 있습니다.", "ru": "Код открыт на GitHub."
+	},
+	"Acompanhe o projeto, relate um problema ou baixe uma versão anterior.": {
+		"en-US": "Follow the project, report an issue, or download an earlier version.",
+		"es": "Sigue el proyecto, informa de un problema o descarga una versión anterior.",
+		"fr": "Suivez le projet, signalez un problème ou téléchargez une version antérieure.",
+		"de": "Verfolge das Projekt, melde ein Problem oder lade eine frühere Version herunter.",
+		"ja": "プロジェクトの確認、問題の報告、以前のバージョンのダウンロードができます。",
+		"zh-CN": "关注项目进展、报告问题，或下载早期版本。",
+		"ko": "프로젝트를 살펴보고, 문제를 신고하거나, 이전 버전을 다운로드하세요.",
+		"ru": "Следите за проектом, сообщайте о проблемах или скачивайте прежние версии."
+	},
+	"Relatar um problema": {
+		"en-US": "Report an issue", "es": "Informar de un problema", "fr": "Signaler un problème", "de": "Problem melden",
+		"ja": "問題を報告", "zh-CN": "报告问题", "ko": "문제 신고", "ru": "Сообщить о проблеме"
+	},
+	"Versões anteriores": {
+		"en-US": "Earlier versions", "es": "Versiones anteriores", "fr": "Versions antérieures", "de": "Frühere Versionen",
+		"ja": "以前のバージョン", "zh-CN": "早期版本", "ko": "이전 버전", "ru": "Прежние версии"
 	}
 }
