@@ -121,17 +121,13 @@ test('o tema padrão vem no app como VSIX e dá uma cor legível a cada parte do
 	const { Registry, INITIAL } = require('vscode-textmate');
 	const onig = require('vscode-oniguruma');
 	const themes = extractThemes(await fs.readFile(path.join(__dirname, '../dist/themes/orange-juice.vsix')));
-	assert.equal(themes.length, 1);
-	const [{ base, name, colors, tokens }] = themes;
-	assert.deepEqual([base, name], ['vs', 'Orange Juice']);
+	assert.deepEqual(themes.map(({ base, name }) => [base, name]), [['vs', 'Orange Juice'], ['vs-dark', 'Orange Juice Dark']]);
+	const [light, dark] = themes;
+	assert.deepEqual(Object.keys(dark.colors), Object.keys(light.colors));
+	assert.deepEqual(dark.tokens.map(token => token.scope), light.tokens.map(token => token.scope));
 	const luminance = hex => [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255)
 		.map(c => c <= .04045 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4).reduce((sum, c, i) => sum + c * [.2126, .7152, .0722][i], 0);
 	const contrast = (a, b) => { const [low, high] = [luminance(a), luminance(b)].sort((x, y) => x - y); return (high + .05) / (low + .05); };
-	const background = colors['editor.background'], ink = colors['editor.foreground'];
-	for (const color of [ink, ...tokens.map(token => token.settings.foreground)]) assert.ok(contrast(color, background) >= 4.5, color);
-	assert.ok(contrast(ink, colors['sideBar.background']) >= 7);
-	assert.ok(contrast(colors['button.foreground'], colors['button.background']) >= 4.5);
-
 	const { buffer, byteOffset, byteLength } = await fs.readFile(require.resolve('vscode-oniguruma/release/onig.wasm'));
 	await onig.loadWASM(buffer.slice(byteOffset, byteOffset + byteLength));
 	const syntax = JSON.parse(await fs.readFile(path.join(__dirname, '../.build/extension/syntaxes/fountain.tmLanguage.json'), 'utf8'));
@@ -140,21 +136,28 @@ test('o tema padrão vem no app como VSIX e dá uma cor legível a cada parte do
 		loadGrammar: async scope => scope === syntax.scopeName ? syntax : null
 	});
 	const grammar = await registry.loadGrammar(syntax.scopeName);
-	registry.setTheme({ settings: [{ settings: { foreground: ink, background } }, ...tokens] });
-	const palette = registry.getColorMap();
-	let state = INITIAL;
-	const colorAt = {};
-	const lines = ['Title: Maré', '', '# Ato', '', '= Resumo', '', 'INT. CASA - DIA #1#', '', 'Ana entra. [[rever]]', '', 'ANA (V.O.)', '(baixo)', 'Olá.', '~Canta', '', 'CORTA TO:', '', '/* fora */', '', '==='];
-	for (const line of lines) {
-		const { tokens: found, ruleStack } = grammar.tokenizeLine2(line, state);
-		state = ruleStack;
-		for (let i = 0; i < found.length; i += 2) colorAt[line.slice(found[i], found[i + 2])] = palette[found[i + 1] >>> 15 & 511];
+	for (const { colors, tokens } of themes) {
+		const background = colors['editor.background'], ink = colors['editor.foreground'];
+		for (const color of [ink, ...tokens.map(token => token.settings.foreground)]) assert.ok(contrast(color, background) >= 4.5, color);
+		assert.ok(contrast(ink, colors['sideBar.background']) >= 7);
+		assert.ok(contrast(colors['button.foreground'], colors['button.background']) >= 4.5);
+
+		registry.setTheme({ settings: [{ settings: { foreground: ink, background } }, ...tokens] });
+		const palette = registry.getColorMap();
+		let state = INITIAL;
+		const colorAt = {};
+		const lines = ['Title: Maré', '', '# Ato', '', '= Resumo', '', 'INT. CASA - DIA #1#', '', 'Ana entra. [[rever]]', '', 'ANA (V.O.)', '(baixo)', 'Olá.', '~Canta', '', 'CORTA TO:', '', '/* fora */', '', '==='];
+		for (const line of lines) {
+			const { tokens: found, ruleStack } = grammar.tokenizeLine2(line, state);
+			state = ruleStack;
+			for (let i = 0; i < found.length; i += 2) colorAt[line.slice(found[i], found[i + 2])] = palette[found[i + 1] >>> 15 & 511];
+		}
+		const parts = ['Title', ': Maré', '# Ato', '= Resumo', 'INT. CASA - DIA ', '#1#', 'Ana entra. ', '[[rever]]', 'ANA ', '(V.O.)', '(baixo)', 'Olá.', '~Canta', 'CORTA TO:', '/* fora */', '==='];
+		const color = Object.fromEntries(parts.map(part => [part, colorAt[part] ?? assert.fail(part + ' em ' + JSON.stringify(colorAt))]));
+		assert.equal(color['Ana entra. '], ink.toUpperCase());
+		const distinct = ['# Ato', '= Resumo', 'INT. CASA - DIA ', '#1#', 'Ana entra. ', '[[rever]]', 'ANA ', '(baixo)', 'Olá.', '~Canta', '/* fora */', '==='];
+		assert.equal(new Set(distinct.map(part => color[part])).size, distinct.length, JSON.stringify(color));
 	}
-	const parts = ['Title', ': Maré', '# Ato', '= Resumo', 'INT. CASA - DIA ', '#1#', 'Ana entra. ', '[[rever]]', 'ANA ', '(V.O.)', '(baixo)', 'Olá.', '~Canta', 'CORTA TO:', '/* fora */', '==='];
-	const color = Object.fromEntries(parts.map(part => [part, colorAt[part] ?? assert.fail(part + ' em ' + JSON.stringify(colorAt))]));
-	assert.equal(color['Ana entra. '], ink.toUpperCase());
-	const distinct = ['# Ato', '= Resumo', 'INT. CASA - DIA ', '#1#', 'Ana entra. ', '[[rever]]', 'ANA ', '(baixo)', 'Olá.', '~Canta', '/* fora */', '==='];
-	assert.equal(new Set(distinct.map(part => color[part])).size, distinct.length, JSON.stringify(color));
 });
 
 const plain = html => html.replace(/<[^>]+>/g, '');

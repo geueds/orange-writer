@@ -1,14 +1,17 @@
 {
 	"name": "orange-juice",
 	"displayName": "Orange Juice",
-	"description": "O tema do Orange Writer: papel cor de suco, casca nos cabeçalhos e folha nos personagens. Feito para escrever roteiros em Fountain.",
-	"version": "1.0.0",
+	"description": "O tema do Orange Writer: papel cor de suco, casca nos cabeçalhos e folha nos personagens. Tem versão clara e escura. Feito para escrever roteiros em Fountain.",
+	"version": "1.1.0",
 	"publisher": "orangewriter",
 	"engines": { "vscode": "^1.70.0" },
 	"categories": ["Themes"],
-	"keywords": ["fountain", "roteiro", "screenplay", "orange", "light"],
+	"keywords": ["fountain", "roteiro", "screenplay", "orange", "light", "dark"],
 	"icon": "icon.png",
 	"contributes": {
-		"themes": [{ "label": "Orange Juice", "uiTheme": "vs", "path": "./themes/orange-juice.json" }]
+		"themes": [
+			{ "label": "Orange Juice", "uiTheme": "vs", "path": "./themes/orange-juice.json" },
+			{ "label": "Orange Juice Dark", "uiTheme": "vs-dark", "path": "./themes/orange-juice-dark.json" }
+		]
 	}
 }
