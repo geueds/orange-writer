@@ -340,7 +340,7 @@ async function action(key) {
 }
 for (const b of document.querySelectorAll('[data-action]')) b.onclick = () => action(b.dataset.action);
 for (const b of document.querySelectorAll('[data-section]')) b.onclick = () => {
-	$('nav .active').classList.remove('active'); b.classList.add('active');
+	$('aside nav .active').classList.remove('active'); b.classList.add('active');
 	section = b.dataset.section; outline();
 };
 dialog.querySelector('.dialogtop button').onclick = () => dialog.close();
