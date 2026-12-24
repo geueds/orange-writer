@@ -3,6 +3,7 @@
   "productName": "Orange Writer",
   "version": "0.1.1",
   "private": true,
+  "license": "MIT",
   "main": "dist/main.cjs",
   "scripts": {
     "build": "node scripts/build.mjs",
