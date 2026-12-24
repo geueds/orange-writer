@@ -1,6 +1,7 @@
 import { editor, languages, Range } from './editor.js';
 import { MetadataConsts, TokenMetadata } from '../vscode/src/vs/editor/common/encodedTokenAttributes';
 import { emphasis, italic, bold, underline } from './emphasis.cjs';
+import { margin } from './margins.js';
 import * as tm from 'vscode-textmate';
 import * as onig from 'vscode-oniguruma';
 import wasm from 'vscode-oniguruma/release/onig.wasm';
@@ -101,21 +102,29 @@ const themeSettings = (theme, { foreground, background }) => ({ settings: [{ set
 const sampleLines = [
 	['scene', 'INT. DR. MELFI\'S WAITING ROOM - DAY #1#'], ['', ''],
 	['action', 'THOMAS SOPRANO, 40, sits and waits. Uneasily. Staring confusedly at a vaguely erotic Klimpt reproduction. Inner door opens. DR. JENNIFER MELFI (attractive, 35) appears.'], ['', ''],
-	['character', 'MELFI'], ['dialogue', 'Mr. Soprano?']
+	['character', 'MELFI'], ['dialogue', 'Mr. Soprano?'], ['', ''],
+	['scene', 'INT. DR. MELFI\'S OFFICE - DAY #2#'], ['', ''],
+	['action', 'Melfi gestures Tommy to a choice of seating.'], ['', ''],
+	['character', 'MELFI'], ['dialogue', 'Have a seat.']
 ];
 
+// The scene is wider than its card, which cuts it, so the lines wrap out of sight.
+// It always has the Live Margins, here as a percentage of its width.
 export function paintSample(node, theme) {
 	const base = baseColors(theme);
 	node.classList.add('sample');
 	node.style.backgroundColor = base.background;
 	node.style.color = base.foreground;
-	if (!sampleGrammar) { node.textContent = sampleLines.map(([, line]) => line).join('\n'); return; }
-	samples.setTheme(themeSettings(theme, base));
-	const palette = samples.getColorMap();
+	if (sampleGrammar) samples.setTheme(themeSettings(theme, base));
+	const palette = samples?.getColorMap();
+	const scene = document.createElement('div');
+	node.replaceChildren(scene);
 	let state = tm.INITIAL;
-	node.replaceChildren(...sampleLines.map(([kind, line]) => {
+	scene.append(...sampleLines.map(([kind, line]) => {
 		const row = document.createElement('div');
-		row.className = kind;
+		const { indent, end } = margin(kind, 100) ?? { indent: 0, end: 100 };
+		row.style.padding = `0 ${100 - end}% 0 ${indent}%`;
+		if (!sampleGrammar) { row.textContent = line; return row; }
 		const { tokens, ruleStack } = sampleGrammar.tokenizeLine2(line, state);
 		state = ruleStack;
 		for (let i = 0; line && i < tokens.length; i += 2) {

@@ -122,7 +122,7 @@ main:has(#drawer:not([hidden])) aside{display:none}
 #drawer .message{position:sticky;bottom:-18px;margin:12px -16px -18px;padding:12px 16px;background:var(--rail);border-top:1px solid var(--line)}
 .themes{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:12px}
 .themes>p,.themes>.outlined:not(.more){grid-column:1/-1;margin:0}
-.themes>.slot,.themes>.more{grid-column:auto;display:grid;place-content:center;text-align:center;min-height:190px;border:1px dashed var(--line);border-radius:9px;padding:12px;font-size:12px;color:var(--muted)}
+.themes>.slot,.themes>.more{grid-column:auto;display:grid;place-content:center;text-align:center;min-height:230px;border:1px dashed var(--line);border-radius:9px;padding:12px;font-size:12px;color:var(--muted)}
 .theme-card{display:flex;flex-direction:column;align-items:stretch;padding:0;gap:0;text-align:left;border:1px solid var(--line);border-radius:9px;overflow:hidden;white-space:normal;min-width:0}
 .theme-card:hover{border-color:var(--muted)}
 .theme-card>b{padding:7px 10px;font-weight:550;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;border-top:1px solid var(--line)}
@@ -134,10 +134,9 @@ main:has(#drawer:not([hidden])) aside{display:none}
 .owned>.theme-card>b{padding-right:36px}
 .uninstall{position:absolute;right:4px;bottom:4px;display:grid;place-content:center;width:24px;min-height:24px;padding:0;color:var(--muted)}
 .uninstall:is(:hover,:focus-visible){background:var(--hover);color:var(--ink)}
-.sample{flex:1;font:10px/1.5 'Courier Prime Sans','Courier Prime',monospace;padding:12px 10px;white-space:pre-wrap;user-select:none}
-.sample>div{min-height:.8em}
-.sample .character{padding-left:38%}
-.sample .dialogue{padding-left:20%}
+.sample{flex:1;font:10px/1.5 'Courier Prime Sans','Courier Prime',monospace;padding:12px 10px;white-space:pre-wrap;user-select:none;overflow:hidden}
+.sample>div{width:200%}
+.sample>div>div{min-height:.8em}
 fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:12px 0 4px;display:grid;gap:4px;min-width:0}
 legend{float:left;font-weight:600;padding:0 0 4px}
 fieldset label{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:34px}

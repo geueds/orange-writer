@@ -14,7 +14,7 @@ function dimensions(type, columns) {
 	};
 }
 
-function margin(type, columns, length) {
+export function margin(type, columns, length) {
 	if (roles.includes(type)) return dimensions(type, columns);
 	if (type === 'transition' || type === 'centered') {
 		const space = Math.max(0, columns - length);
