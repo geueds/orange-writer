@@ -1,0 +1,54 @@
+/* Só o que é da página inicial. As cores, as letras e as peças estão em sistema.css, e o que as páginas têm em comum, em comum.css. */
+@font-face{font-family:"Courier Prime Sans";src:url(demo/courier-prime-sans.ttf);font-display:swap}
+/* O app vivo tem as próprias letras e cores, e não herda as da página. */
+#demo,#escrita,.pagina{font:16px/normal var(--font-marca);letter-spacing:0;-webkit-font-smoothing:auto;text-rendering:auto}
+
+/* Abertura */
+.abertura{padding-top:var(--esp-12)}
+.frase{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--esp-12);align-items:center;margin-bottom:var(--esp-16)}
+.frase h1{max-width:7.4em;font-size:clamp(52px,7.4vw,88px)}
+.frase .destaque{display:flex;flex-wrap:wrap;align-items:center;gap:var(--esp-3) var(--esp-4);margin-top:var(--esp-6)}
+.frase .ow-selo{white-space:nowrap}
+.frase img{display:block;width:100%;height:auto}
+#editor{scroll-margin-top:var(--esp-6)}
+#demo{height:clamp(470px,60vw,690px)}
+
+/* Modos e temas da janela viva. A faixa começa depois da janela e sem fundo, para a sombra não cair nos botões. */
+.ow-faixa.atravessa+.escrever{z-index:2;margin-top:calc(var(--passa,160px) + var(--esp-8));padding-top:0;background:none}
+.controles{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--esp-3)}
+.modos{display:inline-flex;gap:2px;padding:4px;border-radius:var(--raio-pilula);background:var(--bagaco)}
+.modos button{display:inline-flex;align-items:center;gap:var(--esp-2);min-height:44px;padding:8px 18px;border:0;border-radius:var(--raio-pilula);background:none;color:var(--tinta);font:600 15px/1.25 var(--font-marca);letter-spacing:-.01em;white-space:nowrap;cursor:pointer;transition:background-color .15s,color .15s}
+.modos button:hover{background:var(--fio)}
+.modos [aria-pressed=true],.modos [aria-pressed=true]:hover{background:var(--escrita);color:var(--branco)}
+.temas button::before{content:"";width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--fundo) 50%,var(--cor) 50%);box-shadow:0 0 0 1px #8b857a80}
+button[data-tema=orange-juice]{--fundo:#fff8e9;--cor:#e06500}button[data-tema=papel]{--fundo:#fff;--cor:#236354}button[data-tema=dark-2026]{--fundo:#121314;--cor:#297aa0}
+
+/* Seções */
+.entrada{display:grid;grid-template-columns:1fr 1fr;gap:var(--esp-6) var(--esp-16);align-items:end;margin-top:var(--esp-24);scroll-margin-top:var(--esp-12)}
+.entrada .destaque{color:var(--tinta-suave)}
+.par{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:var(--esp-16);align-items:center;margin-top:var(--esp-16)}
+.par.previa{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);margin-top:0}
+.par .rotulo{margin-bottom:var(--esp-3);color:var(--casca-texto)}
+.par :is(h2,h3)+p{max-width:34em;margin-top:var(--esp-6);color:var(--tinta-suave)}
+#escrita{overflow:hidden;border-radius:var(--raio-m);box-shadow:var(--sombra-janela)}
+.pagina{aspect-ratio:210/297;overflow:hidden;background:var(--branco);box-shadow:var(--sombra-janela)}
+.cartoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--esp-6)}
+
+@media(max-width:900px){
+ .entrada,.par,.par.previa,.cartoes{grid-template-columns:minmax(0,1fr)}
+ .par{gap:var(--esp-12)}
+ .par.previa .pagina{width:100%;max-width:520px}
+}
+@media(max-width:700px){
+ .abertura{padding-top:var(--esp-6)}
+ .frase{grid-template-columns:minmax(0,1fr);margin-bottom:var(--esp-12)}
+ .frase img{display:none}
+ #demo{height:min(500px,74svh)}
+ .ow-faixa.atravessa+.escrever{margin-top:calc(48px + var(--esp-6))}
+ .modos button{padding:8px 13px;font-size:14px}
+ .entrada{margin-top:var(--esp-16)}
+ .par{margin-top:var(--esp-12)}
+}
+@media(max-width:380px){.modos button{padding:8px 10px;font-size:13px}}
+@media(max-width:340px){.frase h1{font-size:44px}.modos button{white-space:normal}.temas button::before{display:none}}
+@media(prefers-reduced-motion:reduce){.modos button{transition:none}}

@@ -1,0 +1,34 @@
+/* O que as páginas do site têm em comum: topo, menu de línguas, botões, rodapé e o ajuste das letras em cada língua. */
+html{scroll-behavior:smooth}
+.ow-pagina p{text-wrap:pretty}
+.ow-pagina [hidden]{display:none}
+nav a{white-space:nowrap}
+h2,h3{overflow-wrap:anywhere}
+
+/* Topo. Fica acima da abertura para o menu de línguas abrir por cima dela. */
+.ow-faixa.topo{z-index:3;padding-block:0}
+.idiomas{position:relative}
+.idiomas summary{display:flex;align-items:center;gap:var(--esp-2);min-height:44px;border-radius:var(--raio-p);cursor:pointer;list-style:none}
+.idiomas summary::-webkit-details-marker{display:none}
+.idiomas summary:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
+.idiomas ul{position:absolute;right:-12px;top:calc(100% + 4px);z-index:5;min-width:190px;padding:var(--esp-2);border-radius:var(--raio-m);background:var(--branco);box-shadow:var(--sombra-janela)}
+.ow-cabecalho nav .idiomas a{display:flex;min-height:40px;padding:0 var(--esp-3);border-radius:var(--raio-p);color:var(--escrita);font-weight:500}
+.ow-cabecalho nav .idiomas a:is(:hover,[aria-current]){background:var(--bagaco);text-decoration:none}
+.ow-cabecalho nav .idiomas [aria-current]{font-weight:650}
+
+.botoes{display:flex;flex-wrap:wrap;gap:var(--esp-3);margin-top:var(--esp-8)}
+/* A marca do GitHub é cheia. Os outros ícones são de traço. */
+.ow-icone.github{fill:currentColor;stroke:none}
+.fim{padding-block:var(--esp-12)}
+
+/* As letras da marca só cobrem o alfabeto latino. As outras escritas não apertam as letras. */
+:is(:lang(ru),:lang(ja),:lang(zh),:lang(ko)) :is(h1,h2,h3){font-weight:700;letter-spacing:0;line-height:1.15}
+:is(:lang(ja),:lang(zh),:lang(ko)) :is(h1,h2,h3){line-height:1.25}
+:is(:lang(ja),:lang(zh),:lang(ko)) .destaque{letter-spacing:0;line-height:1.6}
+:is(:lang(ja),:lang(zh),:lang(ko)) p em{font-style:normal}
+:lang(ja) :is(h1,h2,h3){word-break:auto-phrase}
+:lang(ko){word-break:keep-all}
+
+@media(max-width:780px){.idiomas summary span{display:none}}
+@media(max-width:700px){.ow-faixa.topo{padding-block:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
