@@ -4,6 +4,7 @@
 /node_modules/
 /release/
 /site/
+/sopranos/
 /vendor/
 .DS_Store
 *.log
