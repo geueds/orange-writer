@@ -130,6 +130,10 @@ main:has(#drawer:not([hidden])) aside{display:none}
 .theme-card.active{outline:2px solid var(--accent);outline-offset:1px}
 .theme-card.active>b::before{content:'✓ '}
 .theme-card:disabled{opacity:.7}
+.owned{position:relative;display:grid;grid-template-columns:minmax(0,1fr)}
+.owned>.theme-card>b{padding-right:36px}
+.uninstall{position:absolute;right:4px;bottom:4px;display:grid;place-content:center;width:24px;min-height:24px;padding:0;color:var(--muted)}
+.uninstall:is(:hover,:focus-visible){background:var(--hover);color:var(--ink)}
 .sample{flex:1;font:10px/1.5 'Courier Prime Sans','Courier Prime',monospace;padding:12px 10px;white-space:pre-wrap;user-select:none}
 .sample>div{min-height:.8em}
 .sample .character{padding-left:38%}

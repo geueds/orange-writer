@@ -290,6 +290,30 @@ async function importTheme(session) {
 	return storeThemes(themes.extractThemes(await fs.readFile(filePaths[0])));
 }
 
+// A package may have brought variants nobody asked for, so one can leave alone or take the others along.
+async function uninstallTheme(session, id) {
+	const list = await installed();
+	const theme = list.find(theme => theme.id === id);
+	if (!theme) return [id];
+	const others = list.filter(other => other !== theme && themes.packageOf(other.id) === themes.packageOf(id));
+	const names = others.map(({ name }) => name).join(', ');
+	const { response } = await dialog.showMessageBox(parent(session), {
+		type: 'question', message: t('Desinstalar “{0}”?', theme.name), noLink: true,
+		...(others.length ? {
+			detail: t('O mesmo pacote trouxe também: {0}.', names),
+			buttons: [t('Só este tema'), t('Todo o pacote'), t('Cancelar')], defaultId: 2, cancelId: 2
+		} : {
+			detail: t('Para usar este tema de novo, será preciso instalá-lo outra vez.'),
+			buttons: [t('Desinstalar'), t('Cancelar')], defaultId: 1, cancelId: 1
+		})
+	});
+	if (response === (others.length ? 2 : 1)) return;
+	const gone = [theme, ...response === 1 ? others : []].map(({ id }) => id);
+	await files.writeAtomic(themeFile, JSON.stringify((await installed()).filter(({ id }) => !gone.includes(id))));
+	broadcast('uninstalled', gone);
+	return gone;
+}
+
 async function confirm(session, message, detail, button) {
 	return (await dialog.showMessageBox(parent(session), {
 		type: 'question', message, detail, buttons: [button, t('Cancelar')], defaultId: 1, cancelId: 1, noLink: true
@@ -327,9 +351,9 @@ async function versionControl(session, operation, input) {
 
 const handlers = {
 	start: async (_session, owner) => {
-		const list = [...themes.builtinThemes(), ...await installed()];
+		const list = await installed();
 		setImmediate(() => windows.start(owner));
-		return { themes: list, options, menus: menuList };
+		return { themes: themes.builtinThemes(), installed: list, options, menus: menuList };
 	},
 	newScript: session => { createTab(null, session); },
 	open: session => open(session),
@@ -359,6 +383,7 @@ const handlers = {
 	searchThemes: (_session, query) => themes.search(query),
 	sampleTheme: (_session, ...args) => themes.sample(...args),
 	installTheme: async (_session, id) => storeThemes(await themes.install(id)),
+	uninstallTheme,
 	confirmDiscard: async session => {
 		const { response } = await dialog.showMessageBox(parent(session), {
 			type: 'warning', message: t('Salvar as alterações em “{0}”?', displayName(session)),

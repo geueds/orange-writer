@@ -1,7 +1,7 @@
 const { contextBridge, ipcRenderer } = require('electron');
 const methods = [
 	'start', 'newScript', 'open', 'save', 'pdf', 'html', 'pages', 'analyze', 'complete', 'numberScenes', 'git', 'versions', 'options',
-	'setLanguage', 'setGender', 'importTheme', 'searchThemes', 'sampleTheme', 'installTheme', 'confirmDiscard'
+	'setLanguage', 'setGender', 'importTheme', 'searchThemes', 'sampleTheme', 'installTheme', 'uninstallTheme', 'confirmDiscard'
 ];
 const listen = channel => callback => ipcRenderer.on(channel, (_, ...args) => callback(...args));
 const argument = name => process.argv.find(text => text.startsWith('--' + name + '='))?.split('=')[1];
@@ -22,6 +22,7 @@ contextBridge.exposeInMainWorld('studio', {
 	onDocument: listen('document'),
 	onOptions: listen('options'),
 	onTheme: listen('theme'),
+	onUninstalled: listen('uninstalled'),
 	onLanguage: listen('language'),
 	onError: listen('error'),
 	close: id => ipcRenderer.send('close-confirmed', id),

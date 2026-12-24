@@ -81,6 +81,9 @@ function packageTexts(read) {
 	};
 }
 
+// Every variant carries the name of the package that brought it.
+const packageOf = id => String(id).split('/')[0];
+
 function readThemes(read, limit) {
 	const manifest = readJson(read('extension/package.json'));
 	const text = packageTexts(read);
@@ -221,4 +224,4 @@ async function install(id) {
 	return extractThemes(await downloadPackage(id));
 }
 
-module.exports = { builtinThemes, defaultLook, extractThemes, search, sample, install, maxBytes };
+module.exports = { packageOf, builtinThemes, defaultLook, extractThemes, search, sample, install, maxBytes };

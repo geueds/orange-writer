@@ -4,7 +4,7 @@ import { initializeGrammar, applyTheme, paper } from './language.js';
 import { liveMargins } from './margins.js';
 import { pagePreview } from './preview.js';
 import {
-	$, api, dialog, drawer, element, select, error, notify, closeDrawer, themePanel, optionsPanel, highlightsPanel, gitPanel, helpPanel, loadThemes, receiveTheme, receiveLanguage
+	$, api, dialog, drawer, element, select, error, notify, closeDrawer, themePanel, optionsPanel, highlightsPanel, gitPanel, helpPanel, loadThemes, receiveTheme, forgetThemes, receiveLanguage
 } from './panels.js';
 import { tabBar } from './tabs.js';
 import { menuBar } from './menubar.js';
@@ -371,6 +371,7 @@ if (!api.mac) addEventListener('keydown', event => {
 }, true);
 api.onOptions(configure);
 api.onTheme(receiveTheme);
+api.onUninstalled(forgetThemes);
 api.onLanguage(changeLanguage);
 api.onError(notify);
 // Reload Monaco’s measurements once all four bundled styles are ready.
@@ -383,6 +384,6 @@ api.start().then(async data => {
 	configure(data.options);
 	if (data.menus) drawMenus(data.menus);
 	await initializeGrammar();
-	loadThemes(data.themes);
+	loadThemes(data.themes, data.installed);
 	api.ready();
 }).catch(error);

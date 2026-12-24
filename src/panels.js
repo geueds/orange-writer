@@ -1,7 +1,8 @@
 import { applyTheme, baseColors, interfaceColors, paintSample, paper } from './language.js';
 import { sections } from './options.cjs';
-import { languages, t } from './i18n.cjs';
+import { languages, plural, t } from './i18n.cjs';
 import { shortcuts } from './locale.js';
+import { createElement, Trash } from 'lucide';
 
 export const $ = selector => document.querySelector(selector);
 export const api = window.studio;
@@ -10,6 +11,8 @@ export const drawer = $('#drawer');
 let host = dialog;
 let body = host.querySelector('.body');
 const themes = new Map();
+// These come with the app and cannot be uninstalled.
+const included = new Set([paper.id]);
 let standard = paper;
 let toastTimer;
 
@@ -95,15 +98,21 @@ function chooseTheme(theme) {
 	api.appearance(look(theme), theme);
 }
 // The first theme of the list is the app's default.
-export function loadThemes(list) {
-	standard = list[0] ?? paper;
-	for (const theme of [standard, paper, ...list]) themes.set(theme.id, theme);
+export function loadThemes(own, installed = []) {
+	standard = own[0] ?? paper;
+	for (const { id } of own) included.add(id);
+	for (const theme of [standard, paper, ...own, ...installed]) themes.set(theme.id, theme);
 	applyTheme(chosen());
 	api.appearance({ ...look(chosen()), chosen: true });
 }
 export function receiveTheme(theme) {
 	themes.set(theme.id, theme);
 	applyTheme(theme);
+}
+let relist;
+export function forgetThemes(ids) {
+	for (const id of ids) themes.delete(id);
+	relist?.();
 }
 
 // The app's own themes have translated names.
@@ -145,8 +154,10 @@ export function themePanel() {
 		round++;
 		clearTimeout(timer);
 		watcher?.disconnect();
+		relist = undefined;
 		tryTheme(chosen());
 	};
+	relist = () => { if (!store) installedList(); };
 	results.addEventListener('pointerleave', () => setTimeout(() => {
 		if (!drawer.hidden && !results.matches(':hover')) tryTheme(chosen());
 	}, 90));
@@ -159,7 +170,8 @@ export function themePanel() {
 		if (!step) return;
 		event.preventDefault();
 		const cards = [...results.querySelectorAll('.theme-card')];
-		cards[cards.indexOf(document.activeElement) + step]?.focus();
+		const { activeElement: focused } = document;
+		cards[cards.indexOf(focused.closest('.owned')?.firstChild ?? focused) + step]?.focus();
 	});
 
 	function choose(theme) {
@@ -170,7 +182,16 @@ export function themePanel() {
 		const query = input.value.trim().toLowerCase();
 		const matches = [...themes.values()].filter(theme => themeName(theme).toLowerCase().includes(query));
 		results.replaceChildren();
-		for (const theme of matches) themeCard(results, theme, choose);
+		for (const theme of matches) {
+			if (included.has(theme.id)) { themeCard(results, theme, choose); continue; }
+			const place = element(results, 'div');
+			place.className = 'owned';
+			themeCard(place, theme, choose);
+			const remove = button(place, '', () => uninstall(theme), 'uninstall');
+			remove.title = t('Desinstalar {0}', themeName(theme));
+			remove.setAttribute('aria-label', remove.title);
+			remove.append(createElement(Trash, { width: 14, height: 14, 'stroke-width': 1.7 }));
+		}
 		if (!matches.length) element(results, 'p', t('Nenhum tema instalado com esse nome.'));
 		if (!query) button(results, t('Importar tema de um arquivo .vsix…'), async () => {
 			const list = await api.importTheme();
@@ -181,6 +202,15 @@ export function themePanel() {
 			markChosen();
 		}, 'outlined');
 		markChosen();
+	}
+	async function uninstall(theme) {
+		const ids = await api.uninstallTheme(theme.id);
+		if (!ids) return;
+		forgetThemes(ids);
+		if (ids.includes(localStorage.theme)) choose(standard); else tryTheme(chosen());
+		// The list stays where it was, for whoever is removing several.
+		input.focus({ preventScroll: true });
+		notify(plural(ids.length, '{0} tema desinstalado.', '{0} temas desinstalados.'));
 	}
 	async function install(id, theme) {
 		notify(t('Instalando {0}…', theme.name));
