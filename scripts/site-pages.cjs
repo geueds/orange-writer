@@ -1,5 +1,6 @@
 // Writes the site in every language of the app. docs/index.html, docs/download.html, and docs/sobre.html are the Portuguese
 // originals. Each language gets a folder with the three pages, its texts, and the interface captured in that language.
+const { createHash } = require('node:crypto');
 const { mkdirSync, readFileSync, writeFileSync } = require('node:fs');
 const { resolve } = require('node:path');
 const { languages, locales } = require('../src/i18n.cjs');
@@ -11,6 +12,10 @@ const source = 'pt-BR';
 const ids = Object.keys(languages);
 const quote = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const attribute = text => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+
+// GitHub Pages has browsers keep every file for ten minutes. With a mark of its content in the address, each style and
+// script always matches the page that asks for it, even for someone on the site while it changes.
+const version = file => createHash('sha256').update(readFileSync(site + file)).digest('hex').slice(0, 8);
 
 // The site's own texts, and the ones it shares with the app, always with the app's words.
 const shared = ['Prévia', 'Modo foco', 'Papel', 'Idioma', 'Ln {0}   Col {1}', 'Créditos e licenças', 'Buscar por projeto, autor ou licença'];
@@ -66,7 +71,8 @@ function build(demos) {
 			const texts = { ...(id !== source && locales[id].about), 'Registros: {0}': translate(id, 'Registros: {0}') };
 			html = fill(html, 'textos', `<script type="application/json" id="textos">${JSON.stringify(texts).replace(/</g, '\\u003c')}</script>`);
 		}
-		return html.replace(/(href|src)="(?=(?:assets|demo)\/|[\w-]+\.(?:css|js)")/g, `$1="${root}`);
+		return html.replace(/(href|src)="((?:demo\/)?[\w-]+\.(?:css|js))(?:\?v=\w+)?"/g, (_, name, file) => `${name}="${root}${file}?v=${version(file)}"`)
+			.replace(/(href|src)="(?=assets\/)/g, `$1="${root}`);
 	}
 	for (const file of Object.keys(pages)) {
 		writeFileSync(site + file, page(source, file, ''));
@@ -79,5 +85,5 @@ function build(demos) {
 	console.log('Site em', ids.length, 'idiomas •', ids.join(', '));
 }
 
-module.exports = { translate, keys, own, ids, source };
+module.exports = { translate, keys, own, ids, source, version };
 if (require.main === module) build(JSON.parse(readFileSync(resolve(__dirname, '../.build/site-demo.json'), 'utf8')));

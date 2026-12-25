@@ -8,7 +8,7 @@ function link(parent,name,url){
 const texts=JSON.parse(get('textos').textContent);
 const t=text=>texts[text]??text;
 const credit=text=>texts[text]??text.replaceAll(' e colaboradores',t(' e colaboradores')).replaceAll(' e ',t(' e '));
-const licenses=new URL('licencas/',document.querySelector('script[src$="creditos.js"]').src);
+const licenses=new URL('licencas/',document.querySelector('script[src*="creditos.js"]').src);
 const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const groups=new Map();
 for(const c of window.creditos){
