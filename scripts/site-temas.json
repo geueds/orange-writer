@@ -1,0 +1,18 @@
+[
+	{
+		"tema": "dracula", "id": "dracula-theme/theme-dracula", "nome": "Dracula Theme", "cena": 16, "linhas": 7,
+		"credito": "© 2016 Dracula Theme", "licenca": "https://github.com/dracula/visual-studio-code/blob/master/LICENSE"
+	},
+	{
+		"tema": "github-light", "id": "GitHub/github-vscode-theme", "nome": "GitHub Light", "cena": 15, "linhas": 9,
+		"credito": "© 2020 Primer (GitHub)", "licenca": "https://github.com/primer/github-vscode-theme/blob/main/LICENSE"
+	},
+	{
+		"tema": "cobalt2", "id": "wesbos/theme-cobalt2", "nome": "Cobalt2", "cena": 17, "linhas": 10,
+		"credito": "© 2018 Wes Bos, Roberto Achar", "licenca": "https://github.com/wesbos/cobalt2-vscode/blob/master/LICENSE"
+	},
+	{
+		"tema": "gruvbox-dark-hard", "id": "jdinhlife/gruvbox", "nome": "Gruvbox Dark Hard", "cena": 14, "linhas": 8,
+		"credito": "© 2017 JD (jdinhify)", "licenca": "https://github.com/jdinhify/vscode-theme-gruvbox/blob/main/LICENSE"
+	}
+]

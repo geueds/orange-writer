@@ -67,6 +67,11 @@ export function writeNotices(builds, revision, version) {
  add(origins,'Language Server Sample','Microsoft','MIT',gh('microsoft/vscode-extension-samples/tree/main/lsp-sample'),[local('vscode-extension-samples')]);
  const tool='Site e ferramentas de compilação';
  add(tool,'DM Sans',read('notices/DM-Sans.txt').split('\n')[0],'SIL OFL 1.1',gh('google/fonts/tree/main/ofl/dmsans'),[local('DM-Sans')]);
+ // The fonts of the animated word on the site, all under the same license. One document carries every copyright notice.
+ const signs=JSON.parse(read('notices/letreiros.json'));
+ writeFileSync(out+'/Letreiros.txt',signs.map(f=>f.nome+'\n'+f.copyright.join('\n')).join('\n\n')+read('notices/DM-Sans.txt').replace(/^.*/,'\n').replace('This Font Software is','These fonts are'));
+ files.add('Letreiros.txt');
+ for (const f of signs) add(tool,f.nome,f.autor,'SIL OFL 1.1',gh('google/fonts/tree/main/ofl/'+f.nome.toLowerCase().replaceAll(' ','')),['Letreiros.txt']);
  add(tool,'esbuild '+pkg('node_modules/esbuild').version,'Evan Wallace','MIT',gh('evanw/esbuild'),[copy('node_modules/esbuild/LICENSE.md','esbuild.txt')]);
  add(tool,'resedit '+pkg('node_modules/resedit').version,'jet','MIT',gh('jet2jet/resedit-js'),[copy('node_modules/resedit/LICENSE','resedit.txt')]);
  const seen=new Set();

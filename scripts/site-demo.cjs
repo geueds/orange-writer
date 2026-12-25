@@ -10,17 +10,29 @@ const engine = require('../dist/engine/better.cjs');
 const { print_profiles } = require('../.build/extension/out/pdf/print');
 const { languages } = require('../src/i18n.cjs');
 const { defaults } = require('../src/options.cjs');
-const { extractThemes } = require('../src/themes.cjs');
+const { extractThemes, install } = require('../src/themes.cjs');
+const store = require('./site-temas.json');
 
 const out = 'site/demo/';
 // Every example on the site comes from this screenplay, always in the original English.
 const source = 'sopranos/The Sopranos - Pilot.fountain';
-const [excerpt, rest] = readFileSync(source, 'utf8').split('INT. SOPRANO HOUSE - KITCHEN - DAY\n');
+const whole = readFileSync(source, 'utf8');
+const [excerpt, rest] = whole.split('INT. SOPRANO HOUSE - KITCHEN - DAY\n');
 if (!rest) throw new Error('O trecho do exemplo mudou em ' + source);
 const text = excerpt.trimEnd();
 const rows = text.split('\n');
+// To get its colors, the editor also receives what the site shows outside the window. First, the parenthetical
+// of the Live Margins, which the excerpt does not have. Then, for each theme from Open VSX, the start of a scene.
+const typed = [...rows, '', 'KIDS', '(bored, humoring)', 'Nice, dad.'];
+const parenthetical = rows.length + 2;
+const { scenes } = engine.analyze(whole);
+const openings = store.map(({ tema, cena, linhas }) => {
+	const { line } = scenes[cena - 1];
+	const start = typed.push('');
+	return { tema, start, end: typed.push(...whole.split('\n').slice(line, line + linhas)) };
+});
+const longest = Math.max(...typed.map(row => row.length));
 const info = engine.analyze(text);
-const longest = Math.max(...rows.map(row => row.length));
 const wait = ms => new Promise(done => setTimeout(done, ms));
 const json = value => Buffer.from(JSON.stringify(value));
 const escape = value => value.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);
@@ -37,6 +49,13 @@ const [dark] = extractThemes(zipSync({
 	...Object.fromEntries(loose.map(name => ['extension/' + name + '.json', readFileSync('dist/themes/' + name + '.json')]))
 }));
 const [juice] = extractThemes(readFileSync('dist/themes/orange-juice.vsix'));
+
+// The samples of scripts/site-temas.json come from Open VSX, just as when someone installs them in the app.
+const storeThemes = () => Promise.all(store.map(async ({ tema, id, nome }) => {
+	const theme = (await install(id)).find(({ name }) => name === nome);
+	if (!theme) throw new Error('O pacote ' + id + ' não tem mais o tema ' + nome);
+	return [tema, theme];
+}));
 
 app.setPath('userData', resolve('.build/site-demo'));
 app.dock?.hide();
@@ -83,7 +102,7 @@ const inside = {
 };
 
 async function capture(language, colors) {
-	const window = new BrowserWindow({ show: false, enableLargerThanScreen: true, width: 1700, height: 28 * rows.length + 400, webPreferences: {
+	const window = new BrowserWindow({ show: false, enableLargerThanScreen: true, width: 1700, height: 28 * typed.length + 400, webPreferences: {
 		offscreen: true, partition: 'demo-' + language, additionalArguments: ['--language=' + language], preload: resolve('dist/preload.cjs'),
 		contextIsolation: true, sandbox: true, backgroundThrottling: false
 	} });
@@ -111,9 +130,10 @@ async function capture(language, colors) {
 	page.send('action', 'preview');
 	// One row for each line of the screenplay. The site wraps them again with CSS.
 	page.send('action', 'margins');
+	page.send('document', { id: 1, text: typed.join('\n'), info });
 	await page.insertCSS(`#editor{width:${12 * longest + 100}px!important}`);
 	const looks = {};
-	for (const [name, theme] of [['orange-juice', juice], ['papel', undefined], ['dark-2026', dark]]) {
+	for (const [name, theme] of [['orange-juice', juice], ['papel', undefined], ['dark-2026', dark], ...await storeThemes()]) {
 		if (theme) page.send('theme', theme);
 		else {
 			page.send('action', 'themes');
@@ -132,8 +152,8 @@ async function capture(language, colors) {
 function screenplay(looks) {
 	const names = Object.keys(looks);
 	const classes = new Map();
-	const types = new Map(info.margins.map(({ line, type }) => [line, type]));
-	const html = rows.map((line, row) => {
+	const types = new Map(engine.analyze(typed.join('\n')).margins.map(({ line, type }) => [line, type]));
+	const lines = typed.map((line, row) => {
 		const letters = names.map(name => looks[name].lines[row] ?? []);
 		for (const list of letters) {
 			if (list.map(([letter]) => letter).join('') !== line) throw new Error('Linha ' + (row + 1) + ' diferente no editor: ' + line);
@@ -149,14 +169,19 @@ function screenplay(looks) {
 			last = name;
 		});
 		const type = types.get(row);
-		return `<div${type ? ` class="${type}"` : ''} data-line="${row}">${content}${last ? '</span>' : ''}</div>`;
-	}).join('');
+		return [`<div${type ? ` class="${type}"` : ''}`, `>${content}${last ? '</span>' : ''}</div>`];
+	});
+	const html = lines.slice(0, rows.length).map(([start, end], row) => `${start} data-line="${row}"${end}`).join('');
+	const starts = Object.fromEntries(openings.map(({ tema, start, end }) => [tema, lines.slice(start, end).flat().join('')]));
 	const css = names.map((name, i) => {
 		const host = i ? `:host([data-tema=${name}])` : ':host';
 		const tokens = [...classes].map(([key, id]) => [id, key.split('|')[i]]);
+		const [[letter, color] = []] = looks[name].lines[parenthetical] ?? [];
+		if (letter !== '(') throw new Error('A rubrica não apareceu no editor com o tema ' + name);
+		tokens.push(['rubrica', color]);
 		return `${host}{color-scheme:${looks[name].scheme};${[...looks[name].colors, ...tokens].map(([key, value]) => `--${key}:${value}`).join(';')}}`;
-	}).join('\n') + '\n' + [...classes.values()].map(id => `.${id}{color:var(--${id})}`).join('');
-	return { html, css };
+	}).join('\n') + '\n' + [...classes.values(), 'rubrica'].map(id => `.${id}{color:var(--${id})}`).join('');
+	return { html, css, starts };
 }
 
 // The same measures as Live Margins, as parts of the column.
@@ -199,8 +224,10 @@ app.whenReady().then(async () => {
 	};
 	const demos = { 'pt-BR': blocks(portuguese) };
 	for (const language of Object.keys(languages)) demos[language] ??= blocks(await capture(language));
+	const amostras = Object.fromEntries(Object.entries(script.starts).map(([name, html]) => [name,
+		`<template shadowrootmode="open">${styles}<div class="trecho live-margins"><div class="roteiro" lang="en" translate="no">${html}</div></div></template>`]));
 	// scripts/site-pages.cjs puts each one in its page.
-	writeFileSync('.build/site-demo.json', JSON.stringify(demos));
+	writeFileSync('.build/site-demo.json', JSON.stringify({ ...demos, amostras }));
 	console.log('Demonstração capturada em', Object.keys(demos).length, 'idiomas •', Object.keys(looks).join(', '));
 	app.exit();
 }).catch(error => { console.error(error); app.exit(1); });

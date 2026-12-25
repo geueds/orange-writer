@@ -169,6 +169,96 @@
 		"ko": "수정하면서 텍스트 옆에서 페이지를 확인하세요. 씬 번호와 <em>기울임꼴</em>, <strong>굵게</strong>, <u>밑줄</u> 표시가 PDF까지 그대로 이어집니다.",
 		"ru": "Смотрите на страницу рядом с текстом, пока правите. Номера сцен, <em>курсив</em>, <strong>полужирный</strong> и <u>подчёркнутый</u> текст сохраняются вплоть до PDF."
 	},
+	"Seu roteiro não vai sair errado.": {
+		"en-US": "Your screenplay won’t come out wrong.",
+		"es": "Tu guion no va a salir mal.",
+		"fr": "Votre scénario ne sortira pas de travers.",
+		"de": "Dein Drehbuch wird nicht falsch formatiert.",
+		"ja": "脚本の書式が崩れる心配はありません。",
+		"zh-CN": "你的剧本不会排错版。",
+		"ko": "시나리오 형식이 틀어질 걱정은 없습니다.",
+		"ru": "Ваш сценарий не выйдет неправильным."
+	},
+	"Nem menor. Courier de 12 pontos, margens e linhas por página já vêm no padrão da indústria. E cada detalhe que aparece é você quem decide: papel A4 ou Carta, página de título, cabeçalho, rodapé, marca-d’água, números de cena e até quais elementos entram na página.": {
+		"en-US": "Or shorter. 12-point Courier, margins, and lines per page already follow the industry standard. And you decide every detail that shows up: A4 or US Letter paper, title page, header, footer, watermark, scene numbers, and even which elements go on the page.",
+		"es": "Ni más corto. La Courier de 12 puntos, los márgenes y las líneas por página ya siguen el estándar de la industria. Y tú decides cada detalle que aparece: papel A4 o Carta, página de título, encabezado, pie de página, marca de agua, números de escena e incluso qué elementos entran en la página.",
+		"fr": "Ni plus court. Courier 12 points, marges et lignes par page suivent déjà la norme du métier. Et vous décidez de chaque détail affiché : papier A4 ou Lettre, page de titre, en-tête, pied de page, filigrane, numéros de scène et même les éléments qui figurent sur la page.",
+		"de": "Und auch nicht kürzer. Courier in 12 Punkt, Ränder und Zeilen pro Seite folgen bereits dem Branchenstandard. Und du bestimmst jedes Detail, das erscheint: Papier in A4 oder US-Letter, Titelseite, Kopfzeile, Fußzeile, Wasserzeichen, Szenennummern und sogar, welche Elemente auf die Seite kommen.",
+		"ja": "ページ数が減ることもありません。12ポイントのCourier、余白、1ページの行数は、はじめから業界標準に沿っています。表示される細部は、すべて自分で決められます。A4かUSレターの用紙、表紙、ヘッダ、フッタ、透かし、シーン番号、そしてページに載せる要素まで。",
+		"zh-CN": "页数也不会变少。12 磅 Courier 字体、页边距和每页行数都已遵循行业标准。页面上的每个细节都由你决定：A4 或美国信纸、标题页、页眉、页脚、水印、场景编号，甚至哪些元素出现在页面上。",
+		"ko": "분량이 줄어들지도 않습니다. 12포인트 Courier, 여백, 페이지당 줄 수가 이미 업계 표준을 따릅니다. 페이지에 나타나는 세부 사항은 모두 직접 정하세요. A4나 레터 용지, 표지, 머리말, 꼬리말, 워터마크, 씬 번호, 페이지에 넣을 요소까지.",
+		"ru": "И не станет короче. Courier 12 пунктов, поля и число строк на странице уже соответствуют отраслевому стандарту. А каждую деталь выбираете вы: бумагу A4 или Letter, титульную страницу, колонтитулы, водяной знак, номера сцен и даже то, какие элементы попадут на страницу."
+	},
+	"<span id=\"personalize\" data-silabas=\"Per·so·na·li·ze\">Personalize</span> seu Orange Writer com mais de 7 mil temas disponíveis na <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.": {
+		"en-US": "<span id=\"personalize\" data-silabas=\"Per·son·al·ize\">Personalize</span> your Orange Writer with more than 7,000 themes available on <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
+		"es": "<span id=\"personalize\" data-silabas=\"Per·so·na·li·za\">Personaliza</span> tu Orange Writer con más de 7000 temas disponibles en <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
+		"fr": "<span id=\"personalize\" data-silabas=\"Per·son·na·li·sez\">Personnalisez</span> votre Orange Writer avec plus de 7 000 thèmes disponibles sur <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
+		"de": "<span id=\"personalize\" data-silabas=\"Per·so·na·li·sie·re\">Personalisiere</span> Orange Writer mit über 7.000 Themen von <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
+		"ja": "<a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>で公開されている7,000以上のテーマで、Orange Writerを<span id=\"personalize\" data-silabas=\"自·分·好·み\">自分好み</span>に。",
+		"zh-CN": "用 <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a> 上的 7000 多款主题，打造<span id=\"personalize\" data-silabas=\"个·性·化\">个性化</span>的 Orange Writer。",
+		"ko": "<a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>에 있는 7,000개가 넘는 테마로 Orange Writer를 내 취향대로 <span id=\"personalize\" data-silabas=\"꾸·미·세·요\">꾸미세요</span>.",
+		"ru": "<span id=\"personalize\" data-silabas=\"На·строй·те\">Настройте</span> Orange Writer под себя: в <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a> доступно более 7000 тем."
+	},
+	"Duas coisas muito boas num app só.": {
+		"en-US": "Two really good things in one app.",
+		"es": "Dos cosas muy buenas en una sola app.",
+		"fr": "Deux très bonnes choses dans une seule app.",
+		"de": "Zwei richtig gute Dinge in einer App.",
+		"ja": "すごくいいもの二つを、ひとつのアプリに。",
+		"zh-CN": "两样好东西，合成一个应用。",
+		"ko": "정말 좋은 것 두 가지를 하나의 앱에.",
+		"ru": "Две отличные вещи в одном приложении."
+	},
+	"O Orange Writer é baseado no Better Fountain, a extensão de roteiro desenvolvida desde 2018, e no Monaco, o editor de texto do Visual Studio Code. É o poder de um somado ao poder do outro.": {
+		"en-US": "Orange Writer is based on Better Fountain, the screenwriting extension in development since 2018, and on Monaco, the text editor in Visual Studio Code. It’s the power of one plus the power of the other.",
+		"es": "Orange Writer se basa en Better Fountain, la extensión de guion que se desarrolla desde 2018, y en Monaco, el editor de texto de Visual Studio Code. Es el poder de uno sumado al poder del otro.",
+		"fr": "Orange Writer s’appuie sur Better Fountain, l’extension de scénario développée depuis 2018, et sur Monaco, l’éditeur de texte de Visual Studio Code. La puissance de l’un, plus la puissance de l’autre.",
+		"de": "Orange Writer basiert auf Better Fountain, der Drehbuch-Erweiterung, die seit 2018 entwickelt wird, und auf Monaco, dem Texteditor von Visual Studio Code. Die Stärke des einen plus die Stärke des anderen.",
+		"ja": "Orange Writerは、2018年から開発が続く脚本用の拡張機能Better Fountainと、Visual Studio CodeのテキストエディタMonacoをもとにしています。二つの力を、ひとつに。",
+		"zh-CN": "Orange Writer 基于两个项目：自 2018 年开发至今的剧本扩展 Better Fountain，以及 Visual Studio Code 的文本编辑器 Monaco。两者的力量，合二为一。",
+		"ko": "Orange Writer는 2018년부터 개발해 온 시나리오 확장 프로그램 Better Fountain과 Visual Studio Code의 텍스트 편집기 Monaco를 바탕으로 합니다. 두 가지 힘을 하나로 합쳤습니다.",
+		"ru": "Orange Writer основан на Better Fountain, расширении для сценаристов, которое развивается с 2018 года, и на Monaco, текстовом редакторе из Visual Studio Code. Сила одного плюс сила другого."
+	},
+	"Sabe tudo de roteiro": {
+		"en-US": "Knows all about screenplays",
+		"es": "Lo sabe todo de guiones",
+		"fr": "Sait tout du scénario",
+		"de": "Weiß alles über Drehbücher",
+		"ja": "脚本のことなら",
+		"zh-CN": "懂剧本",
+		"ko": "시나리오 전문",
+		"ru": "Знает всё о сценариях"
+	},
+	"Reconhece cenas, personagens, diálogos e rubricas enquanto você escreve, e leva tudo paginado até o PDF.": {
+		"en-US": "Recognizes scenes, characters, dialogue, and parentheticals as you write, and takes it all to a paginated PDF.",
+		"es": "Reconoce escenas, personajes, diálogos y acotaciones mientras escribes, y lo lleva todo paginado hasta el PDF.",
+		"fr": "Reconnaît les scènes, les personnages, les dialogues et les didascalies pendant que vous écrivez, et mène le tout, paginé, jusqu’au PDF.",
+		"de": "Erkennt Szenen, Figuren, Dialoge und Regieanweisungen, während du schreibst, und bringt alles auf Seiten verteilt ins PDF.",
+		"ja": "書いているそばからシーン、登場人物、台詞、括弧書きを見分け、ページに割り付けてPDFまで届けます。",
+		"zh-CN": "在你写作时识别场景、角色、对白和括号提示，并分好页，一路送到 PDF。",
+		"ko": "글을 쓰는 동안 씬, 등장인물, 대사, 괄호 지시문을 알아보고, 페이지를 나눠 PDF까지 이어 줍니다.",
+		"ru": "Распознаёт сцены, персонажей, диалоги и ремарки, пока вы пишете, и доводит всё до PDF с разбивкой на страницы."
+	},
+	"Sabe tudo de texto": {
+		"en-US": "Knows all about text",
+		"es": "Lo sabe todo de texto",
+		"fr": "Sait tout du texte",
+		"de": "Weiß alles über Text",
+		"ja": "テキストのことなら",
+		"zh-CN": "懂文本",
+		"ko": "텍스트 전문",
+		"ru": "Знает всё о тексте"
+	},
+	"O mesmo editor que move o Visual Studio Code: rápido, com busca e substituição, sugestões enquanto você escreve e atalhos que muita gente já sabe de cor.": {
+		"en-US": "The same editor that powers Visual Studio Code: fast, with find and replace, suggestions as you type, and shortcuts many people already know by heart.",
+		"es": "El mismo editor que mueve Visual Studio Code: rápido, con búsqueda y reemplazo, sugerencias mientras escribes y atajos que mucha gente ya se sabe de memoria.",
+		"fr": "Le même éditeur que celui de Visual Studio Code : rapide, avec recherche et remplacement, suggestions pendant la frappe et des raccourcis que beaucoup connaissent déjà par cœur.",
+		"de": "Derselbe Editor, der Visual Studio Code antreibt: schnell, mit Suchen und Ersetzen, Vorschlägen beim Schreiben und Tastenkürzeln, die viele schon auswendig können.",
+		"ja": "Visual Studio Codeを動かしているのと同じエディタです。軽快な動作、検索と置換、入力中の候補表示、そして多くの人がすでに覚えているショートカット。",
+		"zh-CN": "与驱动 Visual Studio Code 的编辑器相同：速度快，支持查找和替换、输入时的建议，还有许多人早已熟记的快捷键。",
+		"ko": "Visual Studio Code를 움직이는 바로 그 편집기입니다. 빠르고, 찾기와 바꾸기, 입력 중 제안, 많은 사람이 이미 외우고 있는 단축키까지 갖췄습니다.",
+		"ru": "Тот же редактор, на котором работает Visual Studio Code: быстрый, с поиском и заменой, подсказками при вводе и сочетаниями клавиш, которые многие уже знают наизусть."
+	},
 	"Encontre a cena.": {
 		"en-US": "Find the scene.", "es": "Encuentra la escena.", "fr": "Trouvez la scène.", "de": "Finde die Szene.",
 		"ja": "シーンを見つける。", "zh-CN": "找到场景。", "ko": "씬을 찾으세요.", "ru": "Найдите сцену."
@@ -187,7 +277,7 @@
 		"en-US": "Choose your space.", "es": "Elige tu espacio.", "fr": "Choisissez votre espace.", "de": "Richte dich ein.",
 		"ja": "自分の空間を選ぶ。", "zh-CN": "选择你的空间。", "ko": "나만의 공간을 고르세요.", "ru": "Выберите своё пространство."
 	},
-	"Oculte os painéis no modo foco e escolha as cores do editor com temas do Open VSX.": {
+	"Oculte os painéis no modo foco e escolha as cores do editor com temas da Open VSX.": {
 		"en-US": "Hide the panels in Focus Mode and pick the editor’s colors with themes from Open VSX.",
 		"es": "Oculta los paneles en el modo concentración y elige los colores del editor con temas de Open VSX.",
 		"fr": "Masquez les panneaux en mode concentration et choisissez les couleurs de l’éditeur avec les thèmes d’Open VSX.",

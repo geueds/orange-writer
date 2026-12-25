@@ -4,6 +4,7 @@ const { mkdirSync, readFileSync, writeFileSync } = require('node:fs');
 const { resolve } = require('node:path');
 const { languages, locales } = require('../src/i18n.cjs');
 const own = require('./site-textos.json');
+const store = require('./site-temas.json');
 
 const site = resolve(__dirname, '../site') + '/';
 const source = 'pt-BR';
@@ -26,7 +27,7 @@ const keys = [...Object.keys(own), ...shared, about].sort((a, b) => b.length - a
 const units = new RegExp(`(?<=[>"]\\s*)(?:${keys.map(quote).join('|')})(?=\\s*[<"])`, 'g');
 
 // Anything readable left in the originals that no key covers would appear in Portuguese everywhere.
-const names = /^(?:Orange|Writer|Orange Writer|Live Margins|Orange Juice|Dark 2026|GitHub|macOS|Windows|Linux|)$/;
+const names = /^(?:Orange|Writer|Orange Writer|Live Margins|Orange Juice|Dark 2026|Better Fountain|Monaco|GitHub|macOS|Windows|Linux|)$/;
 function check(html, file) {
 	const rest = html.replace(/<!--(\w+)-->[^]*?<!--\/\1-->/g, '').replace(units, '');
 	const texts = [...rest.matchAll(/>([^<>]+)</g), ...rest.matchAll(/ (?:title|alt|placeholder|aria-label|content|data-(?!entrada|modo|tema|para|cursor)[\w-]+)="([^"]*)"/g)].map(([, text]) => text.trim());
@@ -40,6 +41,12 @@ function menu(id, file, root) {
 	return `<details class="idiomas" translate="no"><summary aria-label="${attribute(translate(id, 'Idioma') + ': ' + languages[id])}">${globe}<span>${languages[id].replace(/ \(.*\)/, '')}</span></summary><ul>${links.join('')}</ul></details>`;
 }
 
+// Themes from Open VSX, each with its credit and the start of a scene.
+function samples(scenes) {
+	return store.map(({ tema, id, nome, credito, licenca }) => `\n<figure><div class="amostra" data-tema="${tema}">${scenes[tema]}</div>`
+		+ `<figcaption translate="no"><a class="ow-elo" href="https://open-vsx.org/extension/${id}">${nome}</a><span>${credito} · <a class="ow-elo" href="${licenca}">MIT</a></span></figcaption></figure>`).join('') + '\n';
+}
+
 function build(demos) {
 	const pages = Object.fromEntries(['index.html', 'download.html', 'sobre.html'].map(file => [file, readFileSync(site + file, 'utf8')]));
 	for (const [file, html] of Object.entries(pages)) check(html, file);
@@ -49,12 +56,12 @@ function build(demos) {
 	const fill = (html, name, content) => html.replace(new RegExp(`(<!--${name}-->)[^]*?(<!--/${name}-->)`), (_, start, end) => start + content + end);
 	function page(id, file, root) {
 		// The demonstration is only filled in at the end, so its texts are never taken for the site's.
-		let html = ['janela', 'pagina', 'idiomas', 'textos'].reduce((text, name) => fill(text, name, ''), pages[file]);
+		let html = ['janela', 'pagina', 'temas', 'idiomas', 'textos'].reduce((text, name) => fill(text, name, ''), pages[file]);
 		html = html.replace(units, text => attribute(translate(id, text)).replace(/&quot;/g, '"')).replace('<html lang="pt-BR"', `<html lang="${id}"`);
 		html = fill(html, 'idiomas', menu(id, file, root));
 		if (file === 'index.html') {
 			const labels = demos[id].janela.replace(/(?<=aria-label=")(?:Roteiro de exemplo|Prévia da página)(?=")/g, text => attribute(translate(id, text)));
-			html = fill(fill(html, 'janela', labels), 'pagina', demos[id].pagina);
+			html = fill(fill(fill(html, 'janela', labels), 'pagina', demos[id].pagina), 'temas', samples(demos.amostras));
 		} else if (file === 'sobre.html') {
 			const texts = { ...(id !== source && locales[id].about), 'Registros: {0}': translate(id, 'Registros: {0}') };
 			html = fill(html, 'textos', `<script type="application/json" id="textos">${JSON.stringify(texts).replace(/</g, '\\u003c')}</script>`);
