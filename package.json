@@ -14,6 +14,7 @@
     "package:linux": "npm run build && node scripts/linux.mjs",
     "site": "node scripts/site.mjs",
     "site:demo": "electron scripts/site-demo.cjs && npm run site:pages",
+    "site:cartao": "electron scripts/site-cartao.cjs && npm run site:pages",
     "site:pages": "node scripts/site-pages.cjs"
   },
   "devDependencies": {

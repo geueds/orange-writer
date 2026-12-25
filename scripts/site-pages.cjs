@@ -17,6 +17,16 @@ const attribute = text => text.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
 // script always matches the page that asks for it, even for someone on the site while it changes.
 const version = file => createHash('sha256').update(readFileSync(site + file)).digest('hex').slice(0, 8);
 
+// What a link to the site shows when shared. The image comes from scripts/site-cartao.cjs. These addresses must be complete.
+const address = 'https://geueds.github.io/orange-writer/';
+const card = { width: 1600, height: 900, file: id => `assets/cartao/${id}.png` };
+function share(html, id, path) {
+	const [title, description] = [/<title>([^<]*)/, /<meta name="description" content="([^"]*)/].map(pattern => html.match(pattern)[1]);
+	const image = card.file(id);
+	const tags = { 'og:type': 'website', 'og:site_name': 'Orange Writer', 'og:title': title, 'og:description': description, 'og:url': address + path.replace('index.html', ''), 'og:image': `${address}${image}?v=${version(image)}`, 'og:image:width': card.width, 'og:image:height': card.height, 'og:image:alt': 'Orange Writer' };
+	return Object.entries(tags).map(([name, content]) => `<meta property="${name}" content="${content}">`).join('') + '<meta name="twitter:card" content="summary_large_image">';
+}
+
 // The site's own texts, and the ones it shares with the app, always with the app's words.
 const shared = ['Prévia', 'Modo foco', 'Papel', 'Idioma', 'Ln {0}   Col {1}', 'Créditos e licenças', 'Buscar por projeto, autor ou licença'];
 const about = 'Sobre o Orange Writer';
@@ -61,9 +71,10 @@ function build(demos) {
 	const fill = (html, name, content) => html.replace(new RegExp(`(<!--${name}-->)[^]*?(<!--/${name}-->)`), (_, start, end) => start + content + end);
 	function page(id, file, root) {
 		// The demonstration is only filled in at the end, so its texts are never taken for the site's.
-		let html = ['janela', 'pagina', 'temas', 'idiomas', 'textos'].reduce((text, name) => fill(text, name, ''), pages[file]);
+		let html = ['cartao', 'janela', 'pagina', 'temas', 'idiomas', 'textos'].reduce((text, name) => fill(text, name, ''), pages[file]);
 		html = html.replace(units, text => attribute(translate(id, text)).replace(/&quot;/g, '"')).replace('<html lang="pt-BR"', `<html lang="${id}"`);
 		html = fill(html, 'idiomas', menu(id, file, root));
+		html = fill(html, 'cartao', share(html, id, (root && id + '/') + file));
 		if (file === 'index.html') {
 			const labels = demos[id].janela.replace(/(?<=aria-label=")(?:Roteiro de exemplo|Prévia da página)(?=")/g, text => attribute(translate(id, text)));
 			html = fill(fill(fill(html, 'janela', labels), 'pagina', demos[id].pagina), 'temas', samples(demos.amostras));
@@ -85,5 +96,5 @@ function build(demos) {
 	console.log('Site em', ids.length, 'idiomas •', ids.join(', '));
 }
 
-module.exports = { translate, keys, own, ids, source, version };
+module.exports = { translate, keys, own, ids, source, version, address, card };
 if (require.main === module) build(JSON.parse(readFileSync(resolve(__dirname, '../.build/site-demo.json'), 'utf8')));
