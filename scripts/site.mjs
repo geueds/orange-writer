@@ -3,7 +3,7 @@ import { readFile, stat } from 'node:fs/promises';
 import { watch } from 'node:fs';
 import { resolve, extname, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-const root = fileURLToPath(new URL('../site/', import.meta.url));
+const root = fileURLToPath(new URL('../docs/', import.meta.url));
 const clients = new Set();
 const types = {'.css':'text/css','.js':'text/javascript','.html':'text/html','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.woff2':'font/woff2','.ttf':'font/ttf','.txt':'text/plain'};
 // Arquivo externo, e não inline, para respeitar a CSP de sobre.html.

@@ -1,0 +1,102 @@
+/* Só o que é da página inicial. As cores, as letras e as peças estão em sistema.css, e o que as páginas têm em comum, em comum.css. */
+@font-face{font-family:"Courier Prime Sans";src:url(demo/courier-prime-sans.ttf);font-display:swap}
+/* O app vivo tem as próprias letras e cores, e não herda as da página. */
+#demo,#escrita,.amostra,.pagina{font:16px/normal var(--font-marca);letter-spacing:0;-webkit-font-smoothing:auto;text-rendering:auto}
+
+/* Abertura */
+.abertura{padding-top:var(--esp-12)}
+.frase{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:var(--esp-12);align-items:center;margin-bottom:var(--esp-16)}
+.frase h1{max-width:7.4em;font-size:clamp(52px,7.4vw,88px)}
+.frase .promessa{margin-top:var(--esp-6);font-size:clamp(20px,2.1vw,26px);font-weight:500;line-height:1.35}
+.promessa span{display:block;text-wrap:balance}
+.frase .para{display:flex;flex-wrap:wrap;align-items:center;gap:var(--esp-3) var(--esp-4);margin-top:var(--esp-6);font-weight:500}
+.frase .ow-selo{white-space:nowrap}
+.frase img{display:block;width:100%;height:auto}
+#editor{scroll-margin-top:var(--esp-6)}
+#demo{height:clamp(470px,60vw,690px)}
+
+/* Modos e temas da janela viva. A faixa começa depois da janela e sem fundo, para a sombra não cair nos botões. */
+.ow-faixa.atravessa+.escrever{z-index:2;margin-top:calc(var(--passa,160px) + var(--esp-8));padding-top:0;background:none}
+.controles{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--esp-3)}
+.modos{display:inline-flex;gap:2px;padding:4px;border-radius:var(--raio-pilula);background:var(--bagaco)}
+.modos button{display:inline-flex;align-items:center;gap:var(--esp-2);min-height:44px;padding:8px 18px;border:0;border-radius:var(--raio-pilula);background:none;color:var(--tinta);font:600 15px/1.25 var(--font-marca);letter-spacing:-.01em;white-space:nowrap;cursor:pointer;transition:background-color .15s,color .15s}
+.modos button:hover{background:var(--fio)}
+.modos [aria-pressed=true],.modos [aria-pressed=true]:hover{background:var(--escrita);color:var(--branco)}
+.temas button::before{content:"";width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--fundo) 50%,var(--cor) 50%);box-shadow:0 0 0 1px #8b857a80}
+button[data-tema=orange-juice]{--fundo:#fff8e9;--cor:#e06500}button[data-tema=papel]{--fundo:#fff;--cor:#236354}button[data-tema=dark-2026]{--fundo:#121314;--cor:#297aa0}
+
+/* Seções */
+.entrada{display:grid;grid-template-columns:1fr 1fr;gap:var(--esp-6) var(--esp-16);align-items:end;margin-top:var(--esp-24);scroll-margin-top:var(--esp-12)}
+.entrada .destaque{color:var(--tinta-suave)}
+.par{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:var(--esp-16);align-items:center;margin-top:var(--esp-16)}
+.par.previa{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);margin-top:0}
+.par .rotulo{margin-bottom:var(--esp-3);color:var(--casca-texto)}
+.par :is(h2,h3)+p{max-width:34em;margin-top:var(--esp-6);color:var(--tinta-suave)}
+#escrita,.amostra{overflow:hidden;border-radius:var(--raio-m);box-shadow:var(--sombra-janela)}
+/* Temas do Open VSX, cada um com o crédito embaixo. */
+h2.personalize{max-width:17em;margin-top:var(--esp-24)}
+.personalize+.destaque{max-width:43em;margin-top:var(--esp-6);color:var(--tinta-suave)}
+.personalize+.destaque strong{color:var(--tinta);font-weight:600}
+.personalize .ow-elo{text-decoration-thickness:.06em;text-underline-offset:.12em}
+/* As sílabas de "Personalize" que personalize.js troca. A linha não sente a altura das outras fontes. */
+.silabas,.silabas>span{display:inline-block;white-space:nowrap}
+.silabas{margin-right:.06em;font-weight:400;font-size:min(1em,(100vw - 44px)/var(--largura));user-select:none}
+.silabas>span{text-align:center}
+.silabas>span>span{display:inline-block;line-height:0;letter-spacing:0}
+.escondido{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.amostras{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--esp-12) var(--esp-8);margin-top:var(--esp-12)}
+.amostras figure{display:grid;grid-template-rows:1fr auto}
+.amostra{display:grid}
+.amostras figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--esp-1) var(--esp-4);margin-top:var(--esp-4);color:var(--tinta-suave);font-size:15px;line-height:1.55}
+.amostras figcaption>a{font-weight:600}
+.pagina{aspect-ratio:210/297;overflow:hidden;background:var(--branco);box-shadow:var(--sombra-janela)}
+.previa h3{margin-top:var(--esp-12)}
+
+/* A junção: a cor da fruta de um lado, a da folha do outro, e o ícone na emenda. */
+.juntos .entrada{margin-top:0}
+.metades{display:grid;grid-template-columns:1fr 1fr}
+.metades>.ow-faixa{grid-area:1/1;padding:var(--esp-24) 168px var(--esp-24) max(var(--esp-8),calc(100% - 580px))}
+.metades>.mata{grid-column:2;padding-inline:168px max(var(--esp-8),calc(100% - 580px))}
+.metades>img{grid-area:1/1/2/3;place-self:center;position:relative;z-index:1;width:236px;height:auto}
+.metades .rotulo{margin-bottom:var(--esp-3)}
+.metades h3+p{max-width:26em;margin-top:var(--esp-6)}
+.metades a{color:inherit;text-decoration:none}
+.metades a:hover{text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.12em}
+.cartoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--esp-6)}
+
+/* O convite do fim: o editor já aberto, com a letra e as cores do Orange Juice, e o cursor à espera da primeira cena. A faixa corta a folha embaixo. */
+.convite{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:var(--esp-16);align-items:center;overflow:hidden;padding-bottom:0}
+.convite>div:first-child{padding-bottom:var(--esp-24)}
+.convite .destaque{max-width:24em;margin-top:var(--esp-6);text-wrap:balance}
+.folha{align-self:end;height:380px;padding:72px 0 0 80px;border-radius:var(--raio-m) var(--raio-m) 0 0;background:#fff8e9;color:#2a6a22;box-shadow:var(--sombra-janela);font:26px/1.55 "Courier Prime Sans","Courier Prime",monospace}
+.folha i{display:block;width:2px;height:1.25em;margin-top:1.7em;background:#e06500;animation:piscar 1.06s step-end infinite}
+.escrevendo i{display:inline-block;margin:0;vertical-align:-.3em}
+@keyframes piscar{50%{opacity:0}}
+
+@media(max-width:900px){
+ .entrada,.par,.par.previa,.cartoes,.amostras{grid-template-columns:minmax(0,1fr)}
+ .par{gap:var(--esp-12)}
+ .convite{grid-template-columns:minmax(0,1fr);gap:var(--esp-12)}
+ .convite>div:first-child{padding-bottom:0}
+ .folha{height:250px;padding:44px 0 0 40px;font-size:22px}
+ /* As metades viram duas camadas, com o ícone na emenda. */
+ .metades{grid-template-columns:minmax(0,1fr)}
+ .metades>.ow-faixa{grid-area:auto;padding:var(--esp-16) var(--esp-8) 120px}
+ .metades>.mata{padding-block:120px var(--esp-16)}
+ .metades>img{grid-area:auto;width:176px;margin-block:-88px}
+ .par.previa .pagina{width:100%;max-width:520px}
+}
+@media(max-width:700px){
+ .metades>.ow-faixa{padding-inline:var(--esp-4)}
+ .abertura{padding-top:var(--esp-6)}
+ .frase{grid-template-columns:minmax(0,1fr);margin-bottom:var(--esp-12)}
+ .frase img{display:none}
+ #demo{height:min(500px,74svh)}
+ .ow-faixa.atravessa+.escrever{margin-top:calc(48px + var(--esp-6))}
+ .modos button{padding:8px 13px;font-size:14px}
+ .entrada,h2.personalize{margin-top:var(--esp-16)}
+ .par{margin-top:var(--esp-12)}
+}
+@media(max-width:380px){.modos button{padding:8px 10px;font-size:13px}}
+@media(max-width:340px){.frase h1{font-size:44px}h2.personalize{font-size:34px}.modos button{white-space:normal}.temas button::before{display:none}}
+@media(prefers-reduced-motion:reduce){.modos button{transition:none}.folha i{animation:none}}

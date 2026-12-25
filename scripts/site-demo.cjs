@@ -13,7 +13,7 @@ const { defaults } = require('../src/options.cjs');
 const { extractThemes, install } = require('../src/themes.cjs');
 const store = require('./site-temas.json');
 
-const out = 'site/demo/';
+const out = 'docs/demo/';
 // Every example on the site comes from this screenplay, always in the original English.
 const source = 'sopranos/The Sopranos - Pilot.fountain';
 const whole = readFileSync(source, 'utf8');

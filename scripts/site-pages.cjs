@@ -1,4 +1,4 @@
-// Writes the site in every language of the app. site/index.html, site/download.html, and site/sobre.html are the Portuguese
+// Writes the site in every language of the app. docs/index.html, docs/download.html, and docs/sobre.html are the Portuguese
 // originals. Each language gets a folder with the three pages, its texts, and the interface captured in that language.
 const { mkdirSync, readFileSync, writeFileSync } = require('node:fs');
 const { resolve } = require('node:path');
@@ -6,7 +6,7 @@ const { languages, locales } = require('../src/i18n.cjs');
 const own = require('./site-textos.json');
 const store = require('./site-temas.json');
 
-const site = resolve(__dirname, '../site') + '/';
+const site = resolve(__dirname, '../docs') + '/';
 const source = 'pt-BR';
 const ids = Object.keys(languages);
 const quote = text => text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -27,7 +27,7 @@ const keys = [...Object.keys(own), ...shared, about].sort((a, b) => b.length - a
 const units = new RegExp(`(?<=[>"]\\s*)(?:${keys.map(quote).join('|')})(?=\\s*[<"])`, 'g');
 
 // Anything readable left in the originals that no key covers would appear in Portuguese everywhere.
-const names = /^(?:Orange|Writer|Orange Writer|Live Margins|Orange Juice|Dark 2026|Better Fountain|Monaco|GitHub|macOS|Windows|Linux|)$/;
+const names = /^(?:Orange|Writer|Orange Writer|Live Margins|Orange Juice|Dark 2026|Better Fountain|Monaco|GitHub|macOS|Windows|Linux|FADE IN:|)$/;
 function check(html, file) {
 	const rest = html.replace(/<!--(\w+)-->[^]*?<!--\/\1-->/g, '').replace(units, '');
 	const texts = [...rest.matchAll(/>([^<>]+)</g), ...rest.matchAll(/ (?:title|alt|placeholder|aria-label|content|data-(?!entrada|modo|tema|para|cursor)[\w-]+)="([^"]*)"/g)].map(([, text]) => text.trim());

@@ -1,0 +1,32 @@
+/* Só o que é da página de download. As cores, as letras e as peças estão em sistema.css, e o que as páginas têm em comum, em comum.css. */
+.baixar{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--esp-16);align-items:center;padding-top:var(--esp-12)}
+.baixar h1{max-width:9em;font-size:clamp(44px,6.2vw,76px);font-weight:650;line-height:1;letter-spacing:-.034em}
+.baixar .destaque{min-height:1.45em;margin-top:var(--esp-6);color:var(--tinta-suave)}
+.baixar>img{display:block;width:100%;height:auto}
+#arquivos{margin-top:var(--esp-8)}
+#baixar{min-height:64px;padding-inline:var(--esp-8);font-size:20px}
+#baixar .ow-icone{width:24px;height:24px}
+#arquivo{min-height:1.6em;margin-top:var(--esp-3);font-weight:500}
+#variantes a{display:inline-flex;align-items:center;min-height:36px;font-size:15px}
+.outros{margin-top:var(--esp-8);padding-top:var(--esp-6);border-top:1px solid var(--fio)}
+.outros .rotulo{margin-bottom:var(--esp-3)}
+.sistemas{display:flex;flex-wrap:wrap;gap:var(--esp-2)}
+.semjs{margin-top:var(--esp-6)}
+
+.antes,.codigo{display:grid;grid-template-columns:1fr 1fr;gap:var(--esp-8) var(--esp-16)}
+.antes .rotulo{margin-bottom:var(--esp-4);color:var(--casca-texto)}
+.antes [data-para]:not([hidden])~[data-para]:not([hidden]){margin-top:var(--esp-12)}
+.antes ol{margin:0;padding:0;list-style:none;border-top:2px solid var(--tinta)}
+.antes li{padding:var(--esp-6) 0;border-bottom:1px solid var(--fio)}
+.antes h3{font-size:24px;font-weight:650;line-height:1.2;letter-spacing:-.03em}
+.antes li p{max-width:34em;margin-top:var(--esp-2);color:var(--tinta-suave)}
+
+@media(max-width:900px){
+ .baixar{grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:var(--esp-8)}
+ .antes,.codigo{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+ .baixar{grid-template-columns:minmax(0,1fr);padding-top:var(--esp-6)}
+ .baixar>img{display:none}
+ #baixar{width:100%}
+}

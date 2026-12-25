@@ -74,11 +74,12 @@ Orange Writer is an Electron app. The build compiles Monaco from a fixed revisio
 | --- | --- |
 | `src/` | the app: windows, editor, preview, translations, fonts, and examples |
 | `theme/` | the Orange Juice theme |
-| `scripts/` | build, packages, and credits |
+| `scripts/` | build, packages, site, and credits |
+| `docs/` | the site, in every language of the app |
 | `test/` | tests |
 | `notices/` | third-party licenses that do not come with their packages |
 
-`vscode/`, `vendor/`, `.build/`, `dist/`, and `release/` are generated and kept out of Git. The `npm run site*` commands need the `site/` folder, which is also kept out of `main`. The [published site](https://geueds.github.io/orange-writer/) is in the `gh-pages` branch.
+`vscode/`, `vendor/`, `.build/`, `dist/`, and `release/` are generated and kept out of Git. GitHub Pages publishes the [site](https://geueds.github.io/orange-writer/) from `docs/`, on `main`.
 
 ## Credits and licenses
 

@@ -4,3 +4,5 @@
 *.png binary
 *.icns binary
 *.ico binary
+# The build copies each license as it comes from its package. Kept as is, a build never shows up as a change.
+docs/licencas/** -text

@@ -1,0 +1,148 @@
+/* O sistema de design do Orange Writer, para tudo o que fica fora do app.
+   Cores, letras e peças vêm de lá sem mudança. O que é só da página inicial fica em estilo.css. */
+@font-face{font-family:"DM Sans";src:url(assets/dm-sans.woff2);font-weight:400 700;font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(demo/courier-prime.ttf);font-display:swap}
+@font-face{font-family:"Courier Prime";src:url(demo/courier-prime-bold.ttf);font-weight:700;font-display:swap}
+:root{--casca:#fd8b02;--casca-funda:#e56b02;--folha:#2c7d22;--folha-clara:#429931;--nervura:#9ad555;--mata:#154d16;--escrita:#202729;--branco:#ffffff;--papel:#ffffff;--bagaco:#fff3e2;--tinta:#202729;--tinta-suave:#576063;--casca-texto:#a84c00;--folha-texto:#2c7d22;--sanguinea:#a3213a;--fio:#eadfce;--borda:#7f888b;--foco:var(--tinta);--sombra-janela:0 28px 64px -12px rgba(32, 39, 41, 0.38), 0 0 0 1px rgba(32, 39, 41, 0.12)}
+:root{--esp-1:4px;--esp-2:8px;--esp-3:12px;--esp-4:16px;--esp-6:24px;--esp-8:32px;--esp-12:48px;--esp-16:64px;--esp-24:96px;--esp-32:128px;--raio-p:8px;--raio-m:14px;--raio-folha:56px;--raio-pilula:999px;--font-marca:"DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;--font-roteiro:"Courier Prime", "Courier New", Courier, monospace}
+
+/* Texto */
+.capa{font-family:var(--font-marca);font-size:96px;line-height:.98;font-weight:650;letter-spacing:-.034em}
+.titulo-1{font-family:var(--font-marca);font-size:60px;line-height:1.02;font-weight:650;letter-spacing:-.034em}
+.titulo-2{font-family:var(--font-marca);font-size:38px;line-height:1.1;font-weight:650;letter-spacing:-.034em}
+.titulo-3{font-family:var(--font-marca);font-size:24px;line-height:1.2;font-weight:650;letter-spacing:-.03em}
+.destaque{font-family:var(--font-marca);font-size:22px;line-height:1.45;font-weight:400;letter-spacing:-.015em}
+.corpo{font-family:var(--font-marca);font-size:17px;line-height:1.6;font-weight:400;letter-spacing:0}
+.corpo-menor{font-family:var(--font-marca);font-size:15px;line-height:1.55;font-weight:400;letter-spacing:0}
+.rotulo{font-family:var(--font-marca);font-size:16px;line-height:1.25;font-weight:600;letter-spacing:-.01em}
+.legenda{font-family:var(--font-marca);font-size:13px;line-height:1.45;font-weight:500;letter-spacing:0}
+@media(max-width:700px){.capa{font-size:52px}.titulo-1{font-size:38px}.titulo-2{font-size:30px}.destaque{font-size:19px}}
+
+.ow-pagina{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.6 var(--font-marca);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.ow-pagina *,.ow-pagina *::before,.ow-pagina *::after{box-sizing:border-box}
+.ow-pagina :is(h1,h2,h3,p,ul,figure){margin:0}
+.ow-pagina :is(h1,h2,h3){text-wrap:balance}
+.ow-pagina ul{padding:0;list-style:none}
+.ow-pagina :focus-visible{outline:3px solid var(--foco);outline-offset:3px}
+.ow-icone{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* Marca: tudo em em, para o ícone, o vão e as letras crescerem juntos. Mude só o font-size. */
+.ow-marca{display:inline-flex;align-items:center;gap:.579em;width:max-content;color:var(--tinta);font:650 19px/1.3 var(--font-marca);letter-spacing:-.0342em;white-space:nowrap;text-decoration:none}
+.ow-marca img{width:1.79em;height:1.79em;flex:none}
+.ow-marca svg{width:1.7em;height:1.489em;flex:none;fill:currentColor}
+.ow-marca.vertical{flex-direction:column;gap:.42em}
+.ow-marca.vertical img{width:4.2em;height:4.2em}
+.ow-marca.vertical svg{width:3.8em;height:3.33em}
+
+/* Faixa: a cor ocupa a largura inteira e troca os tokens de tudo o que está dentro. */
+.ow-faixa{position:relative;isolation:isolate;padding:var(--esp-24) max(var(--esp-8),calc((100% - 1160px)/2));background:var(--papel);color:var(--tinta)}
+.ow-faixa.bagaco{background:var(--bagaco)}
+.ow-faixa.casca{--papel:var(--casca);--tinta:var(--escrita);--tinta-suave:var(--escrita);--casca-texto:var(--escrita);--folha-texto:var(--escrita);--borda:var(--escrita);--fio:rgba(32,39,41,.28);--foco:var(--escrita)}
+.ow-faixa:is(.mata,.escrita){--tinta:var(--branco);--tinta-suave:#d5dfd6;--casca-texto:#ffb04d;--folha-texto:var(--nervura);--borda:#a9b8aa;--fio:rgba(255,255,255,.22);--foco:var(--branco)}
+.ow-faixa.mata{--papel:var(--mata)}
+.ow-faixa.escrita{--papel:var(--escrita);--tinta-suave:#c3cbcd;--borda:#99a3a6}
+/* A folha grande vive num recorte próprio, para a Janela poder passar da borda da faixa. */
+.ow-recorte{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.ow-recorte img{position:absolute;height:auto}
+/* Uma Janela que atravessa a borda fica por cima da faixa seguinte. */
+.ow-faixa.atravessa{display:flow-root;z-index:1;padding-bottom:0}
+.ow-faixa.atravessa .ow-janela{margin-bottom:calc(-1*var(--passa,160px))}
+.ow-faixa.atravessa+.ow-faixa{padding-top:calc(var(--passa,160px) + var(--esp-24))}
+
+/* Botão */
+.ow-botao{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px var(--esp-6);border:2px solid transparent;border-radius:var(--raio-pilula);background:var(--casca);color:var(--escrita);font:600 16px/1.25 var(--font-marca);letter-spacing:-.01em;text-decoration:none;cursor:pointer;transition:background-color .15s,color .15s}
+.ow-botao:hover{background:var(--casca-funda)}
+.ow-botao.contorno{background:transparent;border-color:var(--tinta);color:var(--tinta)}
+.ow-botao.contorno:hover{background:var(--tinta);color:var(--papel)}
+.ow-botao.pequeno{min-height:44px;padding:8px 18px;font-size:15px}
+.ow-botao:disabled{background:var(--bagaco);color:var(--tinta-suave);cursor:not-allowed}
+.ow-faixa.casca .ow-botao:not(.contorno){background:var(--escrita);color:var(--branco)}
+.ow-faixa.casca .ow-botao:not(.contorno):hover{background:#000}
+
+/* Elo */
+.ow-elo{color:var(--tinta);text-decoration:underline;text-decoration-color:var(--casca-texto);text-decoration-thickness:2px;text-underline-offset:.22em}
+.ow-elo:hover{color:var(--casca-texto)}
+
+/* Selo: o corte de folha em tamanho pequeno. */
+.ow-selo{display:inline-flex;align-items:center;gap:var(--esp-2);padding:7px 16px;border-radius:14px 0 14px 0;background:var(--folha);color:var(--branco);font:600 14px/1.3 var(--font-marca);letter-spacing:-.005em}
+.ow-selo.neutro{background:var(--bagaco);color:var(--tinta)}
+.ow-selo.tinta{background:var(--escrita);color:var(--branco)}
+.ow-selo .ow-icone{width:16px;height:16px}
+
+/* Cartão */
+.ow-cartao{display:flex;flex-direction:column;gap:var(--esp-3);padding:var(--esp-8);border-radius:var(--raio-folha) 0 var(--raio-folha) 0;background:var(--bagaco);color:var(--tinta)}
+.ow-cartao>.ow-icone{width:30px;height:30px;margin-bottom:var(--esp-6);color:var(--casca-texto)}
+.ow-cartao h3{font:650 24px/1.2 var(--font-marca);letter-spacing:-.03em}
+.ow-cartao p{color:var(--tinta-suave);font-size:15px;line-height:1.55}
+.ow-cartao.casca{background:var(--casca);color:var(--escrita)}.ow-cartao.casca :is(p,.ow-icone){color:var(--escrita)}
+.ow-cartao.mata{background:var(--mata);color:var(--branco)}.ow-cartao.mata p{color:#d5dfd6}.ow-cartao.mata .ow-icone{color:var(--nervura)}
+
+/* Aviso */
+.ow-aviso{display:grid;grid-template-columns:24px minmax(0,1fr);gap:4px 14px;padding:var(--esp-6);background:var(--bagaco);color:var(--tinta);font-size:15px;line-height:1.55}
+.ow-aviso .ow-icone{width:24px;height:24px;grid-row:span 2;color:var(--folha-texto)}
+.ow-aviso strong{font-weight:650;font-size:16px;letter-spacing:-.01em;line-height:24px}
+.ow-aviso p{color:var(--tinta-suave)}
+.ow-aviso.atencao .ow-icone{color:var(--casca-texto)}
+.ow-aviso.erro :is(.ow-icone,strong){color:var(--sanguinea)}
+
+/* Trecho: a página é sempre branca com letras escuras, como no PDF. */
+.ow-trecho{width:100%;max-width:620px;padding:clamp(28px,8%,56px) clamp(22px,9%,60px);background:var(--branco);color:var(--escrita);box-shadow:var(--sombra-janela);font:400 clamp(13px,2.6cqi,16px)/1.3 var(--font-roteiro)}
+.ow-trecho p{margin:0 0 1.3em}
+.ow-trecho p:last-child{margin-bottom:0}
+.ow-trecho .cena{font-weight:700}
+.ow-trecho :is(.personagem,.rubrica,.dialogo){margin-bottom:0}
+.ow-trecho .personagem{margin-left:36%}
+.ow-trecho .rubrica{margin-left:26%;max-width:56%}
+.ow-trecho .dialogo{margin:0 0 1.3em 16%;max-width:58%}
+.ow-trecho .transicao{text-align:right}
+
+/* Janela */
+.ow-janela{display:block;width:100%;overflow:hidden;border-radius:var(--raio-m);box-shadow:var(--sombra-janela)}
+.ow-janela img{display:block;width:100%;height:auto}
+
+/* Tecla */
+.ow-tecla{display:inline-flex;align-items:center;justify-content:center;min-width:30px;height:30px;padding:0 8px;border:1px solid var(--borda);border-bottom-width:3px;border-radius:var(--raio-p);background:var(--papel);color:var(--tinta);font:600 14px/1 var(--font-marca)}
+
+/* Campo */
+.ow-campo{display:grid;gap:var(--esp-2);max-width:520px;color:var(--tinta)}
+.ow-campo label{font:600 16px/1.25 var(--font-marca);letter-spacing:-.01em}
+.ow-campo input{width:100%;min-height:52px;padding:12px 16px;border:1.5px solid var(--borda);border-radius:var(--raio-p);background:var(--papel);color:var(--tinta);font:400 17px/1.4 var(--font-marca)}
+.ow-campo input::placeholder{color:var(--tinta-suave);opacity:1}
+.ow-campo small{display:flex;align-items:center;gap:6px;color:var(--tinta-suave);font-size:14px;line-height:1.45}
+.ow-campo.erro input{border-color:var(--sanguinea);border-width:2px}
+.ow-campo.erro small{color:var(--sanguinea)}
+.ow-campo small .ow-icone{width:18px;height:18px}
+
+/* Downloads */
+.ow-downloads{border-top:2px solid var(--tinta)}
+.ow-downloads li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--esp-3) var(--esp-8);padding:20px 0;border-bottom:1px solid var(--fio)}
+.ow-downloads h3{font:650 24px/1.2 var(--font-marca);letter-spacing:-.03em}
+.ow-downloads p{color:var(--tinta-suave);font-size:15px}
+.ow-downloads li>div:last-child{display:flex;flex-wrap:wrap;gap:var(--esp-2)}
+
+/* Cabeçalho e rodapé */
+.ow-cabecalho{display:flex;align-items:center;justify-content:space-between;gap:var(--esp-6);min-height:84px;color:var(--tinta)}
+.ow-cabecalho>a{display:flex;border-radius:4px;color:inherit;text-decoration:none}
+.ow-cabecalho nav{display:flex;align-items:center;gap:var(--esp-8);font:600 16px/1.25 var(--font-marca);letter-spacing:-.01em}
+.ow-cabecalho nav a{display:inline-flex;align-items:center;gap:var(--esp-2);min-height:44px;color:inherit;text-decoration:none;white-space:nowrap}
+.ow-cabecalho nav a:hover,.ow-cabecalho nav [aria-current]{text-decoration:underline;text-decoration-color:var(--casca-texto);text-decoration-thickness:2px;text-underline-offset:.4em}
+.ow-rodape{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--esp-6) var(--esp-8);color:var(--tinta);font-size:15px}
+.ow-rodape nav{display:flex;flex-wrap:wrap;gap:var(--esp-2) var(--esp-6)}
+.ow-rodape nav a{display:inline-flex;align-items:center;gap:6px;min-height:44px;color:inherit;text-decoration:none}
+.ow-rodape nav a:hover{text-decoration:underline;text-underline-offset:.3em}
+.ow-rodape .ow-icone{width:16px;height:16px}
+
+@media(max-width:700px){
+ .ow-faixa{--passa:48px;padding:var(--esp-16) var(--esp-4)}
+ .ow-faixa.atravessa+.ow-faixa{padding-top:calc(48px + var(--esp-16))}
+ .ow-cabecalho{min-height:68px}
+ .ow-cabecalho .ow-marca{font-size:17px}
+ .ow-cabecalho nav{gap:var(--esp-4);font-size:15px}
+ .ow-cabecalho nav a:not(.sempre){display:none}
+ .ow-cartao{padding:var(--esp-6);--raio-folha:40px}
+}
+/* As letras da marca só cobrem o alfabeto latino. O russo cai na sem serifa do sistema. Japonês, chinês e coreano têm cada um a sua. */
+:is(:lang(ja) .ow-pagina,.ow-pagina:lang(ja)){--font-marca:"DM Sans","Hiragino Sans","Yu Gothic UI",Meiryo,"Noto Sans JP",system-ui,sans-serif}
+:is(:lang(zh) .ow-pagina,.ow-pagina:lang(zh)){--font-marca:"DM Sans","PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif}
+:is(:lang(ko) .ow-pagina,.ow-pagina:lang(ko)){--font-marca:"DM Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif}
+@media(prefers-reduced-motion:reduce){.ow-botao{transition:none}}

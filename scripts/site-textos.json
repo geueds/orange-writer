@@ -9,15 +9,15 @@
 		"ko": "Orange Writer — 시나리오 편집기",
 		"ru": "Orange Writer — редактор сценариев"
 	},
-	"Escreva em Fountain, navegue por cenas e personagens e exporte em PDF. Em desenvolvimento para Windows, macOS e Linux.": {
-		"en-US": "Write in Fountain, navigate by scene and character, and export to PDF. In development for Windows, macOS, and Linux.",
-		"es": "Escribe en Fountain, navega por escenas y personajes y exporta a PDF. En desarrollo para Windows, macOS y Linux.",
-		"fr": "Écrivez en Fountain, naviguez par scène et par personnage, puis exportez en PDF. En développement pour Windows, macOS et Linux.",
-		"de": "Schreibe in Fountain, navigiere nach Szenen und Figuren und exportiere als PDF. In Entwicklung für Windows, macOS und Linux.",
-		"ja": "Fountainで執筆し、シーンや登場人物をたどり、PDFに書き出せます。Windows、macOS、Linux向けに開発中です。",
-		"zh-CN": "用 Fountain 写作，按场景和角色浏览，并导出为 PDF。面向 Windows、macOS 和 Linux，正在开发中。",
-		"ko": "Fountain으로 쓰고, 씬과 등장인물별로 탐색하고, PDF로 내보내세요. Windows, macOS, Linux용으로 개발 중입니다.",
-		"ru": "Пишите в Fountain, переходите по сценам и персонажам и экспортируйте в PDF. В разработке для Windows, macOS и Linux."
+	"Escreva em Fountain, navegue por cenas e personagens e exporte em PDF no padrão da indústria. Para Windows, macOS e Linux.": {
+		"en-US": "Write in Fountain, navigate by scene and character, and export an industry-standard PDF. For Windows, macOS, and Linux.",
+		"es": "Escribe en Fountain, navega por escenas y personajes y exporta a PDF con el estándar de la industria. Para Windows, macOS y Linux.",
+		"fr": "Écrivez en Fountain, naviguez par scène et par personnage, puis exportez en PDF aux standards de l’industrie. Pour Windows, macOS et Linux.",
+		"de": "Schreibe in Fountain, navigiere nach Szenen und Figuren und exportiere als PDF im Branchenstandard. Für Windows, macOS und Linux.",
+		"ja": "Fountainで執筆し、シーンや登場人物をたどり、業界標準の書式のPDFに書き出せます。Windows、macOS、Linux向け。",
+		"zh-CN": "用 Fountain 写作，按场景和角色浏览，并导出为符合行业标准的 PDF。适用于 Windows、macOS 和 Linux。",
+		"ko": "Fountain으로 쓰고, 씬과 등장인물별로 탐색하고, 업계 표준 형식의 PDF로 내보내세요. Windows, macOS, Linux용.",
+		"ru": "Пишите в Fountain, переходите по сценам и персонажам и экспортируйте в PDF по отраслевому стандарту. Для Windows, macOS и Linux."
 	},
 	"Recursos": {
 		"en-US": "Features", "es": "Funciones", "fr": "Fonctions", "de": "Funktionen",
@@ -27,9 +27,9 @@
 		"en-US": "About", "es": "Acerca de", "fr": "À propos", "de": "Über",
 		"ja": "概要", "zh-CN": "关于", "ko": "소개", "ru": "О проекте"
 	},
-	"Em desenvolvimento": {
-		"en-US": "In development", "es": "En desarrollo", "fr": "En développement", "de": "In Entwicklung",
-		"ja": "開発中", "zh-CN": "开发中", "ko": "개발 중", "ru": "В разработке"
+	"Código aberto": {
+		"en-US": "Open source", "es": "Código abierto", "fr": "Open source", "de": "Open Source",
+		"ja": "オープンソース", "zh-CN": "开源", "ko": "오픈 소스", "ru": "Открытый код"
 	},
 	"Escreva seu roteiro em Fountain.": {
 		"en-US": "Write your screenplay in Fountain.",
@@ -40,6 +40,26 @@
 		"zh-CN": "用 Fountain 写剧本。",
 		"ko": "Fountain으로 시나리오를 쓰세요.",
 		"ru": "Пишите сценарий в Fountain."
+	},
+	"Você cuida da história.": {
+		"en-US": "You take care of the story.",
+		"es": "Tú te ocupas de la historia.",
+		"fr": "À vous l’histoire.",
+		"de": "Du kümmerst dich um die Geschichte.",
+		"ja": "あなたは物語に集中。",
+		"zh-CN": "你专心讲故事，",
+		"ko": "이야기에만 집중하세요.",
+		"ru": "Вы думаете об истории."
+	},
+	"O Orange Writer cuida da página.": {
+		"en-US": "Orange Writer takes care of the page.",
+		"es": "Orange Writer se ocupa de la página.",
+		"fr": "Orange Writer s’occupe de la page.",
+		"de": "Orange Writer kümmert sich um die Seite.",
+		"ja": "ページづくりはOrange Writerにおまかせ。",
+		"zh-CN": "页面交给 Orange Writer。",
+		"ko": "페이지는 Orange Writer가 챙깁니다.",
+		"ru": "О странице позаботится Orange Writer."
 	},
 	"Para Windows, macOS e Linux.": {
 		"en-US": "For Windows, macOS, and Linux.",
@@ -63,15 +83,15 @@
 		"en-US": "Demo theme", "es": "Tema de la demostración", "fr": "Thème de la démonstration", "de": "Demo-Thema",
 		"ja": "デモのテーマ", "zh-CN": "演示主题", "ko": "데모 테마", "ru": "Тема демонстрации"
 	},
-	"Só no aplicativo. Aqui é uma demonstração.": {
-		"en-US": "Only in the app. This is a demo.",
-		"es": "Solo en la aplicación. Esto es una demostración.",
-		"fr": "Uniquement dans l’application. Ceci est une démonstration.",
-		"de": "Nur in der App. Das hier ist eine Demo.",
-		"ja": "アプリ専用の機能です。これはデモです。",
-		"zh-CN": "仅限应用内使用。这里是演示。",
-		"ko": "앱에서만 사용할 수 있습니다. 여기는 데모입니다.",
-		"ru": "Только в приложении. Это демонстрация."
+	"Disponível no aplicativo. Baixe e experimente.": {
+		"en-US": "Available in the app. Download it and try it out.",
+		"es": "Disponible en la aplicación. Descárgala y pruébala.",
+		"fr": "Disponible dans l’application. Téléchargez-la pour l’essayer.",
+		"de": "In der App verfügbar. Lade sie herunter und probiere sie aus.",
+		"ja": "アプリで使える機能です。ダウンロードしてお試しください。",
+		"zh-CN": "此功能在应用中提供。欢迎下载体验。",
+		"ko": "앱에서 사용할 수 있습니다. 다운로드해 사용해 보세요.",
+		"ru": "Доступно в приложении. Скачайте и попробуйте."
 	},
 	"Roteiro de exemplo": {
 		"en-US": "Sample screenplay", "es": "Guion de ejemplo", "fr": "Scénario d’exemple", "de": "Beispieldrehbuch",
@@ -115,15 +135,15 @@
 		"ko": "쓰는 동안 대사가 모양을 갖춥니다.",
 		"ru": "Диалог обретает форму, пока вы пишете."
 	},
-	"O nome do personagem só recua quando a fala confirma o diálogo. Ações, rubricas e transições ficam com suas próprias margens, sem inserir espaços no arquivo.": {
-		"en-US": "A character’s name only moves in once a line of speech confirms the dialogue. Action, parentheticals, and transitions keep their own margins, with no spaces added to the file.",
-		"es": "El nombre del personaje solo se desplaza cuando una línea confirma el diálogo. Las acciones, las acotaciones y las transiciones tienen sus propios márgenes, sin añadir espacios al archivo.",
-		"fr": "Le nom du personnage ne se décale que lorsqu’une réplique confirme le dialogue. Actions, didascalies et transitions gardent leurs propres marges, sans espaces ajoutés au fichier.",
-		"de": "Der Name der Figur rückt erst ein, wenn eine Dialogzeile folgt. Handlung, Regieanweisungen und Übergänge behalten ihre eigenen Ränder, ohne zusätzliche Leerzeichen in der Datei.",
-		"ja": "登場人物の名前は、続く台詞が入力されてはじめて字下げされます。ト書き、括弧書き、トランジションにもそれぞれの余白があり、ファイルに空白は追加されません。",
-		"zh-CN": "只有写下台词、确认是对白之后，角色名才会缩进。动作、括号提示和转场各有自己的页边距，不会在文件中插入空格。",
-		"ko": "등장인물 이름은 대사가 이어져야 들여쓰기됩니다. 지문, 괄호 지시문, 전환에도 각각의 여백이 있으며 파일에 공백을 넣지 않습니다.",
-		"ru": "Имя персонажа сдвигается, только когда реплика подтверждает диалог. У действий, ремарок и переходов свои поля, и лишние пробелы в файл не добавляются."
+	"O nome do personagem, a fala, a rubrica e a transição vão sozinhos para o lugar que terão na página. E o arquivo guarda exatamente o que você escreveu: Fountain puro, que abre em qualquer editor de texto.": {
+		"en-US": "Character names, dialogue, parentheticals, and transitions slide into place on their own, just as they’ll appear on the page. And the file keeps exactly what you wrote: plain-text Fountain that opens in any editor.",
+		"es": "El nombre del personaje, el diálogo, la acotación y la transición van solos al lugar que tendrán en la página. Y el archivo guarda exactamente lo que escribiste: Fountain puro, que se abre en cualquier editor de texto.",
+		"fr": "Nom du personnage, réplique, didascalie et transition se placent d’eux-mêmes là où ils seront sur la page. Et le fichier garde exactement ce que vous avez écrit : du pur Fountain, lisible dans n’importe quel éditeur de texte.",
+		"de": "Figurenname, Dialog, Regieanweisung und Übergang rücken von selbst an ihren Platz, genau wie später auf der Seite. Und die Datei enthält exakt das, was du geschrieben hast: reines Fountain, das sich in jedem Texteditor öffnen lässt.",
+		"ja": "登場人物の名前、台詞、括弧書き、トランジションが、ページに載るときと同じ位置へひとりでに収まります。ファイルに残るのは、あなたが書いたとおりの文章。どのテキストエディタでも開ける、純粋なFountainです。",
+		"zh-CN": "角色名、对白、括号提示和转场会自动就位，与它们在页面上的位置一致。文件里保留的正是你写下的内容：纯粹的 Fountain，任何文本编辑器都能打开。",
+		"ko": "등장인물 이름, 대사, 괄호 지시문, 전환이 페이지에 놓일 자리로 알아서 들어갑니다. 파일에는 쓴 내용이 그대로 담깁니다. 어떤 텍스트 편집기에서도 열리는 순수한 Fountain입니다.",
+		"ru": "Имя персонажа, реплика, ремарка и переход сами встают на место, как на готовой странице. А в файле хранится ровно то, что вы написали: чистый Fountain, который открывается в любом текстовом редакторе."
 	},
 	"Desativar margens": {
 		"en-US": "Turn margins off", "es": "Desactivar márgenes", "fr": "Désactiver les marges", "de": "Ränder ausschalten",
@@ -159,45 +179,55 @@
 		"ko": "첫 줄부터 마지막 페이지까지.",
 		"ru": "От первой строки до последней страницы."
 	},
-	"Veja a página ao lado do texto enquanto revisa. A numeração das cenas e as marcações de <em>itálico</em>, <strong>negrito</strong> e <u>sublinhado</u> acompanham o roteiro até o PDF.": {
-		"en-US": "See the page next to your text as you revise. Scene numbers and <em>italic</em>, <strong>bold</strong>, and <u>underlined</u> text follow the screenplay all the way to the PDF.",
-		"es": "Mira la página junto al texto mientras revisas. Los números de escena y las marcas de <em>cursiva</em>, <strong>negrita</strong> y <u>subrayado</u> acompañan al guion hasta el PDF.",
-		"fr": "Voyez la page à côté du texte pendant la relecture. Les numéros de scène et les mises en forme <em>italique</em>, <strong>gras</strong> et <u>souligné</u> suivent le scénario jusqu’au PDF.",
-		"de": "Sieh dir beim Überarbeiten die Seite neben dem Text an. Szenennummern sowie <em>kursive</em>, <strong>fette</strong> und <u>unterstrichene</u> Stellen bleiben bis ins PDF erhalten.",
-		"ja": "推敲しながら、テキストの横でページを確認できます。シーン番号や<em>斜体</em>、<strong>太字</strong>、<u>下線</u>の指定は、PDFにもそのまま反映されます。",
-		"zh-CN": "修改时，可在文本旁查看页面。场景编号以及<em>斜体</em>、<strong>粗体</strong>和<u>下划线</u>标记都会一直保留到 PDF 中。",
-		"ko": "수정하면서 텍스트 옆에서 페이지를 확인하세요. 씬 번호와 <em>기울임꼴</em>, <strong>굵게</strong>, <u>밑줄</u> 표시가 PDF까지 그대로 이어집니다.",
-		"ru": "Смотрите на страницу рядом с текстом, пока правите. Номера сцен, <em>курсив</em>, <strong>полужирный</strong> и <u>подчёркнутый</u> текст сохраняются вплоть до PDF."
+	"Veja a página se formar ao lado do texto, palavra por palavra. A numeração das cenas e as marcações de <em>itálico</em>, <strong>negrito</strong> e <u>sublinhado</u> acompanham o roteiro até o PDF.": {
+		"en-US": "Watch the page come together beside your text, word by word. Scene numbers and <em>italic</em>, <strong>bold</strong>, and <u>underlined</u> text follow the screenplay all the way to the PDF.",
+		"es": "Mira cómo la página se va formando junto al texto, palabra por palabra. Los números de escena y las marcas de <em>cursiva</em>, <strong>negrita</strong> y <u>subrayado</u> acompañan al guion hasta el PDF.",
+		"fr": "Voyez la page se composer à côté du texte, mot après mot. Les numéros de scène et les mises en forme <em>italique</em>, <strong>gras</strong> et <u>souligné</u> suivent le scénario jusqu’au PDF.",
+		"de": "Sieh zu, wie neben dem Text die Seite entsteht, Wort für Wort. Szenennummern sowie <em>kursive</em>, <strong>fette</strong> und <u>unterstrichene</u> Stellen wandern mit ins PDF.",
+		"ja": "テキストの横で、言葉を重ねるたびにページができあがっていきます。シーン番号や<em>斜体</em>、<strong>太字</strong>、<u>下線</u>の指定は、PDFにもそのまま反映されます。",
+		"zh-CN": "页面在文本旁逐字成形。场景编号以及<em>斜体</em>、<strong>粗体</strong>和<u>下划线</u>标记，会随剧本一路进入 PDF。",
+		"ko": "텍스트 옆에서 페이지가 한 단어씩 만들어지는 모습을 보세요. 씬 번호와 <em>기울임꼴</em>, <strong>굵게</strong>, <u>밑줄</u> 표시가 PDF까지 그대로 이어집니다.",
+		"ru": "Смотрите, как рядом с текстом слово за словом складывается страница. Номера сцен, <em>курсив</em>, <strong>полужирный</strong> и <u>подчёркнутый</u> текст переходят вместе со сценарием в PDF."
 	},
-	"Seu roteiro não vai sair errado.": {
-		"en-US": "Your screenplay won’t come out wrong.",
-		"es": "Tu guion no va a salir mal.",
-		"fr": "Votre scénario ne sortira pas de travers.",
-		"de": "Dein Drehbuch wird nicht falsch formatiert.",
-		"ja": "脚本の書式が崩れる心配はありません。",
-		"zh-CN": "你的剧本不会排错版。",
-		"ko": "시나리오 형식이 틀어질 걱정은 없습니다.",
-		"ru": "Ваш сценарий не выйдет неправильным."
+	"No padrão da indústria,<br>do seu jeito.": {
+		"en-US": "Industry standard,<br>your way.",
+		"es": "El estándar de la industria,<br>a tu manera.",
+		"fr": "Aux standards de l’industrie,<br>à votre façon.",
+		"de": "Branchenstandard,<br>auf deine Art.",
+		"ja": "業界標準の書式を、<br>あなたらしく。",
+		"zh-CN": "行业标准，<br>随你定制。",
+		"ko": "업계 표준을,<br>내 방식대로.",
+		"ru": "Отраслевой стандарт<br>на ваш вкус."
 	},
-	"Nem menor. Courier de 12 pontos, margens e linhas por página já vêm no padrão da indústria. E cada detalhe que aparece é você quem decide: papel A4 ou Carta, página de título, cabeçalho, rodapé, marca-d’água, números de cena e até quais elementos entram na página.": {
-		"en-US": "Or shorter. 12-point Courier, margins, and lines per page already follow the industry standard. And you decide every detail that shows up: A4 or US Letter paper, title page, header, footer, watermark, scene numbers, and even which elements go on the page.",
-		"es": "Ni más corto. La Courier de 12 puntos, los márgenes y las líneas por página ya siguen el estándar de la industria. Y tú decides cada detalle que aparece: papel A4 o Carta, página de título, encabezado, pie de página, marca de agua, números de escena e incluso qué elementos entran en la página.",
-		"fr": "Ni plus court. Courier 12 points, marges et lignes par page suivent déjà la norme du métier. Et vous décidez de chaque détail affiché : papier A4 ou Lettre, page de titre, en-tête, pied de page, filigrane, numéros de scène et même les éléments qui figurent sur la page.",
-		"de": "Und auch nicht kürzer. Courier in 12 Punkt, Ränder und Zeilen pro Seite folgen bereits dem Branchenstandard. Und du bestimmst jedes Detail, das erscheint: Papier in A4 oder US-Letter, Titelseite, Kopfzeile, Fußzeile, Wasserzeichen, Szenennummern und sogar, welche Elemente auf die Seite kommen.",
-		"ja": "ページ数が減ることもありません。12ポイントのCourier、余白、1ページの行数は、はじめから業界標準に沿っています。表示される細部は、すべて自分で決められます。A4かUSレターの用紙、表紙、ヘッダ、フッタ、透かし、シーン番号、そしてページに載せる要素まで。",
-		"zh-CN": "页数也不会变少。12 磅 Courier 字体、页边距和每页行数都已遵循行业标准。页面上的每个细节都由你决定：A4 或美国信纸、标题页、页眉、页脚、水印、场景编号，甚至哪些元素出现在页面上。",
-		"ko": "분량이 줄어들지도 않습니다. 12포인트 Courier, 여백, 페이지당 줄 수가 이미 업계 표준을 따릅니다. 페이지에 나타나는 세부 사항은 모두 직접 정하세요. A4나 레터 용지, 표지, 머리말, 꼬리말, 워터마크, 씬 번호, 페이지에 넣을 요소까지.",
-		"ru": "И не станет короче. Courier 12 пунктов, поля и число строк на странице уже соответствуют отраслевому стандарту. А каждую деталь выбираете вы: бумагу A4 или Letter, титульную страницу, колонтитулы, водяной знак, номера сцен и даже то, какие элементы попадут на страницу."
+	"Courier de 12 pontos, margens e linhas por página seguem o formato usado em roteiros no mundo todo, em que uma página vale cerca de um minuto de tela. E você ajusta cada detalhe que aparece: papel A4 ou Carta, página de título, cabeçalho, rodapé, marca-d’água, números de cena e até quais elementos entram na página.": {
+		"en-US": "12-point Courier, margins, and lines per page follow the format used for screenplays around the world, where one page equals about one minute of screen time. And you fine-tune every detail that shows up: A4 or US Letter paper, title page, header, footer, watermark, scene numbers, and even which elements go on the page.",
+		"es": "La Courier de 12 puntos, los márgenes y las líneas por página siguen el formato que usan los guiones de todo el mundo, en el que una página equivale a cerca de un minuto en pantalla. Y tú ajustas cada detalle que aparece: papel A4 o Carta, página de título, encabezado, pie de página, marca de agua, números de escena e incluso qué elementos entran en la página.",
+		"fr": "Courier 12 points, marges et lignes par page suivent le format des scénarios du monde entier, où une page vaut environ une minute à l’écran. Et vous réglez chaque détail affiché : papier A4 ou Lettre, page de titre, en-tête, pied de page, filigrane, numéros de scène et même les éléments qui figurent sur la page.",
+		"de": "Courier in 12 Punkt, Ränder und Zeilen pro Seite folgen dem Format, das weltweit für Drehbücher verwendet wird und in dem eine Seite etwa einer Minute Film entspricht. Und du bestimmst jedes Detail, das erscheint: Papier in A4 oder US-Letter, Titelseite, Kopfzeile, Fußzeile, Wasserzeichen, Szenennummern und sogar, welche Elemente auf die Seite kommen.",
+		"ja": "12ポイントのCourier、余白、1ページの行数は、1ページを約1分の映像とみなす、世界中の脚本で使われている書式に沿っています。表示される細部は思いどおりに調整できます。A4かUSレターの用紙、表紙、ヘッダ、フッタ、透かし、シーン番号、そしてページに載せる要素まで。",
+		"zh-CN": "12 磅 Courier 字体、页边距和每页行数都遵循世界各地剧本所用的格式，一页大约相当于一分钟的银幕时间。页面上的每个细节都由你调整：A4 或美国信纸、标题页、页眉、页脚、水印、场景编号，甚至哪些元素出现在页面上。",
+		"ko": "12포인트 Courier, 여백, 페이지당 줄 수는 전 세계 시나리오에 쓰이는 형식을 따르며, 이 형식에서 한 페이지는 화면 시간 약 1분에 해당합니다. 페이지에 나타나는 세부 사항은 모두 원하는 대로 조정하세요. A4나 레터 용지, 표지, 머리말, 꼬리말, 워터마크, 씬 번호, 페이지에 넣을 요소까지.",
+		"ru": "Courier 12 пунктов, поля и число строк на странице следуют формату, в котором пишут сценарии по всему миру и где одна страница равна примерно минуте экранного времени. А каждую деталь настраиваете вы: бумагу A4 или Letter, титульную страницу, колонтитулы, водяной знак, номера сцен и даже то, какие элементы попадут на страницу."
 	},
-	"<span id=\"personalize\" data-silabas=\"Per·so·na·li·ze\">Personalize</span> seu Orange Writer com mais de 7 mil temas disponíveis na <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.": {
+	"<span id=\"personalize\" data-silabas=\"Per·so·na·li·ze\">Personalize</span> seu Orange Writer com mais de 7 mil temas disponíveis na <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.": {
 		"en-US": "<span id=\"personalize\" data-silabas=\"Per·son·al·ize\">Personalize</span> your Orange Writer with more than 7,000 themes available on <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
 		"es": "<span id=\"personalize\" data-silabas=\"Per·so·na·li·za\">Personaliza</span> tu Orange Writer con más de 7000 temas disponibles en <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
-		"fr": "<span id=\"personalize\" data-silabas=\"Per·son·na·li·sez\">Personnalisez</span> votre Orange Writer avec plus de 7 000 thèmes disponibles sur <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
+		"fr": "<span id=\"personalize\" data-silabas=\"Per·son·na·li·sez\">Personnalisez</span> votre Orange Writer avec plus de 7 000 thèmes disponibles sur <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
 		"de": "<span id=\"personalize\" data-silabas=\"Per·so·na·li·sie·re\">Personalisiere</span> Orange Writer mit über 7.000 Themen von <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>.",
 		"ja": "<a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>で公開されている7,000以上のテーマで、Orange Writerを<span id=\"personalize\" data-silabas=\"自·分·好·み\">自分好み</span>に。",
 		"zh-CN": "用 <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a> 上的 7000 多款主题，打造<span id=\"personalize\" data-silabas=\"个·性·化\">个性化</span>的 Orange Writer。",
-		"ko": "<a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>에 있는 7,000개가 넘는 테마로 Orange Writer를 내 취향대로 <span id=\"personalize\" data-silabas=\"꾸·미·세·요\">꾸미세요</span>.",
-		"ru": "<span id=\"personalize\" data-silabas=\"На·строй·те\">Настройте</span> Orange Writer под себя: в <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a> доступно более 7000 тем."
+		"ko": "<a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a>에 있는 7,000개가 넘는 테마로 Orange Writer를 내 취향대로 <span id=\"personalize\" data-silabas=\"꾸·미·세·요\">꾸미세요</span>.",
+		"ru": "<span id=\"personalize\" data-silabas=\"На·строй·те\">Настройте</span> Orange Writer под себя: в <a class=\"ow-elo\" href=\"https://open-vsx.org/\">Open VSX</a> доступно более 7000 тем."
+	},
+	"<strong>Já tem um tema favorito no Visual Studio Code? Ele vem com você.</strong> Busque pelo nome, passe o mouse para ver a janela inteira mudar de cor e clique para ficar com ele.": {
+		"en-US": "<strong>Already have a favorite Visual Studio Code theme? It comes with you.</strong> Search for it by name, hover to see the whole window change color, and click to make it yours.",
+		"es": "<strong>¿Ya tienes un tema favorito en Visual Studio Code? Se viene contigo.</strong> Búscalo por su nombre, pasa el cursor para ver cómo cambia de color toda la ventana y haz clic para quedártelo.",
+		"fr": "<strong>Vous avez déjà un thème préféré dans Visual Studio Code ? Il vous suit ici.</strong> Cherchez-le par son nom, survolez-le pour voir toute la fenêtre changer de couleur et cliquez pour l’adopter.",
+		"de": "<strong>Hast du in Visual Studio Code schon ein Lieblingsthema? Es kommt einfach mit.</strong> Suche es nach Namen, fahre mit der Maus darüber, um das ganze Fenster in seinen Farben zu sehen, und klicke, um es zu behalten.",
+		"ja": "<strong>Visual Studio Codeでお気に入りのテーマはありますか？そのまま一緒に使えます。</strong>名前で検索し、カーソルを合わせてウィンドウ全体の配色を確かめ、クリックするだけ。",
+		"zh-CN": "<strong>在 Visual Studio Code 里已经有最爱的主题？带过来就能用。</strong>按名称搜索，悬停即可看到整个窗口换上新配色，点击就归你。",
+		"ko": "<strong>Visual Studio Code에서 즐겨 쓰는 테마가 있나요? 그대로 함께 옵니다.</strong> 이름으로 검색하고, 마우스를 올려 창 전체의 색이 바뀌는 모습을 본 다음, 클릭해서 내 것으로 만드세요.",
+		"ru": "<strong>Уже есть любимая тема в Visual Studio Code? Она останется с вами.</strong> Найдите её по названию, наведите курсор, чтобы всё окно сменило цвета, и выберите одним щелчком."
 	},
 	"Duas coisas muito boas num app só.": {
 		"en-US": "Two really good things in one app.",
@@ -263,43 +293,63 @@
 		"en-US": "Find the scene.", "es": "Encuentra la escena.", "fr": "Trouvez la scène.", "de": "Finde die Szene.",
 		"ja": "シーンを見つける。", "zh-CN": "找到场景。", "ko": "씬을 찾으세요.", "ru": "Найдите сцену."
 	},
-	"Pule para uma cena pelo cabeçalho ou procure as aparições de um personagem e os locais do roteiro.": {
-		"en-US": "Jump to a scene by its heading, or look up a character’s appearances and the screenplay’s locations.",
-		"es": "Salta a una escena por su encabezado o busca las apariciones de un personaje y los lugares del guion.",
-		"fr": "Accédez à une scène par son en-tête ou recherchez les apparitions d’un personnage et les lieux du scénario.",
-		"de": "Springe über die Überschrift zu einer Szene oder suche nach den Auftritten einer Figur und den Orten des Drehbuchs.",
-		"ja": "見出しからシーンへ移動したり、登場人物の登場箇所や脚本の場所を探したりできます。",
-		"zh-CN": "通过标题跳转到场景，或查找角色的出场位置和剧本中的地点。",
-		"ko": "제목으로 씬에 바로 이동하거나 등장인물이 나오는 곳과 시나리오의 장소를 찾아보세요.",
-		"ru": "Переходите к сцене по заголовку или ищите появления персонажа и места действия."
+	"Pule para qualquer cena, personagem ou local e veja o tempo de tela estimado de cada personagem.": {
+		"en-US": "Jump to any scene, character, or location, and see each character’s estimated screen time.",
+		"es": "Salta a cualquier escena, personaje o lugar y mira el tiempo estimado en pantalla de cada personaje.",
+		"fr": "Allez droit à une scène, à un personnage ou à un lieu, et voyez le temps à l’écran estimé de chaque personnage.",
+		"de": "Springe zu jeder Szene, jeder Figur oder jedem Ort und sieh, wie lange jede Figur schätzungsweise im Bild ist.",
+		"ja": "どのシーン、登場人物、場所へもすぐに移動でき、登場人物ごとの推定登場時間もわかります。",
+		"zh-CN": "直接跳转到任意场景、角色或地点，并查看每个角色的预计出场时长。",
+		"ko": "원하는 씬, 등장인물, 장소로 바로 이동하고 등장인물별 예상 화면 시간도 확인하세요.",
+		"ru": "Переходите к любой сцене, персонажу или месту действия и смотрите примерное экранное время каждого персонажа."
 	},
 	"Escolha seu espaço.": {
 		"en-US": "Choose your space.", "es": "Elige tu espacio.", "fr": "Choisissez votre espace.", "de": "Richte dich ein.",
 		"ja": "自分の空間を選ぶ。", "zh-CN": "选择你的空间。", "ko": "나만의 공간을 고르세요.", "ru": "Выберите своё пространство."
 	},
-	"Oculte os painéis no modo foco e escolha as cores do editor com temas da Open VSX.": {
-		"en-US": "Hide the panels in Focus Mode and pick the editor’s colors with themes from Open VSX.",
-		"es": "Oculta los paneles en el modo concentración y elige los colores del editor con temas de Open VSX.",
-		"fr": "Masquez les panneaux en mode concentration et choisissez les couleurs de l’éditeur avec les thèmes d’Open VSX.",
-		"de": "Blende im Fokusmodus die Seitenleisten aus und wähle die Farben des Editors mit Themen aus Open VSX.",
-		"ja": "集中モードでパネルを隠し、Open VSXのテーマでエディタの配色を選べます。",
-		"zh-CN": "在专注模式下隐藏面板，并用 Open VSX 的主题选择编辑器的颜色。",
-		"ko": "집중 모드에서 패널을 숨기고 Open VSX 테마로 편집기 색상을 고르세요.",
-		"ru": "Скройте панели в режиме фокусировки и выберите цвета редактора с помощью тем из Open VSX."
+	"Fique a sós com o roteiro no modo foco e escolha as cores do editor com temas da Open VSX.": {
+		"en-US": "Get some time alone with your screenplay in Focus Mode and pick the editor’s colors with themes from Open VSX.",
+		"es": "Quédate a solas con tu guion en el modo concentración y elige los colores del editor con temas de Open VSX.",
+		"fr": "Restez en tête-à-tête avec votre scénario en mode concentration et choisissez les couleurs de l’éditeur avec les thèmes d’Open VSX.",
+		"de": "Ziehe dich im Fokusmodus mit deinem Drehbuch zurück und wähle die Farben des Editors mit Themen aus Open VSX.",
+		"ja": "集中モードで脚本とじっくり向き合い、Open VSXのテーマでエディタの配色を選べます。",
+		"zh-CN": "在专注模式下与剧本独处，并用 Open VSX 的主题选择编辑器的颜色。",
+		"ko": "집중 모드에서 시나리오에만 몰입하고 Open VSX 테마로 편집기 색상을 고르세요.",
+		"ru": "Останьтесь наедине со сценарием в режиме фокусировки и выберите цвета редактора с помощью тем из Open VSX."
 	},
 	"Guarde as versões.": {
 		"en-US": "Keep every version.", "es": "Guarda las versiones.", "fr": "Gardez chaque version.", "de": "Bewahre jede Version.",
 		"ja": "バージョンを残す。", "zh-CN": "保存每个版本。", "ko": "버전을 보관하세요.", "ru": "Сохраняйте версии."
 	},
-	"Registre cada nova versão com Git e envie as alterações para seu repositório no GitHub.": {
-		"en-US": "Commit each new version with Git and push the changes to your GitHub repository.",
-		"es": "Registra cada nueva versión con Git y envía los cambios a tu repositorio de GitHub.",
-		"fr": "Validez chaque nouvelle version avec Git et envoyez les modifications vers votre dépôt GitHub.",
-		"de": "Committe jede neue Version mit Git und sende die Änderungen an dein GitHub-Repository.",
-		"ja": "新しいバージョンをGitでコミットし、変更をGitHubのリポジトリに送信できます。",
-		"zh-CN": "用 Git 提交每个新版本，并将更改推送到你的 GitHub 仓库。",
-		"ko": "새 버전마다 Git으로 커밋하고 변경 사항을 GitHub 저장소로 푸시하세요.",
-		"ru": "Фиксируйте каждую новую версию в Git и отправляйте изменения в свой репозиторий на GitHub."
+	"Registre cada tratamento com Git, envie para seu repositório no GitHub e destaque no PDF o que mudou.": {
+		"en-US": "Commit each draft with Git, push it to your GitHub repository, and highlight what changed in the PDF.",
+		"es": "Registra cada versión con Git, envíala a tu repositorio de GitHub y resalta en el PDF lo que cambió.",
+		"fr": "Validez chaque version avec Git, envoyez-la vers votre dépôt GitHub et surlignez dans le PDF ce qui a changé.",
+		"de": "Committe jede Fassung mit Git, sende sie an dein GitHub-Repository und hebe im PDF hervor, was sich geändert hat.",
+		"ja": "原稿の各バージョンをGitでコミットし、GitHubのリポジトリに送信。変更した箇所はPDFでハイライトできます。",
+		"zh-CN": "用 Git 提交每一稿，推送到你的 GitHub 仓库，并在 PDF 中高亮显示改动之处。",
+		"ko": "원고마다 Git으로 커밋해 GitHub 저장소로 푸시하고, 바뀐 부분을 PDF에서 강조해 보세요.",
+		"ru": "Фиксируйте каждый вариант сценария в Git, отправляйте его в свой репозиторий на GitHub и выделяйте в PDF то, что изменилось."
+	},
+	"A próxima cena é sua.": {
+		"en-US": "The next scene is yours.",
+		"es": "La próxima escena es tuya.",
+		"fr": "La prochaine scène est à vous.",
+		"de": "Die nächste Szene gehört dir.",
+		"ja": "次のシーンは、あなたが書く。",
+		"zh-CN": "下一场戏，由你来写。",
+		"ko": "다음 씬은 당신이 쓸 차례입니다.",
+		"ru": "Следующая сцена за вами."
+	},
+	"Baixe o Orange Writer grátis e escreva a primeira linha ainda hoje.": {
+		"en-US": "Download Orange Writer for free and write your first line today.",
+		"es": "Descarga Orange Writer gratis y escribe la primera línea hoy mismo.",
+		"fr": "Téléchargez Orange Writer gratuitement et écrivez la première ligne dès aujourd’hui.",
+		"de": "Lade Orange Writer kostenlos herunter und schreibe noch heute die erste Zeile.",
+		"ja": "Orange Writerを無料でダウンロードして、今日、最初の一行を書きましょう。",
+		"zh-CN": "免费下载 Orange Writer，今天就写下第一行。",
+		"ko": "Orange Writer를 무료로 다운로드하고 오늘 첫 줄을 써 보세요.",
+		"ru": "Скачайте Orange Writer бесплатно и напишите первую строку уже сегодня."
 	},
 	"Sobre, créditos e licenças": {
 		"en-US": "About, credits, and licenses", "es": "Acerca de, créditos y licencias", "fr": "À propos, crédits et licences", "de": "Über, Danksagungen und Lizenzen",
@@ -389,25 +439,25 @@
 		"ko": "최신 버전을 찾는 중…",
 		"ru": "Поиск последней версии…"
 	},
-	"Não foi possível consultar o GitHub agora. O botão abre a página de downloads de lá.": {
-		"en-US": "GitHub can’t be reached right now. The button opens the downloads page there.",
-		"es": "No se pudo consultar GitHub en este momento. El botón abre su página de descargas.",
-		"fr": "Impossible de consulter GitHub pour le moment. Le bouton ouvre la page de téléchargement sur GitHub.",
-		"de": "GitHub ist gerade nicht erreichbar. Die Schaltfläche öffnet die Download-Seite dort.",
-		"ja": "現在GitHubに接続できません。ボタンからGitHubのダウンロードページを開けます。",
-		"zh-CN": "暂时无法连接 GitHub。点按按钮可打开 GitHub 上的下载页面。",
-		"ko": "지금은 GitHub에 연결할 수 없습니다. 버튼을 누르면 GitHub의 다운로드 페이지가 열립니다.",
-		"ru": "Сейчас не удаётся связаться с GitHub. Кнопка откроет страницу загрузок на GitHub."
+	"A versão mais recente está no GitHub. O botão abre a página de downloads.": {
+		"en-US": "The latest version is on GitHub. The button opens the downloads page.",
+		"es": "La versión más reciente está en GitHub. El botón abre la página de descargas.",
+		"fr": "La dernière version est sur GitHub. Le bouton ouvre la page de téléchargement.",
+		"de": "Die neueste Version liegt auf GitHub. Die Schaltfläche öffnet die Download-Seite.",
+		"ja": "最新バージョンはGitHubにあります。ボタンからダウンロードページを開けます。",
+		"zh-CN": "最新版本在 GitHub 上。点按按钮即可打开下载页面。",
+		"ko": "최신 버전은 GitHub에 있습니다. 버튼을 누르면 다운로드 페이지가 열립니다.",
+		"ru": "Последняя версия находится на GitHub. Кнопка откроет страницу загрузок."
 	},
-	"A versão {0} ainda não tem arquivo para {1}.": {
-		"en-US": "Version {0} doesn’t have a file for {1} yet.",
-		"es": "La versión {0} todavía no tiene un archivo para {1}.",
-		"fr": "La version {0} n’a pas encore de fichier pour {1}.",
-		"de": "Für Version {0} gibt es noch keine Datei für {1}.",
-		"ja": "バージョン{0}には、まだ{1}用のファイルがありません。",
-		"zh-CN": "版本 {0} 还没有适用于 {1} 的文件。",
-		"ko": "버전 {0}에는 아직 {1}용 파일이 없습니다.",
-		"ru": "Для версии {0} пока нет файла для {1}."
+	"Para {1}, baixe uma versão anterior à {0}.": {
+		"en-US": "For {1}, download a version earlier than {0}.",
+		"es": "Para {1}, descarga una versión anterior a la {0}.",
+		"fr": "Pour {1}, téléchargez une version antérieure à la {0}.",
+		"de": "Lade für {1} eine Version vor {0} herunter.",
+		"ja": "{1}向けには、{0}より前のバージョンをダウンロードしてください。",
+		"zh-CN": "如需 {1} 版，请下载 {0} 之前的版本。",
+		"ko": "{1}용은 {0}보다 이전 버전을 다운로드하세요.",
+		"ru": "Для {1} скачайте более раннюю версию, чем {0}."
 	},
 	"Outros sistemas": {
 		"en-US": "Other systems", "es": "Otros sistemas", "fr": "Autres systèmes", "de": "Andere Systeme",
@@ -435,23 +485,29 @@
 		"ko": "GitHub에서 다운로드 열기",
 		"ru": "Открыть загрузки на GitHub"
 	},
-	"Antes de abrir.": {
-		"en-US": "Before you open it.", "es": "Antes de abrirlo.", "fr": "Avant de l’ouvrir.", "de": "Vor dem ersten Start.",
-		"ja": "開く前に。", "zh-CN": "打开之前。", "ko": "열기 전에.", "ru": "Перед запуском."
+	"Do download à primeira cena.": {
+		"en-US": "From download to first scene.",
+		"es": "De la descarga a la primera escena.",
+		"fr": "Du téléchargement à la première scène.",
+		"de": "Vom Download zur ersten Szene.",
+		"ja": "ダウンロードから、最初のシーンまで。",
+		"zh-CN": "从下载到第一场戏。",
+		"ko": "다운로드부터 첫 씬까지.",
+		"ru": "От загрузки до первой сцены."
 	},
 	"Confira seu Mac.": {
 		"en-US": "Check your Mac.", "es": "Revisa tu Mac.", "fr": "Vérifiez votre Mac.", "de": "Prüfe deinen Mac.",
 		"ja": "Macを確認する。", "zh-CN": "检查你的 Mac。", "ko": "Mac을 확인하세요.", "ru": "Проверьте свой Mac."
 	},
-	"O app precisa do macOS 12 ou mais novo e de um processador da Apple, do M1 em diante.": {
-		"en-US": "The app needs macOS 12 or later and an Apple chip, M1 or newer.",
-		"es": "La app necesita macOS 12 o posterior y un chip de Apple, M1 o más reciente.",
-		"fr": "L’app nécessite macOS 12 ou une version ultérieure et une puce Apple, M1 ou plus récente.",
-		"de": "Die App braucht macOS 12 oder neuer und einen Apple-Chip, ab M1.",
-		"ja": "macOS 12以降と、M1以降のAppleチップが必要です。",
-		"zh-CN": "本应用需要 macOS 12 或更高版本，以及 M1 或更新的 Apple 芯片。",
-		"ko": "macOS 12 이상과 M1 이상의 Apple 칩이 필요합니다.",
-		"ru": "Нужны macOS 12 или новее и процессор Apple, M1 или новее."
+	"O app é feito para os processadores da Apple, do M1 em diante, e roda a partir do macOS 12.": {
+		"en-US": "The app is made for Apple chips, M1 and newer, and runs on macOS 12 or later.",
+		"es": "La app está hecha para los chips de Apple, del M1 en adelante, y funciona a partir de macOS 12.",
+		"fr": "L’app est conçue pour les puces Apple, à partir de la M1, et fonctionne dès macOS 12.",
+		"de": "Die App ist für Apple-Chips ab M1 gemacht und läuft ab macOS 12.",
+		"ja": "M1以降のAppleチップのために作られたアプリで、macOS 12以降で動作します。",
+		"zh-CN": "本应用专为 M1 及更新的 Apple 芯片打造，可在 macOS 12 或更高版本上运行。",
+		"ko": "M1 이상의 Apple 칩에 맞춰 만든 앱으로, macOS 12 이상에서 실행됩니다.",
+		"ru": "Приложение создано для процессоров Apple, начиная с M1, и работает в macOS 12 и новее."
 	},
 	"Mova para Aplicativos.": {
 		"en-US": "Move it to Applications.",
@@ -473,25 +529,25 @@
 		"ko": ".zip 파일의 압축을 풀고 Orange Writer를 응용 프로그램 폴더로 드래그하세요.",
 		"ru": "Распакуйте .zip и перетащите Orange Writer в папку «Программы»."
 	},
-	"Libere a primeira abertura.": {
-		"en-US": "Allow the first launch.",
-		"es": "Permite la primera apertura.",
-		"fr": "Autorisez la première ouverture.",
-		"de": "Erlaube den ersten Start.",
-		"ja": "最初の起動を許可する。",
-		"zh-CN": "允许首次打开。",
-		"ko": "첫 실행을 허용하세요.",
-		"ru": "Разрешите первый запуск."
+	"Abra pela primeira vez.": {
+		"en-US": "Open it for the first time.",
+		"es": "Ábrela por primera vez.",
+		"fr": "Ouvrez l’app pour la première fois.",
+		"de": "Öffne die App zum ersten Mal.",
+		"ja": "はじめて起動する。",
+		"zh-CN": "首次打开。",
+		"ko": "처음으로 실행하세요.",
+		"ru": "Откройте приложение в первый раз."
 	},
-	"O app ainda não é notarizado pela Apple. Tente abrir uma vez e depois libere em Ajustes do Sistema, na seção Privacidade e Segurança.": {
-		"en-US": "The app isn’t notarized by Apple yet. Try to open it once, then allow it in System Settings, under Privacy & Security.",
-		"es": "La app todavía no está certificada por Apple. Intenta abrirla una vez y después permítela en Ajustes del Sistema, en Privacidad y seguridad.",
-		"fr": "L’app n’est pas encore notariée par Apple. Essayez de l’ouvrir une fois, puis autorisez-la dans Réglages Système, section Confidentialité et sécurité.",
-		"de": "Die App ist noch nicht von Apple notarisiert. Versuche einmal, sie zu öffnen, und erlaube sie dann in den Systemeinstellungen unter „Datenschutz & Sicherheit“.",
-		"ja": "このアプリはまだAppleの公証を受けていません。一度開こうとしてから、「システム設定」の「プライバシーとセキュリティ」で許可してください。",
-		"zh-CN": "本应用尚未经过 Apple 公证。请先尝试打开一次，然后在“系统设置”的“隐私与安全性”中允许打开。",
-		"ko": "이 앱은 아직 Apple의 공증을 받지 않았습니다. 한 번 열어 본 다음 시스템 설정의 개인정보 보호 및 보안에서 허용하세요.",
-		"ru": "Приложение пока не заверено в Apple. Попробуйте открыть его один раз, а затем разрешите запуск в Системных настройках, в разделе «Конфиденциальность и безопасность»."
+	"O Orange Writer vem direto do GitHub, sem passar pela notarização da Apple, e por isso o macOS pede sua confirmação. Tente abrir uma vez e confirme em Ajustes do Sistema, na seção Privacidade e Segurança.": {
+		"en-US": "Orange Writer comes straight from GitHub, without Apple’s notarization, so macOS asks for your confirmation. Try to open it once, then confirm in System Settings, under Privacy & Security.",
+		"es": "Orange Writer llega directamente de GitHub, sin pasar por la certificación de Apple, y por eso macOS pide tu confirmación. Intenta abrirla una vez y confírmalo en Ajustes del Sistema, en Privacidad y seguridad.",
+		"fr": "Orange Writer vient directement de GitHub, sans passer par la notarisation d’Apple. macOS demande donc votre confirmation. Essayez de l’ouvrir une fois, puis confirmez dans Réglages Système, section Confidentialité et sécurité.",
+		"de": "Orange Writer kommt direkt von GitHub, ohne Notarisierung durch Apple. Deshalb fragt macOS nach deiner Bestätigung. Versuche einmal, die App zu öffnen, und bestätige sie dann in den Systemeinstellungen unter „Datenschutz & Sicherheit“.",
+		"ja": "Orange WriterはAppleの公証を経ずにGitHubから直接配布しているため、macOSが確認を求めます。一度開こうとしてから、「システム設定」の「プライバシーとセキュリティ」で許可してください。",
+		"zh-CN": "Orange Writer 直接通过 GitHub 发布，未经 Apple 公证，因此 macOS 会请你确认。请先尝试打开一次，然后在“系统设置”的“隐私与安全性”中确认。",
+		"ko": "Orange Writer는 Apple의 공증 없이 GitHub에서 직접 배포하므로 macOS가 확인을 요청합니다. 한 번 열어 본 다음 시스템 설정의 개인정보 보호 및 보안에서 허용하세요.",
+		"ru": "Orange Writer распространяется напрямую через GitHub, без заверения в Apple, поэтому macOS попросит вашего подтверждения. Попробуйте открыть его один раз, а затем разрешите запуск в Системных настройках, в разделе «Конфиденциальность и безопасность»."
 	},
 	"Extraia o .zip inteiro.": {
 		"en-US": "Unzip everything.",
@@ -503,35 +559,25 @@
 		"ko": ".zip 파일 전체의 압축을 푸세요.",
 		"ru": "Распакуйте весь .zip."
 	},
-	"Depois abra Orange Writer.exe dentro da pasta. Não há instalador.": {
-		"en-US": "Then open Orange Writer.exe inside the folder. There is no installer.",
-		"es": "Después abre Orange Writer.exe dentro de la carpeta. No hay instalador.",
-		"fr": "Ouvrez ensuite Orange Writer.exe dans le dossier. Il n’y a pas de programme d’installation.",
-		"de": "Öffne dann Orange Writer.exe im Ordner. Es gibt kein Installationsprogramm.",
-		"ja": "フォルダ内のOrange Writer.exeを開きます。インストーラーはありません。",
-		"zh-CN": "然后打开文件夹中的 Orange Writer.exe。无需安装程序。",
-		"ko": "그런 다음 폴더 안의 Orange Writer.exe를 여세요. 설치 프로그램은 없습니다.",
-		"ru": "Затем откройте Orange Writer.exe в папке. Установщика нет."
+	"Depois abra Orange Writer.exe dentro da pasta. O app roda direto dali, sem instalação.": {
+		"en-US": "Then open Orange Writer.exe inside the folder. The app runs right from there, with no installation.",
+		"es": "Después abre Orange Writer.exe dentro de la carpeta. La app funciona directamente desde ahí, sin instalación.",
+		"fr": "Ouvrez ensuite Orange Writer.exe dans le dossier. L’app se lance directement de là, sans installation.",
+		"de": "Öffne dann Orange Writer.exe im Ordner. Die App läuft direkt von dort, ganz ohne Installation.",
+		"ja": "フォルダ内のOrange Writer.exeを開きます。インストールなしで、そのまま使えます。",
+		"zh-CN": "然后打开文件夹中的 Orange Writer.exe。应用无需安装，直接运行。",
+		"ko": "그런 다음 폴더 안의 Orange Writer.exe를 여세요. 설치 없이 바로 실행됩니다.",
+		"ru": "Затем откройте Orange Writer.exe в папке. Приложение работает прямо оттуда, без установки."
 	},
-	"Passe pelo aviso do Windows.": {
-		"en-US": "Get past the Windows warning.",
-		"es": "Supera el aviso de Windows.",
-		"fr": "Passez l’avertissement de Windows.",
-		"de": "Bestätige die Windows-Warnung.",
-		"ja": "Windowsの警告を通過する。",
-		"zh-CN": "通过 Windows 警告。",
-		"ko": "Windows 경고를 넘기세요.",
-		"ru": "Пропустите предупреждение Windows."
-	},
-	"O app ainda não tem assinatura digital. No aviso do SmartScreen, escolha Mais informações e depois Executar assim mesmo.": {
-		"en-US": "The app isn’t digitally signed yet. In the SmartScreen warning, choose More info, then Run anyway.",
-		"es": "La app todavía no tiene firma digital. En el aviso de SmartScreen, elige Más información y después Ejecutar de todas formas.",
-		"fr": "L’app n’a pas encore de signature numérique. Dans l’avertissement SmartScreen, choisissez Informations complémentaires, puis Exécuter quand même.",
-		"de": "Die App ist noch nicht digital signiert. Wähle in der SmartScreen-Warnung „Weitere Informationen“ und dann „Trotzdem ausführen“.",
-		"ja": "このアプリにはまだデジタル署名がありません。SmartScreenの警告で「詳細情報」を選び、「実行」を選んでください。",
-		"zh-CN": "本应用尚无数字签名。在 SmartScreen 警告中选择“更多信息”，然后选择“仍要运行”。",
-		"ko": "이 앱에는 아직 디지털 서명이 없습니다. SmartScreen 경고에서 추가 정보를 선택한 다음 실행을 선택하세요.",
-		"ru": "У приложения пока нет цифровой подписи. В предупреждении SmartScreen выберите «Подробнее», затем «Выполнить в любом случае»."
+	"O Orange Writer vem direto do GitHub, sem assinatura digital, e por isso o Windows pede sua confirmação. No SmartScreen, escolha Mais informações e depois Executar assim mesmo.": {
+		"en-US": "Orange Writer comes straight from GitHub, without a digital signature, so Windows asks for your confirmation. In SmartScreen, choose More info, then Run anyway.",
+		"es": "Orange Writer llega directamente de GitHub, sin firma digital, y por eso Windows pide tu confirmación. En SmartScreen, elige Más información y después Ejecutar de todas formas.",
+		"fr": "Orange Writer vient directement de GitHub, sans signature numérique. Windows demande donc votre confirmation. Dans SmartScreen, choisissez Informations complémentaires, puis Exécuter quand même.",
+		"de": "Orange Writer kommt direkt von GitHub, ohne digitale Signatur. Deshalb fragt Windows nach deiner Bestätigung. Wähle in SmartScreen „Weitere Informationen“ und dann „Trotzdem ausführen“.",
+		"ja": "Orange Writerはデジタル署名なしでGitHubから直接配布しているため、Windowsが確認を求めます。SmartScreenの画面で「詳細情報」を選び、「実行」を選んでください。",
+		"zh-CN": "Orange Writer 直接通过 GitHub 发布，没有数字签名，因此 Windows 会请你确认。在 SmartScreen 中选择“更多信息”，然后选择“仍要运行”。",
+		"ko": "Orange Writer는 디지털 서명 없이 GitHub에서 직접 배포하므로 Windows가 확인을 요청합니다. SmartScreen에서 추가 정보를 선택한 다음 실행을 선택하세요.",
+		"ru": "Orange Writer распространяется напрямую через GitHub, без цифровой подписи, поэтому Windows попросит вашего подтверждения. В окне SmartScreen выберите «Подробнее», затем «Выполнить в любом случае»."
 	},
 	"No Ubuntu e no Debian, use o .deb.": {
 		"en-US": "On Ubuntu and Debian, use the .deb.",
@@ -543,15 +589,15 @@
 		"ko": "Ubuntu와 Debian에서는 .deb를 사용하세요.",
 		"ru": "Для Ubuntu и Debian берите .deb."
 	},
-	"Ele põe o app no menu, abre os arquivos .fountain e dá a permissão de que o app precisa para funcionar no Ubuntu.": {
-		"en-US": "It adds the app to the menu, opens .fountain files, and sets the permission the app needs to run on Ubuntu.",
-		"es": "Añade la app al menú, abre los archivos .fountain y concede el permiso que la app necesita para funcionar en Ubuntu.",
-		"fr": "Il ajoute l’app au menu, ouvre les fichiers .fountain et accorde l’autorisation dont l’app a besoin pour fonctionner sur Ubuntu.",
-		"de": "Sie fügt die App zum Menü hinzu, öffnet .fountain-Dateien und setzt die Berechtigung, die die App unter Ubuntu braucht.",
-		"ja": "アプリをメニューに追加し、.fountainファイルを関連付け、Ubuntuでの動作に必要な権限を設定します。",
-		"zh-CN": "它会将应用添加到菜单、关联 .fountain 文件，并设置应用在 Ubuntu 上运行所需的权限。",
-		"ko": "앱을 메뉴에 추가하고 .fountain 파일을 연결하며, Ubuntu에서 실행하는 데 필요한 권한을 설정합니다.",
-		"ru": "Он добавляет приложение в меню, открывает файлы .fountain и задаёт разрешение, без которого приложение не работает в Ubuntu."
+	"Ele põe o app no menu, abre os arquivos .fountain e já vem com a permissão que o Ubuntu pede.": {
+		"en-US": "It adds the app to the menu, opens .fountain files, and comes with the permission Ubuntu asks for.",
+		"es": "Añade la app al menú, abre los archivos .fountain y ya trae el permiso que pide Ubuntu.",
+		"fr": "Il ajoute l’app au menu, ouvre les fichiers .fountain et inclut l’autorisation que demande Ubuntu.",
+		"de": "Sie fügt die App zum Menü hinzu, öffnet .fountain-Dateien und bringt die Berechtigung mit, die Ubuntu verlangt.",
+		"ja": "アプリをメニューに追加し、.fountainファイルを関連付けます。Ubuntuが求める権限も設定済みです。",
+		"zh-CN": "它会将应用添加到菜单、关联 .fountain 文件，并自带 Ubuntu 要求的权限。",
+		"ko": "앱을 메뉴에 추가하고 .fountain 파일을 연결하며, Ubuntu가 요구하는 권한도 갖추고 있습니다.",
+		"ru": "Он добавляет приложение в меню, открывает файлы .fountain и уже содержит разрешение, которое требует Ubuntu."
 	},
 	"Nas outras distribuições, use o .tar.gz.": {
 		"en-US": "On other distributions, use the .tar.gz.",
@@ -577,19 +623,19 @@
 		"en-US": "The code is on GitHub.", "es": "El código está en GitHub.", "fr": "Le code est sur GitHub.", "de": "Der Code ist auf GitHub.",
 		"ja": "GitHubで公開中。", "zh-CN": "代码在 GitHub 上。", "ko": "코드는 GitHub에 있습니다.", "ru": "Код открыт на GitHub."
 	},
-	"Acompanhe o projeto, relate um problema ou baixe uma versão anterior.": {
-		"en-US": "Follow the project, report an issue, or download an earlier version.",
-		"es": "Sigue el proyecto, informa de un problema o descarga una versión anterior.",
-		"fr": "Suivez le projet, signalez un problème ou téléchargez une version antérieure.",
-		"de": "Verfolge das Projekt, melde ein Problem oder lade eine frühere Version herunter.",
-		"ja": "プロジェクトの確認、問題の報告、以前のバージョンのダウンロードができます。",
-		"zh-CN": "关注项目进展、报告问题，或下载早期版本。",
-		"ko": "프로젝트를 살펴보고, 문제를 신고하거나, 이전 버전을 다운로드하세요.",
-		"ru": "Следите за проектом, сообщайте о проблемах или скачивайте прежние версии."
+	"Acompanhe o projeto, mande uma sugestão ou baixe uma versão anterior.": {
+		"en-US": "Follow the project, send a suggestion, or download an earlier version.",
+		"es": "Sigue el proyecto, envía una sugerencia o descarga una versión anterior.",
+		"fr": "Suivez le projet, envoyez une suggestion ou téléchargez une version antérieure.",
+		"de": "Verfolge das Projekt, schick einen Vorschlag oder lade eine frühere Version herunter.",
+		"ja": "プロジェクトの確認、提案の送信、以前のバージョンのダウンロードができます。",
+		"zh-CN": "关注项目进展、提出建议，或下载早期版本。",
+		"ko": "프로젝트를 살펴보고, 의견을 보내거나, 이전 버전을 다운로드하세요.",
+		"ru": "Следите за проектом, присылайте предложения или скачивайте прежние версии."
 	},
-	"Relatar um problema": {
-		"en-US": "Report an issue", "es": "Informar de un problema", "fr": "Signaler un problème", "de": "Problem melden",
-		"ja": "問題を報告", "zh-CN": "报告问题", "ko": "문제 신고", "ru": "Сообщить о проблеме"
+	"Sugestões e problemas": {
+		"en-US": "Suggestions and issues", "es": "Sugerencias y problemas", "fr": "Suggestions et problèmes", "de": "Vorschläge und Probleme",
+		"ja": "提案と問題の報告", "zh-CN": "建议与问题", "ko": "제안과 문제 제보", "ru": "Предложения и проблемы"
 	},
 	"Versões anteriores": {
 		"en-US": "Earlier versions", "es": "Versiones anteriores", "fr": "Versions antérieures", "de": "Frühere Versionen",

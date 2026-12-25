@@ -4,7 +4,7 @@ const read = path => readFileSync(path, 'utf8');
 const pkg = root => JSON.parse(read(root + '/package.json'));
 const safe = s => s.replace(/[^a-zA-Z0-9._-]/g, '_');
 const ext = '.build/extension';
-const out = 'site/licencas';
+const out = 'docs/licencas';
 const modules = 'node_modules/';
 const mit = read('notices/Afterwriting.txt').split('Permission is hereby')[1];
 const declared = new Set(['dfa@1.2.0','@swc/helpers@0.3.17','base64-stream@1.0.0','brotli@1.3.3','textbox-for-pdfkit@0.2.1']);
@@ -108,11 +108,11 @@ export function writeNotices(builds, revision, version) {
   if(shipped && !texts.length) throw Error('Falta licença de '+key);
   add(shipped?'Dependências incluídas no app':'Outros pacotes do VSIX original',key,note,license,'https://www.npmjs.com/package/'+m.name+'/v/'+m.version,texts);
  }
- writeFileSync('site/creditos.js','window.creditos = '+JSON.stringify(catalog,null,1)+';\n');
+ writeFileSync('docs/creditos.js','window.creditos = '+JSON.stringify(catalog,null,1)+';\n');
  const dest='dist/sobre/';
  rmSync(dest,{recursive:true,force:true});
  mkdirSync(dest+'licencas',{recursive:true});
  for(const f of files) cpSync(out+'/'+f,dest+'licencas/'+f);
- cpSync('site/creditos.js',dest+'creditos.js');
+ cpSync('docs/creditos.js',dest+'creditos.js');
  console.log('Créditos compartilhados • '+catalog.length+' registros • '+files.size+' documentos');
 }

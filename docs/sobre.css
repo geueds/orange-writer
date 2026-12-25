@@ -1,0 +1,33 @@
+/* Só o que é da página Sobre. As cores, as letras e as peças estão em sistema.css, e o que as páginas têm em comum, em comum.css. */
+.projeto{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:var(--esp-16);align-items:center;padding-top:var(--esp-12)}
+.projeto h1{margin:var(--esp-3) 0 var(--esp-6);font-size:clamp(52px,7.4vw,88px);font-weight:650;line-height:.98;letter-spacing:-.034em}
+.projeto .destaque{max-width:27em}
+.projeto img{display:block;width:100%;height:auto}
+
+.busca{display:grid;grid-template-columns:1fr 1fr;gap:var(--esp-8) var(--esp-16);align-items:end;margin-bottom:var(--esp-12)}
+.busca .ow-campo{max-width:none}
+.busca small{min-height:1.45em}
+#lista{border-top:2px solid var(--tinta)}
+#lista details{border-bottom:1px solid var(--fio)}
+#lista summary{display:flex;align-items:center;justify-content:space-between;gap:var(--esp-4);padding:var(--esp-6) 6px var(--esp-6) 0;list-style:none;font-size:24px;font-weight:650;line-height:1.2;letter-spacing:-.03em;cursor:pointer}
+#lista summary::-webkit-details-marker{display:none}
+#lista summary::after{content:"";flex:none;width:10px;height:10px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
+#lista [open]>summary::after{transform:translateY(3px) rotate(225deg)}
+#lista summary:hover{color:var(--casca-texto)}
+#lista article{padding:var(--esp-4) 0;border-top:1px solid var(--fio);overflow-wrap:anywhere}
+#lista article:last-child{padding-bottom:var(--esp-8)}
+#lista article div{display:flex;flex-wrap:wrap;align-items:center;gap:var(--esp-1) var(--esp-4)}
+#lista article div:first-child{justify-content:space-between;font-weight:600}
+#lista article p{max-width:46em;margin-top:var(--esp-1);color:var(--tinta-suave);font-size:15px;line-height:1.55}
+#lista small{padding:4px 12px;border-radius:10px 0 10px 0;background:var(--bagaco);font-size:13px;font-weight:500;line-height:1.45}
+#lista a{text-decoration:underline;text-decoration-color:var(--casca-texto);text-decoration-thickness:2px;text-underline-offset:.22em;color:inherit}
+#lista a:hover{color:var(--casca-texto)}
+#lista article div:last-child{margin-top:var(--esp-2);font-size:15px}
+:is(:lang(ru),:lang(ja),:lang(zh),:lang(ko)) #lista summary{letter-spacing:0}
+
+@media(max-width:900px){.busca{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){
+ .projeto{grid-template-columns:minmax(0,1fr);gap:var(--esp-8);padding-top:var(--esp-6)}
+ .projeto img{width:160px;order:-1}
+ #lista summary{font-size:20px}
+}

@@ -26,7 +26,8 @@ app.whenReady().then(async()=>{
    await wait(650);
    const image=await page.capturePage();
    console.log(name,image.getSize());
-   fs.writeFileSync('site/assets/'+name+'.png',image.toPNG());
+   fs.mkdirSync('.build/capturas',{recursive:true});
+   fs.writeFileSync('.build/capturas/'+name+'.png',image.toPNG());
   }
   await save('editor');
   view.setSize(1380,850);
