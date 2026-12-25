@@ -34,7 +34,7 @@ const units = new RegExp(`(?<=[>"]\\s*)(?:${keys.map(quote).join('|')})(?=\\s*[<
 // Anything readable left in the originals that no key covers would appear in Portuguese everywhere.
 const names = /^(?:Orange|Writer|Orange Writer|Live Margins|Orange Juice|Dark 2026|Better Fountain|Monaco|GitHub|macOS|Windows|Linux|FADE IN:|)$/;
 function check(html, file) {
-	const rest = html.replace(/<!--(\w+)-->[^]*?<!--\/\1-->/g, '').replace(units, '');
+	const rest = html.replace(/<!--(\w+)-->[^]*?<!--\/\1-->|<script>[^]*?<\/script>/g, '').replace(units, '');
 	const texts = [...rest.matchAll(/>([^<>]+)</g), ...rest.matchAll(/ (?:title|alt|placeholder|aria-label|content|data-(?!entrada|modo|tema|para|cursor)[\w-]+)="([^"]*)"/g)].map(([, text]) => text.trim());
 	const missing = texts.filter(text => !names.test(text) && !/^(width=device-width|default-src)/.test(text));
 	if (missing.length) throw new Error(`Texto sem tradução em ${file}: ${missing.join(' | ')}`);

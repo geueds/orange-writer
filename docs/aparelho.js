@@ -3,10 +3,14 @@ const aparelho = (() => {
 	const { userAgent, userAgentData, maxTouchPoints } = navigator;
 	const plataforma = userAgentData?.platform || navigator.platform || '';
 	const nomes = { macos: 'macOS', windows: 'Windows', linux: 'Linux' };
+	// Tablets com Android podem se apresentar como Linux, mas só têm a tela de toque.
+	const android = /Android/.test(userAgent + plataforma) || (/Linux/.test(plataforma) && matchMedia('(hover:none) and (pointer:coarse)').matches);
 	// O iPad se apresenta como Mac, mas tem tela de toque.
-	const movel = userAgentData?.mobile || /Android|iPhone|iPad|iPod|Mobile|CrOS/.test(userAgent) || (/Mac/.test(plataforma) && maxTouchPoints > 1);
+	const movel = android || userAgentData?.mobile || /iPhone|iPad|iPod|Mobile|CrOS/.test(userAgent) || (/Mac/.test(plataforma) && maxTouchPoints > 1);
 	const sistema = movel ? '' : /^Win/.test(plataforma) ? 'windows' : /^Mac/i.test(plataforma) ? 'macos' : /Linux/.test(plataforma) ? 'linux' : '';
-	return { nomes, sistema };
+	// O desenho da janela na demonstração. O Android vê a do Windows. Vazio é a do macOS, que o iPhone e o iPad também veem.
+	const janela = android ? 'windows' : sistema === 'macos' ? '' : sistema;
+	return { nomes, sistema, janela };
 })();
 // O botão de baixar da página inicial leva ao download e já diz para qual sistema.
 // O da abertura muda antes de aparecer. O do fim da página ainda não existe nessa hora.
@@ -17,3 +21,7 @@ function rotular() {
 }
 rotular();
 document.addEventListener('DOMContentLoaded', rotular);
+// A página chama isto dentro de #demo, antes da janela, para ela já aparecer com o desenho certo.
+function vestir(demo) {
+	if (aparelho.janela) demo.dataset.sistema = aparelho.janela;
+}

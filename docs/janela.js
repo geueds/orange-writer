@@ -8,6 +8,10 @@ const $ = selector => demo.shadowRoot.querySelector(selector);
 const $$ = selector => demo.shadowRoot.querySelectorAll(selector);
 const janela = $('.app'), lateral = $('aside'), roteiro = $('#writing'), paginas = $('#pages'), aviso = $('#toast');
 const modos = document.querySelectorAll('[data-modo]'), temas = document.querySelectorAll('button[data-tema]');
+// Os atalhos vêm escritos como no macOS. Nos outros sistemas o app usa Ctrl (shortcuts, em src/locale.js).
+if (demo.dataset.sistema) for (const botao of $$('[title*="⌘"]')) {
+	for (const nome of ['title', 'aria-label']) botao.setAttribute(nome, botao.getAttribute(nome).replace('⌘', 'Ctrl+'));
+}
 const marcar = (botoes, chave, valor) => { for (const b of botoes) b.setAttribute('aria-pressed', b.dataset[chave] === valor); };
 
 function atualizar() {

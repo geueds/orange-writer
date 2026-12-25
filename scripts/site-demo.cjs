@@ -12,6 +12,7 @@ const { languages } = require('../src/i18n.cjs');
 const { defaults } = require('../src/options.cjs');
 const { extractThemes, install } = require('../src/themes.cjs');
 const store = require('./site-temas.json');
+const { translate } = require('./site-pages.cjs');
 
 const out = 'docs/demo/';
 // Every example on the site comes from this screenplay, always in the original English.
@@ -31,6 +32,8 @@ const openings = store.map(({ tema, cena, linhas }) => {
 	const start = typed.push('');
 	return { tema, start, end: typed.push(...whole.split('\n').slice(line, line + linhas)) };
 });
+// The menus that src/main.cjs gives to the window on Windows and Linux. On macOS they are at the top of the screen.
+const menus = ['Arquivo', 'Editar', 'Roteiro', 'Visualizar', 'Janela'];
 const longest = Math.max(...typed.map(row => row.length));
 const info = engine.analyze(text);
 const wait = ms => new Promise(done => setTimeout(done, ms));
@@ -80,6 +83,9 @@ const inside = {
 		const html = selector => document.querySelector(selector).outerHTML;
 		return { header: html('header'), side: html('.sidehead') + html('aside nav'), guide: html('.guide'), footer: html('footer') };
 	},
+	menus() {
+		return document.querySelector('#menubar').outerHTML;
+	},
 	pages() {
 		const node = document.querySelector('#pages');
 		return { classes: node.className, style: node.getAttribute('style'), html: node.innerHTML };
@@ -123,6 +129,9 @@ async function capture(language, colors) {
 	page.send('action', 'preview');
 	await wait(500);
 	const pages = await run('pages');
+	page.send('menus', ['Orange Writer', ...menus.map(name => translate(language, name))].map(label => ({ label, items: [] })));
+	await wait(200);
+	parts.menus = replace(await run('menus'), './icone.png', 'assets/icone.png');
 	if (!colors) {
 		window.destroy();
 		return { sections, parts, pages };
@@ -198,7 +207,9 @@ app.whenReady().then(async () => {
 	const { looks, ...portuguese } = await capture('pt-BR', true);
 	const script = screenplay(looks);
 	let css = readFileSync('dist/studio.css', 'utf8').replace(/@font-face\{[^}]*\}/g, '') + readFileSync('dist/pages.css', 'utf8');
-	css = replace(replace(css, ':root', ':host'), '100vh', '100%').replace(/(?<![\w.-])body(?=[\s{.])/g, '.app');
+	css = replace(replace(css, ':root', ':host'), '100vh', '100%');
+	// What the app only does outside macOS depends on the visitor's system, which docs/aparelho.js finds out.
+	css = replace(replace(css, '.thin *', ':host([data-sistema]) *'), '.menus header', ':host([data-sistema]) header').replace(/(?<![\w.-])body(?=[\s{.])/g, '.app');
 	const { code } = await transform(css + script.css + margins(), { loader: 'css', minify: true, target: ['chrome111', 'safari16.2', 'firefox113'] });
 	mkdirSync(out, { recursive: true });
 	writeFileSync(out + 'app.css', '/* Gerado por scripts/site-demo.cjs a partir dos estilos do app. */\n' + code);
@@ -214,7 +225,7 @@ app.whenReady().then(async () => {
 	const blocks = ({ sections, parts, pages }) => {
 		const outline = Object.entries(sections).reverse().map(([name, html], i) => `<div data-list="${name}"${i ? ' hidden' : ''}>${html}</div>`).join('');
 		return {
-			janela: template(`<div class="app live-margins">${plain(parts.header)}<main role="none">`
+			janela: template(`<div class="app live-margins">${parts.menus}${plain(parts.header)}<main role="none">`
 				+ `<aside role="none">${plain(parts.side)}<section id="outline" lang="en" translate="no">${outline}</section>${parts.guide}</aside>`
 				+ `<section id="writing" tabindex="0" aria-label="Roteiro de exemplo"><div class="roteiro" lang="en" translate="no">${script.html}</div></section>`
 				+ `<section id="pages" class="${pages.classes}" style="${escape(pages.style)}" lang="en" translate="no" tabindex="0" aria-label="Prévia da página" hidden>${pages.html}</section>`

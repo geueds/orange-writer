@@ -14,6 +14,8 @@
 .frase img{display:block;width:100%;height:auto}
 #editor{scroll-margin-top:var(--esp-6)}
 #demo{height:clamp(470px,60vw,690px)}
+/* No Windows e no Linux os cantos da janela são menores que no macOS. */
+#editor:has([data-sistema]){border-radius:var(--raio-p)}
 
 /* Modos e temas da janela viva. A faixa começa depois da janela e sem fundo, para a sombra não cair nos botões. */
 .ow-faixa.atravessa+.escrever{z-index:2;margin-top:calc(var(--passa,160px) + var(--esp-8));padding-top:0;background:none}
